@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>圣经学习助手 | Bible Study Helper</title>
+    <title>对话 · 精读天书 | ENAMOY</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         * {
@@ -242,21 +242,25 @@
 </head>
 <body>
     <div class="header">
-        <h1><i class="fas fa-book-open"></i> 圣经学习助手</h1>
-        <p>通过互动学习深入理解神的话语</p>
+        <h1><i class="fas fa-book-open"></i> 对话 · 精读天书</h1>
+        <p>跟从耶稣的门徒训练 · 逐句精读神的话语</p>
     </div>
     
     <div class="container">
         <!-- 主要功能卡片 -->
         <div class="main-features">
-            <!-- 一对一卡片 -->
+            <!-- 《对话》七讲卡片 -->
             <div class="feature-card" onclick="window.location.href='one2one/index.html'">
                 <div class="feature-icon">
                     <i class="fas fa-users"></i>
                 </div>
-                <h2>一对一</h2>
-                <p class="feature-description">个人跟进&amp;带门徒工具 · 多译本对照</p>
+                <h2>「对话」七讲</h2>
+                <p class="feature-description">带门徒工具 · 精简版 · 多译本对照</p>
                 <div class="feature-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">7</div>
+                        <div class="stat-label">讲</div>
+                    </div>
                     <div class="stat-item">
                         <div class="stat-number">4</div>
                         <div class="stat-label">译本</div>
@@ -265,118 +269,44 @@
                         <div class="stat-number">75+</div>
                         <div class="stat-label">经文</div>
                     </div>
-                    <div class="stat-item">
-                        <div class="stat-number">7</div>
-                        <div class="stat-label">课程</div>
-                    </div>
                 </div>
                 <button class="action-button">
-                    <i class="fas fa-handshake"></i> 开始训练
+                    <i class="fas fa-comments"></i> 开始对话
                 </button>
             </div>
 
-            <!-- 罗马书卡片 -->
-            <div class="feature-card" onclick="window.location.href='RomansAndy/index.html'">
+            <!-- 《对话》十二讲卡片 -->
+            <div class="feature-card" onclick="window.location.href='one2one12/index.html'">
                 <div class="feature-icon">
-                    <i class="fas fa-book"></i>
+                    <i class="fas fa-comments"></i>
                 </div>
-                <h2>罗马书</h2>
-                <p class="feature-description">深入研读罗马书</p>
-                <div class="feature-stats">
-                    <div class="stat-item">
-                        <div class="stat-number">136</div>
-                        <div class="stat-label">章节</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">2</div>
-                        <div class="stat-label">部分</div>
-                    </div>
-                </div>
-                <button class="action-button">
-                    <i class="fas fa-book-reader"></i> 开始阅读
-                </button>
-            </div>
-
-            <!-- 建立根基课程卡片 -->
-            <div class="feature-card" onclick="window.location.href='foundation/index.html'">
-                <div class="feature-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-                <h2>建立根基</h2>
-                <p class="feature-description">建立根基的工具</p>
+                <h2>「对话」十二讲</h2>
+                <p class="feature-description">带门徒工具 · 完整版 · 多译本对照</p>
                 <div class="feature-stats">
                     <div class="stat-item">
                         <div class="stat-number">12</div>
-                        <div class="stat-label">课程</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">48</div>
-                        <div class="stat-label">节</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">455</div>
-                        <div class="stat-label">问题</div>
-                    </div>
-                </div>
-                <button class="action-button">
-                    <i class="fas fa-book-reader"></i> 开始学习
-                </button>
-            </div>
-
-            <!-- 建立根基 Kids 卡片 -->
-            <div class="feature-card" onclick="window.location.href='kids-foundation/index.html'">
-                <div class="feature-icon">
-                    <i class="fas fa-seedling"></i>
-                </div>
-                <h2>建立根基 Kids</h2>
-                <p class="feature-description">Kids门徒培训课程</p>
-                <div class="feature-stats">
-                    <div class="stat-item">
-                        <div class="stat-number">8</div>
-                        <div class="stat-label">主题</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">16</div>
-                        <div class="stat-label">课程</div>
+                        <div class="stat-label">讲</div>
                     </div>
                     <div class="stat-item">
                         <div class="stat-number">4</div>
                         <div class="stat-label">译本</div>
                     </div>
-                </div>
-                <button class="action-button">
-                    <i class="fas fa-star"></i> 开始学习
-                </button>
-            </div>
-
-            <!-- 经文小测卡片 -->
-            <div class="feature-card" onclick="window.location.href='bible-study/index.html'">
-                <div class="feature-icon">
-                    <i class="fas fa-edit"></i>
-                </div>
-                <h2>经文小测</h2>
-                <p class="feature-description">记忆与背诵的工具</p>
-                <div class="feature-stats">
                     <div class="stat-item">
-                        <div class="stat-number" id="completedPractices">6</div>
-                        <div class="stat-label">已完成练习</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" id="accuracy">82%</div>
-                        <div class="stat-label">准确率</div>
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">经文</div>
                     </div>
                 </div>
                 <button class="action-button">
-                    <i class="fas fa-play"></i> 开始测试
+                    <i class="fas fa-comments"></i> 开始对话
                 </button>
             </div>
 
-            <!-- 解经大全卡片 -->
+            <!-- 精读天书卡片 -->
             <div class="feature-card" onclick="window.location.href='圣经解经大全/index.html'">
                 <div class="feature-icon">
                     <i class="fas fa-book-open"></i>
                 </div>
-                <h2>圣经解经大全</h2>
+                <h2>精读天书</h2>
                 <p class="feature-description">逐句解经，深入理解神的话语</p>
                 <div class="feature-stats">
                     <div class="stat-item">
@@ -397,29 +327,25 @@
                 </button>
             </div>
 
-            <!-- 尼希米记剖析卡片 -->
-            <div class="feature-card" onclick="window.location.href='nehemiah/index.html'">
+            <!-- 圣经小测卡片 -->
+            <div class="feature-card" onclick="window.location.href='bible-study/index.html'">
                 <div class="feature-icon">
-                    <i class="fas fa-hammer"></i>
+                    <i class="fas fa-edit"></i>
                 </div>
-                <h2>尼希米记剖析</h2>
-                <p class="feature-description">20讲系统性解经 · 重建与复兴</p>
+                <h2>圣经小测</h2>
+                <p class="feature-description">记忆与背诵的工具</p>
                 <div class="feature-stats">
                     <div class="stat-item">
-                        <div class="stat-number">20</div>
-                        <div class="stat-label">讲章</div>
+                        <div class="stat-number" id="completedPractices">6</div>
+                        <div class="stat-label">已完成练习</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number">13</div>
-                        <div class="stat-label">章</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">4</div>
-                        <div class="stat-label">译本</div>
+                        <div class="stat-number" id="accuracy">82%</div>
+                        <div class="stat-label">准确率</div>
                     </div>
                 </div>
                 <button class="action-button">
-                    <i class="fas fa-book-reader"></i> 开始研读
+                    <i class="fas fa-play"></i> 开始测试
                 </button>
             </div>
         </div>
