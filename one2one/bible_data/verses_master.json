@@ -1,390 +1,519 @@
 {
-    "马可福音 1:17": {
-        "ccb": "耶稣对他们说：“来跟从我！我要使你们成为得人的渔夫。”",
-        "esv": "And Jesus said to them, \"Follow me, and I will make you become fishers of men.\"",
-        "cuv": "耶稣对他们说：“来跟从我，我要叫你们得人如得鱼一样。”"
-    },
-    "以弗所书 2:8-9": {
-        "ccb": "你们得救是靠恩典，凭信心。这不是出于你们自己，而是上帝的礼物；也不是由于你们的行为，以免有人自夸。",
-        "esv": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.",
-        "cuv": "你们得救是本乎恩，也因着信；这并不是出于自己，而是神所赐的；也不是出于行为，免得有人自夸。"
-    },
-    "提摩太后书 2:19": {
-        "ccb": "凡自称是主的人，都必须离弃罪恶。",
-        "esv": "Let everyone who names the name of the Lord depart from iniquity.",
-        "cuv": "凡称呼主名的人总要离开不义。"
-    },
-    "约书亚记 1:8": {
-        "ccb": "你要日夜思想这部律法书，不可离口，以便谨慎遵行书上的一切记载。这样，你的道路必亨通，凡事顺利。",
-        "esv": "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night, so that you may be careful to do according to all that is written in it. For then you will make your way prosperous, and then you will have good success.",
-        "cuv": "这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行这书上所写的一切话。如此，你的道路就可以亨通，凡事顺利。"
-    },
-    "马太福音 28:18-20": {
-        "ccb": "耶稣上前对门徒说：“天上地下所有的权柄都交给我了。所以，你们要去使万民做我的门徒，奉父、子、圣灵的名给他们施洗，教导他们遵守我吩咐你们的一切。记住，我必常与你们同在，一直到世界的末了。”",
-        "esv": "And Jesus came and said to them, \"All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.\"",
-        "cuv": "天上地下所有的权柄都赐给我了，所以你们要去使万民作我的门徒，奉父、子、圣灵的名给他们施洗，凡我所吩咐你们的，都教训他们遵守。我就常与你们同在，直到世界的末了。"
-    },
-    "希伯来书 10:24-25": {
-        "ccb": "我们要设法彼此相顾，激发爱心，勉励行善。不要停止聚会，像那些停止惯了的人一样，要互相鼓励，特别是看见主再来的日子近了。",
-        "esv": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.",
-        "cuv": "又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉。"
-    },
-    "雅各书 5:16": {
-        "ccb": "所以，你们要彼此认罪，互相代祷，以便得到医治。义人的祷告有极大的力量和功效。",
-        "esv": "Therefore, confess your sins to one another and pray for one another, that you may be healed. The prayer of a righteous person has great power as it is working.",
-        "cuv": "你们要彼此认罪，互相代求，使你们可以得医治。义人祈祷所发的力量是大有功效的。"
-    },
-    "彼得前书 4:10": {
-        "ccb": "你们要作上帝恩赐的好管家，利用各自所得的恩赐彼此服侍。",
-        "esv": "As each has received a gift, use it to serve one another, as good stewards of God's varied grace.",
-        "cuv": "各人要照所得的恩赐彼此服侍，作神百般恩赐的好管家。"
-    },
-    "罗马书 1:18": {
-        "ccb": "原来，上帝的烈怒从天上显明在一切不虔不义的人身上，就是那些行不义阻挡真理的人。",
-        "esv": "For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men, who by their unrighteousness suppress the truth.",
-        "cuv": "原来，神的忿怒从天上显明在一切不虔不义的人身上，就是那些行不义阻挡真理的人。"
-    },
-    "约翰福音 3:16": {
-        "ccb": "“因为上帝爱世人，甚至将祂的独生子赐给他们，叫一切信祂的人不致灭亡，反得永生。",
-        "esv": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-        "cuv": "神爱世人，甚至将他的独生子赐给他们，叫一切信他的，不至灭亡，反得永生。"
-    },
-    "以赛亚书 59:1-2": {
-        "ccb": "耶和华的臂膀并非太短以致不能拯救，耳朵并非太背以致听不见。你们的罪恶使你们与上帝隔绝，你们的罪恶使祂掩面不听你们的祈求。",
-        "esv": "Behold, the LORD's hand is not shortened, that it cannot save, or his ear dull, that it cannot hear; but your iniquities have made a separation between you and your God, and your sins have hidden his face from you so that he does not hear.",
-        "cuv": "耶和华的膀臂并非缩短，不能拯救，\n耳朵并非发沉，不能听见，\n但你们的罪孽使你们与神隔绝；\n你们的罪恶使他掩面不听你们。"
-    },
-    "马太福音 5:21-22": {
-        "ccb": "“你们听过吩咐古人的话：‘不可杀人，杀人的要受审判。’但我告诉你们，凡向弟兄发怒的，要受审判；凡骂弟兄是废物的，要受公会审判；凡骂弟兄是蠢货的，难免地狱的火。",
-        "esv": "\"You have heard that it was said to those of old, 'You shall not murder; and whoever murders will be liable to judgment.' But I say to you that everyone who is angry with his brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says, 'You fool!' will be liable to the hell of fire.",
-        "cuv": "“你们听见有吩咐古人的话，说：‘不可杀人’；又说：‘凡杀人的难免受审判。’只是我告诉你们，凡（有古卷在凡字下加：无缘无故地）向弟兄动怒的，难免受审判；凡骂弟兄是拉加的，难免公会的审判；凡骂弟兄是魔利的，难免地狱的火。"
-    },
-    "马太福音 5:27-30": {
-        "ccb": "“你们听过这样的话：‘不可通奸。’但我告诉你们，凡看见妇女就动淫念的，他在心里已经与她通奸了。如果你的右眼叫你犯罪，就剜出来丢掉！宁可失去身体的一部分，也比整个人被丢进地狱好。如果你的右手叫你犯罪，就砍下来丢掉！宁可失去身体的一部分，也比整个人下地狱好。",
-        "esv": "\"You have heard that it was said, 'You shall not commit adultery.' But I say to you that everyone who looks at a woman with lustful intent has already committed adultery with her in his heart. If your right eye causes you to sin, tear it out and throw it away. For it is better that you lose one of your members than that your whole body be thrown into hell. And if your right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that your whole body go into hell.",
-        "cuv": "“你们听见有话说：‘不可奸淫。’只是我告诉你们，凡看见妇女就动淫念的，这人心里已经与她犯奸淫了。若是你的右眼叫你跌倒，就剜出来丢掉，宁可失去百体中的一体，不叫全身丢在地狱里。若是右手叫你跌倒，就砍下来丢掉，宁可失去百体中的一体，不叫全身下入地狱。”"
-    },
-    "罗马书 6:23": {
-        "ccb": "因为罪的代价是死亡，而上帝藉着我们的主基督耶稣赐下的礼物则是永生。",
-        "esv": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
-        "cuv": "因为罪的工价乃是死，惟有神的恩赐，在我们的主基督耶稣里，乃是永生。"
-    },
-    "罗马书 3:23": {
-        "ccb": "因为世人都犯了罪，亏缺了上帝的荣耀，",
-        "esv": "for all have sinned and fall short of the glory of God,",
-        "cuv": "因为世人都犯了罪，亏缺了神的荣耀。"
-    },
-    "创世记 1:27": {
-        "ccb": "于是，上帝照着自己的形象创造了人，就是照着上帝的形象创造了人，造了男人和女人。",
-        "esv": "So God created man in his own image, in the image of God he created him; male and female he created them.",
-        "cuv": "神就照着自己的形像造人，乃是照着他的形像造男造女。"
-    },
-    "以赛亚书 53:10": {
-        "ccb": "然而，耶和华定意将他压伤，使他受痛苦。耶和华让他作赎罪祭。他必看见自己的后裔，并且长寿。耶和华的旨意必在他手中实现。",
-        "esv": "Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an offering for guilt, he shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand.",
-        "cuv": "耶和华却定意将他压伤，使他受痛苦。\n耶和华以他为赎罪祭。\n他必看见后裔，并且延长年日。\n耶和华所喜悦的事必在他手中亨通。"
-    },
-    "哥林多后书 5:21": {
-        "ccb": "上帝使无罪的基督担当我们的罪，使我们可以藉着祂被上帝称为义人。",
-        "esv": "For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God.",
-        "cuv": "神使那无罪的，替我们成为罪，好叫我们在他里面成为神的义。"
-    },
-    "罗马书 5:8": {
-        "ccb": "但基督在我们还做罪人的时候为我们死，上帝的爱就这样显明了。",
-        "esv": "but God shows his love for us in that while we were still sinners, Christ died for us.",
-        "cuv": "惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了。"
-    },
-    "以弗所书 1:7": {
-        "ccb": "我们藉着爱子的血蒙救赎，过犯得到赦免，这都是出于上帝丰富的恩典。",
-        "esv": "In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace,",
-        "cuv": "我们藉这爱子的血得蒙救赎，过犯得以赦免，乃是照他丰富的恩典。"
-    },
-    "以弗所书 2:13": {
-        "ccb": "你们从前远离上帝的人，如今在基督耶稣里，靠着祂的血已经得亲近了。",
-        "esv": "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ.",
-        "cuv": "你们从前远离神的人，如今却在基督耶稣里，靠着他的血，已经得亲近了。"
-    },
-    "约翰福音 1:12": {
-        "ccb": "凡接受祂的，就是信祂名的人，祂就赐给他们权柄成为上帝的儿女。",
-        "esv": "But to all who did receive him, who believed in his name, he gave the right to become children of God,"
-    },
-    "启示录 3:20": {
-        "ccb": "看啊！我站在门外敲门。如果有人听见我的声音就开门，我要进到他那里，与他一同坐席，他也与我一同坐席。",
-        "esv": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me."
-    },
-    "罗马书 10:9-10": {
-        "ccb": "你若口里承认耶稣是主，心里相信上帝叫祂从死里复活，就必得救。因为人心里相信，就可以被称为义人；口里承认，就可以得救。",
-        "esv": "because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes and is justified, and with the mouth one confesses and is saved.",
-        "cuv": "你若口里认耶稣为主，心里信神叫他从死里复活，就必得救。\n因为，人心里相信就可以称义，口里承认就可以得救。"
-    },
-    "哥林多后书 5:17": {
-        "ccb": "因此，若有人在基督里，他就是新造的人，旧事已过，都变成新的了。",
-        "esv": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-        "cuv": "若有人在基督里，他就是新造的人，旧事已过，都变成新的了。"
-    },
-    "使徒行传 2:41": {
-        "ccb": "于是，那些接受他话的人都受了洗，那一天门徒增加了约三千人。",
-        "esv": "So those who received his word were baptized, and there were added that day about three thousand souls.",
-        "cuv": "于是领受他话的人就受了洗，那一天门徒约添了三千人。"
-    },
-    "罗马书 6:1-4": {
-        "ccb": "这样，我们该怎么说呢？我们可以继续犯罪，好叫恩典增多吗？绝不可以！我们这些向罪死了的人，怎能继续活在罪中呢？难道你们不知道，我们受洗归入基督耶稣的人，就是受洗归入祂的死吗？所以，我们藉着洗礼归入死，与祂同葬，为的是要我们过新生命的生活，像基督藉着父的荣耀从死里复活一样。",
-        "esv": "What shall we say then? Are we to continue in sin that grace may abound? By no means! How can we who died to sin still live in it? Do you not know that all of us who have been baptized into Christ Jesus were baptized into his death? We were buried therefore with him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life.",
-        "cuv": "这样，我们可以说什么呢？我们可以仍在罪中，叫恩典显多吗？\n断乎不可！我们在罪上死了的人，岂可仍在罪中活着呢？\n岂不知我们这受洗归入基督耶稣的人，是受洗归入他的死吗？\n所以我们藉着洗礼归入死，和他一同埋葬，原是叫我们一举一动有新生的样式，像基督藉着父的荣耀从死里复活一样。"
-    },
-    "约翰福音 16:7,13": {
-        "ccb": "然而，我把真情告诉你们，我去对你们是有益的。如果我不去，保惠师就不会到你们这里来；如果我去，就会差祂到你们这里来。... 但真理的灵来了，祂要引导你们明白一切的真理。因为祂不是凭自己说的，而是把祂所听见的都说出来，并且把将来的事告诉你们。",
-        "esv": "Nevertheless, I tell you the truth: it is to your advantage that I go away, for if I do not go away, the Helper will not come to you. But if I go, I will send him to you. ... When the Spirit of truth comes, he will guide you into all the truth, for he will not speak on his own authority, but whatever he hears he will speak, and he will declare to you the things that are to come.",
-        "cuv": "然而我将真情告诉你们，我去是与你们有益的；我若不去，保惠师就不到你们这里来，我若去，就差他来。\n只等真理的圣灵来了，他要引导你们明白（原文作进入）一切的真理，因为他不是凭自己说的，乃是把他所听见的都说出来，并要把将来的事告诉你们。"
-    },
-    "使徒行传 1:8": {
-        "ccb": "但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地和撒玛利亚，直到地极，作我的见证。”",
-        "esv": "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.\"",
-        "cuv": "但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地和撒玛利亚，直到地极，作我的见证。"
-    },
-    "使徒行传 2:38-39": {
-        "ccb": "彼得说：“你们都要悔改，奉耶稣基督的名受洗，使你们的罪得到赦免，你们就必领受所赐的圣灵。因为这应许是给你们和你们的儿女，并一切在远方的人，就是主——我们的上帝所召来的。”",
-        "esv": "And Peter said to them, \"Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. For the promise is for you and for your children and for all who are far off, everyone whom the Lord our God calls to himself.\"",
-        "cuv": "彼得说：“你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵。\n因为这应许是给你们和你们的儿女，并一切在远方的人，就是主我们神所召来的人。”"
-    },
-    "路加福音 11:13": {
-        "ccb": "你们虽然不好，尚且知道拿好东西给儿女，何况天父，岂不更要把圣灵赐给求祂的人吗？”",
-        "esv": "If you then, who are evil, know how to give good gifts to your children, how much more will the heavenly Father give the Holy Spirit to those who ask him!\"",
-        "cuv": "你们虽不好，尚且知道拿好东西给儿女，何况天父岂不更将圣灵给求他的人吗？"
-    },
-    "使徒行传 8:17": {
-        "ccb": "于是使徒按手在他们头上，他们就领受了圣灵。",
-        "esv": "Then they laid their hands on them and they received the Holy Spirit.",
-        "cuv": "于是使徒按手在他们头上，他们就受了圣灵。"
-    },
-    "使徒行传 2:4": {
-        "ccb": "他们都被圣灵充满，照着圣灵所赐的口才，用别国的语言说起话来。",
-        "esv": "And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance.",
-        "cuv": "他们就都被圣灵充满，按着圣灵所赐的口才，说起别国的话来。"
-    },
-    "使徒行传 19:6": {
-        "ccb": "保罗按手在他们头上，圣灵便降在他们身上，他们就说方言，又说预言。",
-        "esv": "And when Paul had laid his hands on them, the Holy Spirit came on them, and they began speaking in tongues and prophesying.",
-        "cuv": "保罗按手在他们头上，圣灵便降在他们身上，他们就说方言又说预言。"
-    },
-    "使徒行传 2:42": {
-        "ccb": "他们都恒心遵守使徒的教导，彼此团契，擘饼，祈祷。",
-        "esv": "And they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers.",
-        "cuv": "他们都恒心遵守使徒的教训，彼此交接，掰饼，祈祷。"
-    },
-    "提摩太后书 3:16-17": {
-        "ccb": "圣经都是上帝所默示的，对于教导、责备、纠正、训练人行义都是有益的，叫属上帝的人得以完全，预备行各样的善事。",
-        "esv": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work.",
-        "cuv": "圣经都是神所默示的，于教训、督责、使人归正、教导人学义，都是有益的，叫属神的人得以完全，预备行各样的善事。"
-    },
-    "马太福音 4:4": {
-        "ccb": "耶稣回答说：“经上记着：‘人活着不是单靠食物，乃是靠上帝口里所出的一切话。’”",
-        "esv": "But he answered, \"It is written, 'Man shall not live by bread alone, but by every word that comes from the mouth of God.'\"",
-        "cuv": "\"人活着不是单靠食物，乃是靠神口里所出的一切话。\""
-    },
-    "约伯记 23:12": {
-        "ccb": "我没有偏离祂嘴唇的命令，我看重祂口中的言语，过于我需用的饮食。",
-        "esv": "I have not departed from the commandment of his lips; I have treasured the words of his mouth more than my portion of food.",
-        "cuv": "他口中的命令，我未曾违背；我看重他口中的言语，过于我需用的饮食。"
-    },
-    "彼得前书 2:2-3": {
-        "ccb": "像初生的婴孩爱慕纯净的灵奶一样，叫你们因此渐长，以致得救。你们若尝过主恩的滋味，就必如此。",
-        "esv": "Like newborn infants, long for the pure spiritual milk, that by it you may grow up into salvation— if indeed you have tasted that the Lord is good.",
-        "cuv": "要爱慕那纯净的灵奶，像才生的婴孩爱慕奶一样，叫你们因此渐长，以致得救。你们若尝过主恩的滋味，就必如此。"
-    },
-    "诗篇 119:9": {
-        "ccb": "少年人用什么洁净他的行为呢？是要遵行你的话！",
-        "esv": "How can a young man keep his way pure? By guarding it according to your word.",
-        "cuv": "少年人用什么洁净他的行为呢？是要遵行你的话。"
-    },
-    "诗篇 119:11": {
-        "ccb": "我把你的话藏在心里，免得我得罪你。",
-        "esv": "I have stored up your word in my heart, that I might not sin against you.",
-        "cuv": "我将你的话藏在心里，免得我得罪你。"
-    },
-    "雅各书 1:22": {
-        "ccb": "你们要行道，不要只是听道，自己欺骗自己。",
-        "esv": "But be doers of the word, and not hearers only, deceiving yourselves.",
-        "cuv": "只是你们要行道，不要单单听道，自己欺哄自己。"
-    },
-    "罗马书 12:2": {
-        "ccb": "不要效法这个世界，只要心意更新而变化，叫你们察验何为上帝的善良、纯全、可喜悦的旨意。",
-        "esv": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect.",
-        "cuv": "不要效法这个世界，只要心意更新而变化，叫你们察验何为神的善良、纯全、可喜悦的旨意。"
-    },
-    "以弗所书 6:18": {
-        "ccb": "靠着圣灵，随时多方祷告祈求；并要在此警醒不倦，为众圣徒祈求，",
-        "esv": "praying at all times in the Spirit, with all prayer and supplication. To that end, keep alert with all perseverance, making supplication for all the saints,",
-        "cuv": "\"你们要靠着圣灵，随时多方祷告祈求，并要在此警醒不倦，为众圣徒祈求。\""
-    },
-    "马太福音 6:9-13": {
-        "ccb": "所以，你们祷告要这样说：‘我们在天上的父：愿人都尊你的名为圣。愿你的国降临；愿你的旨意行在地上，如同行在天上。我们日用的饮食，今日赐给我们。免我们的债，如同我们免了人的债。不叫我们遇见试探；救我们脱离凶恶。因为国度、权柄、荣耀，全是你的，直到永远。阿们！’",
-        "esv": "Pray then like this: \"Our Father in heaven, hallowed be your name. Your kingdom come, your will be done, on earth as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we also have forgiven our debtors. And lead us not into temptation, but deliver us from evil.",
-        "cuv": "我们在天上的父，愿人都尊你的名为圣。愿你的国降临，愿你的旨意行在地上，如同行在天上。我们日用的饮食，今日赐给我们。免我们的债，如同我们免了人的债。不叫我们遇见试探，救我们脱离凶恶，因为国度、权柄、荣耀，全是你的，直到永远。阿们。"
-    },
-    "马太福音 6:5-6": {
-        "ccb": "“你们祷告的时候，不可像那假冒为善的人，爱站在会堂里和十字路口上祷告，故意叫人看见。我实在告诉你们，他们已经得了他们的赏赐。你祷告的时候，要进你的内屋，关上门，祷告你在暗中的父；你父在暗中察看，必然报答你。",
-        "esv": "\"And when you pray, you must not be like the hypocrites. For they love to stand and pray in the synagogues and at the street corners, that they may be seen by others. Truly, I say to you, they have received their reward. But when you pray, go into your room and shut the door and pray to your Father who is in secret. And your Father who sees in secret will reward you.",
-        "cuv": "\"你们祷告的时候，不可像假冒为善的人，爱站在会堂里和十字路口上祷告，故意叫人看见。我实在告诉你们，他们已经得了他们的赏赐。你祷告的时候，要进你的内屋，关上门，祷告你在暗中的父，你父在暗中察看，必然报答你。\""
-    },
-    "罗马书 8:26-27": {
-        "ccb": "况且，我们的软弱有圣灵帮助；我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告。鉴察人心的，晓得圣灵的意思，因为圣灵照着上帝的旨意替圣徒祈求。",
-        "esv": "Likewise the Spirit helps us in our weakness. For we do not know what to pray for as we ought, but the Spirit himself intercedes for us with groanings too deep for words. And he who searches hearts knows what is the mind of the Spirit, because the Spirit intercedes for the saints according to the will of God.",
-        "cuv": "\"况且我们的软弱有圣灵帮助，我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告。鉴察人心的，晓得圣灵的意思，因为圣灵照着神的旨意替圣徒祈求。\""
-    },
-    "约翰一书 5:14-15": {
-        "ccb": "我们若照祂的旨意求什么，祂就听我们，这是我们向祂所存坦然无惧的心。既然知道祂听我们一切所求的，就知道我们所求于祂的，无不得着。",
-        "esv": "And this is the confidence that we have toward him, that if we ask anything according to his will he hears us. And if we know that he hears us in whatever we ask, we know that we have the requests that we have asked of him.",
-        "cuv": "我们若照他的旨意求什么，他就听我们，这是我们向他所存坦然无惧的心。既然知道他听我们一切所求的，就知道我们所求于他的，无不得着。"
-    },
-    "马太福音 16:16-18": {
-        "ccb": "西门·彼得回答说：“你是基督，是永生上帝的儿子。”耶稣对他说：“西门·巴·约拿，你是有福的！因为这不是属血肉的指示你的，乃是我在天上的父指示的。我还告诉你，你是彼得，我要把我的教会建造在这磐石上；阴间的权柄不能胜过他。",
-        "esv": "Simon Peter replied, \"You are the Christ, the Son of the living God.\" And Jesus answered him, \"Blessed are you, Simon Bar-Jonah! For flesh and blood has not revealed this to you, but my Father who is in heaven. And I tell you, you are Peter, and on this rock I will build my church, and the gates of hell shall not prevail against it.",
-        "cuv": "西门彼得回答说：“你是基督，是永生神的儿子。”\n耶稣对他说：“西门巴约拿，你是有福的！因为这不是属血肉的指示你的，乃是我在天上的父指示的。我还告诉你，你是彼得，我要把我的教会建造在这磐石上，阴间的权柄不能胜过他。”"
-    },
-    "箴言 17:17": {
-        "ccb": "朋友时刻关怀，兄弟为患难而生。",
-        "esv": "A friend loves at all times, and a brother is born for adversity.",
-        "cuv": "朋友乃时常亲爱，弟兄为患难而生。"
-    },
-    "箴言 18:24": {
-        "ccb": "滥交朋友的，自取败坏；但有一朋友比弟兄更亲密。",
-        "esv": "A man of many companions may come to ruin, but there is a friend who sticks closer than a brother.",
-        "cuv": "滥交朋友的，自取败坏，但有一朋友比弟兄更亲密。"
-    },
-    "使徒行传 2:42,44-46": {
-        "ccb": "他们都恒心遵守使徒的教导，彼此团契，擘饼，祈祷。... 信的人都在一处，凡物公用，并且卖了田产、家业，照各人所需用的分给各人。他们天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭，",
-        "esv": "And they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers. ... And all who believed were together and had all things in common. And they were selling their possessions and belongings and distributing the proceeds to all, as any had need. And day by day, attending the temple together and breaking bread in their homes, they received their food with glad and generous hearts,",
-        "cuv": "都恒心遵守使徒的教训，彼此交接，擘饼，祈祷……\n信的人都在一处，凡物公用；又卖了田产，家业，照各人所需用的分给各人。\n他们天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭……"
-    },
-    "哥林多后书 6:14": {
-        "ccb": "你们和不信的原不相配，不要同负一轭。义和不义有什么相交呢？光明和黑暗有什么相通呢？",
-        "esv": "Do not be unequally yoked with unbelievers. For what partnership has righteousness with lawlessness? Or what fellowship has light with darkness?",
-        "cuv": "你们和不信的原不相配，不要同负一轭。义和不义有甚么相交呢？光明和黑暗有甚么相通呢？"
-    },
-    "约翰福音 4:23-24": {
-        "ccb": "时候将到，如今就是了，那真正拜父的，要用心灵和诚实拜祂，因为父要这样的人拜祂。上帝是个灵，所以拜祂的必须用心灵和诚实拜祂。”",
-        "esv": "But the hour is coming, and is now here, when the true worshipers will worship the Father in spirit and truth, for the Father is seeking such people to worship him. God is spirit, and those who worship him must worship in spirit and truth.\"",
-        "cuv": "时候将到，如今就是了，那真正拜父的，要用心灵和诚实拜他，因为父要这样的人拜他。神是个灵，所以拜他的必须用心灵和诚实拜他。"
-    },
-    "马太福音 28:19-20": {
-        "ccb": "所以，你们要去使万民做我的门徒，奉父、子、圣灵的名给他们施洗，教导他们遵守我吩咐你们的一切。记住，我必常与你们同在，一直到世界的末了。”",
-        "esv": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.\"",
-        "cuv": "所以你们要去，使万民作我的门徒，奉父、子、圣灵的名给他们施洗。\n凡我所吩咐你们的，都教训他们遵守，我就常与你们同在，直到世界的末了。"
-    },
-    "以弗所书 4:11-12": {
-        "ccb": "祂所赐的，有使徒，有先知，有传福音的，有牧师和教师，为要成全圣徒，各尽其职，建立基督的身体，",
-        "esv": "And he gave the apostles, the prophets, the evangelists, the shepherds and teachers, to equip the saints for the work of ministry, for building up the body of Christ,",
-        "cuv": "他所赐的，有使徒，有先知，有传福音的，有牧师和教师，为要成全圣徒，各尽其职，建立基督的身体。"
-    },
-    "彼得前书 3:15": {
-        "ccb": "只要心里尊基督为主，尊祂为圣。有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人；",
-        "esv": "but in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect.",
-        "cuv": "只要心里尊主基督为圣，有人问你们心中盼望的缘由，就要常作准备，以温柔敬畏的心回答各人。"
-    },
-    "马可福音 5:18-19": {
-        "ccb": "耶稣上船的时候，那从前被鬼附着的人恳求和耶稣同在。耶稣不许，却对他说：“你回家去，到你的亲属那里，将主为你所做的是何等大的事，是怎样怜悯你，都告诉他们。”",
-        "esv": "As he was getting into the boat, the man who had been possessed with demons begged him that he might be with him. And he did not permit him but said to him, \"Go home to your friends and tell them how much the Lord has done for you, and how he has had mercy on you.\"",
-        "cuv": "耶稣上船的时候，纳鬼附的人恳求和耶稣同在。\n耶稣不许，却对他说：“你回家去，到你的亲属那里，将主为你所作的是何等大的事，是怎样怜悯你，都告诉他们。”"
-    },
-    "启示录 12:11": {
-        "ccb": "弟兄胜过它，是因羔羊的血和自己所见证的道。他们虽至于死，也不爱惜性命。",
-        "esv": "And they have conquered him by the blood of the Lamb and by the word of their testimony, for they loved not their lives even unto death.",
-        "cuv": "弟兄胜过它，是因羔羊的血和自己所见证的道，他们虽至于死，也不爱惜性命。"
-    },
-    "罗马书 1:16": {
-        "ccb": "我不以福音为耻；这福音本是上帝的大能，要救一切相信的，先是犹太人，后是希腊人。",
-        "esv": "For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek.",
-        "cuv": "我不以福音为耻，这福音本是神的大能，要救一切相信的，先是犹太人，后是希腊人。"
-    },
-    "提摩太后书 2:2": {
-        "ccb": "你在许多见证人面前听见我所教导的，也要交托给那些忠心、能够教导别人的人。",
-        "esv": "and what you have heard from me in the presence of many witnesses entrust to faithful men, who will be able to teach others also.",
-        "cuv": "你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人。"
-    },
-    "使徒行传 2:38": {
-        "ccb": "彼得说：“你们都要悔改，奉耶稣基督的名受洗，使你们的罪得到赦免，你们就必领受所赐的圣灵。",
-        "esv": "And Peter said to them, \"Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.",
-        "cuv": "彼得说：“你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵。”"
-    },
-    "使徒行传 2:36": {
-        "ccb": "“所以，以色列全体人民应当确实知道，这位被你们钉在十字架上的耶稣，上帝已经立祂为主、为基督了。”",
-        "esv": "Let all the house of Israel therefore know for certain that God has made him both Lord and Christ, this Jesus whom you crucified.",
-        "cuv": "故此，以色列全家当确实知道，\n你们钉在十字架上的这位耶稣，\n神已经立他为主，为基督了。"
-    },
-    "罗马书 10:9": {
-        "ccb": "你若口里承认耶稣是主，心里相信上帝叫祂从死里复活，就必得救。",
-        "esv": "because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.",
-        "cuv": "你若口里认耶稣为主，心里信　神叫他从死里复活，就必得救。"
-    },
-    "路加福音 6:46": {
-        "ccb": "“你们为什么称呼我‘主啊，主啊’，却不遵行我的话呢？",
-        "esv": "\"Why do you call me 'Lord, Lord,' and not do what I tell you?",
-        "cuv": "“你们为什么称呼我‘主啊，主啊’却不遵我的话行呢？"
-    },
-    "马太福音 7:21": {
-        "ccb": "“凡称呼我‘主啊，主啊’的人不都能进天国，只有遵行我天父旨意的人才能进去。",
-        "esv": "\"Not everyone who says to me, 'Lord, Lord,' will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven.",
-        "cuv": "“凡称呼我‘主啊，主啊’的人不能都进天国；惟独遵行我天父旨意的人才能进去。"
-    },
-    "彼得前书 3:15 和修版": {
-        "ccb": "只要心里尊基督为主，尊祂为圣。",
-        "esv": "but in your hearts honor Christ the Lord as holy,",
-        "cuv": "只要心里奉主基督为圣，尊他为主。"
-    },
-    "歌罗西书 2:6": {
-        "ccb": "你们既然接受了基督耶稣为主，就要在祂里面而行。",
-        "esv": "Therefore, as you received Christ Jesus the Lord, so walk in him,",
-        "cuv": "你们既然接受了主基督耶稣，就当遵他而行。"
-    },
-    "申命记 6:4,5": {
-        "ccb": "“以色列啊，你要听！耶和华我们的上帝是独一的主。你要全心、全情、全力爱耶和华你的上帝。",
-        "esv": "\"Hear, O Israel: The LORD our God, the LORD is one. You shall love the LORD your God with all your heart and with all your soul and with all your might.",
-        "cuv": "以色列啊，你要听！耶和华我们神是独一的主。\n你要尽心、尽性、尽力爱耶和华你的神。"
-    },
-    "马太福音 22:36-38": {
-        "ccb": "“老师，律法中哪一条诫命最重要呢？”耶稣回答说：“‘你要全心、全情、全意爱主——你的上帝’，这是第一条也是最重要的诫命。",
-        "esv": "\"Teacher, which is the great commandment in the Law?\" And he said to him, \"You shall love the Lord your God with all your heart and with all your soul and with all your mind. This is the great and first commandment.",
-        "cuv": "“夫子，律法上的诫命，哪一条是最大的呢？”\n耶稣对他说：“你要尽心、尽性、尽意爱主－你的　神。这是诫命中的第一，且是最大的。"
-    },
-    "哥林多后书 7:10": {
-        "ccb": "因为按照上帝的心意忧愁会带来悔改，使人得救，永不后悔；但世俗的忧愁只会带来死亡。",
-        "esv": "For godly grief produces a repentance that leads to salvation without regret, whereas worldly grief produces death.",
-        "cuv": "因为依着神的意思忧愁，就生出没有后悔的悔改来，以致得救；但世俗的忧愁是叫人死。"
-    },
-    "诗篇 32:5": {
-        "ccb": "我向你承认我的罪，不再隐瞒我的恶。我说：“我要向耶和华承认我的过犯。”你就赦免了我的罪恶。",
-        "esv": "I acknowledged my sin to you, and I did not cover my iniquity; I said, \"I will confess my transgressions to the LORD,\" and you forgave the iniquity of my sin.",
-        "cuv": "我向你陈明我的罪，不隐瞒我的恶。\n我说：“我要向耶和华承认我的过犯”，你就赦免我的罪恶。"
-    },
-    "使徒行传 26:20": {
-        "ccb": "劝导他们悔改归向上帝，行事为人要与悔改的心相称。",
-        "esv": "but declared ... that they should repent and turn to God, performing deeds in keeping with their repentance.",
-        "cuv": "劝勉他们应当悔改归向神，行事与悔改的心相称。"
-    },
-    "马太福音 3:8": {
-        "ccb": "你们要结出与悔改相称的果子。",
-        "esv": "Bear fruit in keeping with repentance.",
-        "cuv": "你们要结出果子来，与悔改的心相称。"
-    },
-    "约翰一书 1:9": {
-        "ccb": "我们若认自己的罪，上帝是信实公义的，必赦免我们的罪，洗净我们一切的不义。",
-        "esv": "If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.",
-        "cuv": "我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。"
-    },
-    "使徒行传 3:19,20": {
-        "ccb": "所以，你们要悔改归正，使你们的罪得到涂抹，好叫主赐给你们安舒的日子，",
-        "esv": "Repent therefore, and turn back, that your sins may be blotted out, that times of refreshing may come from the presence of the Lord,",
-        "cuv": "所以，你们当悔改归正，使你们的罪得以涂抹。这样，那安舒的日子就必从主面前来到。"
-    },
-    "马太福音 18:21-22": {
-        "ccb": "那时，彼得进前来问耶稣：“主啊，如果我的弟兄得罪了我，我要饶恕他多少次呢？七次够吗？”耶稣回答说：“我告诉你，不是七次，是七十个七次。",
-        "esv": "Then Peter came up and said to him, \"Lord, how often will my brother sin against me, and I forgive him? As many as seven times?\" Jesus said to him, \"I do not say to you seven times, but seventy-seven times.",
-        "cuv": "那时彼得进前来，对耶稣说：“主阿，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”\n耶稣说：“我对你说，不是到七次，乃是到七十个七次。”"
-    },
-    "希伯来书 12:15": {
-        "ccb": "你们要谨慎，免得有人失去了上帝的恩典，免得有苦毒的根长起来扰乱你们，玷污许多人。",
-        "esv": "See to it that no one fails to obtain the grace of God; that no \"root of bitterness\" springs up and causes trouble, and by it many become defiled;",
-        "cuv": "又要谨慎，恐怕有人失了神的恩；恐怕有毒根生出来扰乱你们，因此叫众人沾染污秽。"
-    }
+  "马可福音 1:17": {
+    "cuv": "耶稣对他们说：“来跟从我，我要叫你们得人如得鱼一样。”",
+    "ccb": "耶稣对他们说：“来跟从我！我要使你们成为得人的渔夫。”",
+    "csb": "耶稣就对他们说：“来跟从我！我将要使你们成为得人的渔夫。”",
+    "esv": "And Jesus said to them, “Follow me, and I will make you become fishers of men.”"
+  },
+  "以弗所书 2:8-9": {
+    "cuv": "你们得救是本乎恩，也因着信。这并不是出于自己，乃是神所赐的；也不是出于行为，免得有人自夸。",
+    "ccb": "你们得救是靠恩典，凭信心。这不是出于你们自己，而是上帝的礼物；也不是由于你们的行为，以免有人自夸。",
+    "csb": "你们得救确实是藉着恩典、藉着信，这不是出于你们自己，而是神的恩赐；也不是本于行为，免得有人自夸。",
+    "esv": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast."
+  },
+  "提摩太后书 2:19": {
+    "cuv": "然而，神坚固的根基立住了，上面有这印记说：“主认识谁是他的人”，又说：“凡称呼主名的人总要离开不义。”",
+    "ccb": "然而，上帝所立的坚实根基永不动摇，这根基上刻着：“主认识谁是属于祂的人”，“凡自称是属于主的人都要离弃罪恶。”",
+    "csb": "不过神坚固的根基始终确立，上面有这样的印记：“主认识那些属于自己的人”还有“所有称呼主名的人都要离开不义”。",
+    "esv": "But God's firm foundation stands, bearing this seal: “The Lord knows those who are his,” and, “Let everyone who names the name of the Lord depart from iniquity.”"
+  },
+  "约书亚记 1:8": {
+    "cuv": "这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行这书上所写的一切话。如此，你的道路就可以亨通，凡事顺利。",
+    "ccb": "你要日夜思想这部律法书，不可离口，以便谨慎遵行书上的一切记载。这样，你的道路必亨通，凡事顺利。",
+    "csb": "不要让这律法书离开你的口，而要昼思夜想，好使你谨守遵行其中所记的一切。这样你的道路才会顺利，你才会通达。",
+    "esv": "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night, so that you may be careful to do according to all that is written in it. For then you will make your way prosperous, and then you will have good success."
+  },
+  "马太福音 28:18-20": {
+    "cuv": "耶稣进前来，对他们说：“天上地下所有的权柄都赐给我了。所以你们要去，使万民做我的门徒，奉父、子、圣灵的名给他们施洗，凡我所吩咐你们的，都教训他们遵守。我就常与你们同在，直到世界的末了。”",
+    "ccb": "耶稣上前对门徒说：“天上地下所有的权柄都交给我了。所以，你们要去使万民做我的门徒，奉父、子、圣灵的名给他们施洗，教导他们遵守我吩咐你们的一切。记住，我必常与你们同在，一直到世界的末了。”",
+    "csb": "耶稣前来，对他们说：“天上和地上所有的权柄都赐给我了。所以你们要去，使万民成为我的门徒；奉父、子、圣灵的名给他们施洗；凡我所吩咐你们的，都教导他们遵守。看哪，我就天天都与你们同在，直到这世代的终结。”",
+    "esv": "And Jesus came and said to them, “All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.”"
+  },
+  "希伯来书 10:24-25": {
+    "cuv": "又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉，既知道那日子临近，就更当如此。",
+    "ccb": "我们要设法彼此相顾，激发爱心，勉励行善。不要停止聚会，像那些停止惯了的人一样，要互相鼓励，特别是看见主再来的日子近了。",
+    "csb": "让我们彼此看顾，好激励爱心和美好的工作。你们不要放弃自己的聚会，像某些人所习惯的那样，而要彼此鼓励；你们既然看见那日子临近，就更应该这样。",
+    "esv": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near."
+  },
+  "雅各书 5:16": {
+    "cuv": "所以你们要彼此认罪，互相代求，使你们可以得医治。义人祈祷所发的力量是大有功效的。",
+    "ccb": "所以，你们要彼此认罪，互相代祷，以便得到医治。义人的祷告有极大的力量和功效。",
+    "csb": "所以你们当彼此认罪，彼此代求，好使你们得痊愈。义人所做的祈祷是大有力量的。",
+    "esv": "Therefore, confess your sins to one another and pray for one another, that you may be healed. The prayer of a righteous person has great power as it is working."
+  },
+  "彼得前书 4:10": {
+    "cuv": "各人要照所得的恩赐彼此服事，作神百般恩赐的好管家。",
+    "ccb": "你们要作上帝恩赐的好管家，利用各自所得的恩赐彼此服侍。",
+    "csb": "每个人要照着自己所领受的恩赐来彼此服事，做神各种恩典的好管家。",
+    "esv": "As each has received a gift, use it to serve one another, as good stewards of God's varied grace:"
+  },
+  "罗马书 1:18": {
+    "cuv": "原来，神的忿怒从天上显明在一切不虔不义的人身上，就是那些行不义阻挡真理的人。",
+    "ccb": "原来，上帝的烈怒从天上显明在一切不虔不义的人身上，就是那些行不义阻挡真理的人。",
+    "csb": "要知道，人用不公义抵挡真理，神的震怒就从天上显明在人的一切不敬虔和不公义上。",
+    "esv": "For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men, who by their unrighteousness suppress the truth."
+  },
+  "约翰福音 3:16": {
+    "cuv": "“神爱世人，甚至将他的独生子赐给他们，叫一切信他的，不致灭亡，反得永生。”",
+    "ccb": "“因为上帝爱世人，甚至将祂的独生子赐给他们，叫一切信祂的人不致灭亡，反得永生。”",
+    "csb": "“神爱世人，甚至赐下他的独生子，好让所有信他的人不至于灭亡，反得永恒的生命，”",
+    "esv": "“For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.”"
+  },
+  "以赛亚书 59:1-2": {
+    "cuv": "耶和华的膀臂并非缩短，不能拯救，耳朵并非发沉，不能听见，但你们的罪孽使你们与神隔绝；你们的罪恶使他掩面不听你们。",
+    "ccb": "耶和华的臂膀并非太短以致不能拯救，耳朵并非太背以致听不见。你们的罪恶使你们与上帝隔绝，你们的罪恶使祂掩面不听你们的祈求。",
+    "csb": "看哪！不是耶和华的手臂缩短了不能拯救，也不是耶和华的耳朵发沉不能听见；而是你们的罪孽使你们与你们的神隔绝，是你们的罪恶使他向你们隐藏了脸，不垂听你们。",
+    "esv": "Behold, the LORD's hand is not shortened, that it cannot save, or his ear dull, that it cannot hear; but your iniquities have made a separation between you and your God, and your sins have hidden his face from you so that he does not hear."
+  },
+  "马太福音 5:21-22": {
+    "cuv": "“你们听见有吩咐古人的话，说：‘不可杀人’；又说：‘凡杀人的难免受审判。’ 只是我告诉你们，凡向弟兄动怒的，难免受审判；凡骂弟兄是拉加的，难免公会的审判；凡骂弟兄是魔利的，难免地狱的火。”",
+    "ccb": "“你们听过吩咐古人的话：‘不可杀人，杀人的要受审判。’但我告诉你们，凡向弟兄发怒的，要受审判；凡骂弟兄是废物的，要受公会审判；凡骂弟兄是蠢货的，难免地狱的火。”",
+    "csb": "“你们听过那吩咐古人的话：‘不可杀人。杀人的，当遭受审判。’但是我告诉你们：所有向他弟兄发怒的，当遭受审判；骂他弟兄‘废物’的，当遭受议会的审判；骂‘蠢货’的，当遭受烈火的地狱。”",
+    "esv": "“You have heard that it was said to those of old, ‘You shall not murder; and whoever murders will be liable to judgment.’ But I say to you that everyone who is angry with his brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says, ‘You fool!’ will be liable to the hell of fire.”"
+  },
+  "马太福音 5:27-30": {
+    "cuv": "“你们听见有话说：‘不可奸淫。’只是我告诉你们，凡看见妇女就动淫念的，这人心里已经与她犯奸淫了。若是你的右眼叫你跌倒，就剜出来丢掉，宁可失去百体中的一体，不叫全身丢在地狱里。若是右手叫你跌倒，就砍下来丢掉，宁可失去百体中的一体，不叫全身下入地狱。”",
+    "ccb": "“你们听过这样的话：‘不可通奸。’但我告诉你们，凡看见妇女就动淫念的，他在心里已经与她通奸了。如果你的右眼叫你犯罪，就剜出来丢掉！宁可失去身体的一部分，也比整个人被丢进地狱好。如果你的右手叫你犯罪，就砍下来丢掉！宁可失去身体的一部分，也比整个人下地狱好。”",
+    "csb": "“你们听过那吩咐古人的话：‘不可通奸。’但是我告诉你们：凡看女人而对她动淫念的，这个人心里已经与她通奸了。如果你的右眼使你绊倒，就把它剜出来丢掉；宁可失去身体的一部分，也不使整个身体被丢进地狱。如果你的右手使你绊倒，就把它砍下来丢掉；宁可失去身体的一部分，也不使整个身体被丢进地狱。”",
+    "esv": "\"You have heard that it was said, 'You shall not commit adultery.' But I say to you that everyone who looks at a woman with lustful intent has already committed adultery with her in his heart. If your right eye causes you to sin, tear it out and throw it away. For it is better that you lose one of your members than that your whole body be thrown into hell. And if your right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that your whole body go into hell.\""
+  },
+  "罗马书 6:23": {
+    "cuv": "因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。",
+    "ccb": "因为罪的代价是死亡，而上帝藉着我们的主基督耶稣赐下的礼物则是永生。",
+    "csb": "因为罪的工价就是死；但神的恩赐，在我们的主基督耶稣里，却是永恒的生命。",
+    "esv": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."
+  },
+  "罗马书 3:23": {
+    "cuv": "因为世人都犯了罪，亏缺了神的荣耀；",
+    "ccb": "因为世人都犯了罪，亏欠上帝的荣耀，",
+    "csb": "要知道，每个人都犯了罪，亏缺了神的荣耀；",
+    "esv": "for all have sinned and fall short of the glory of God,"
+  },
+  "创世记 1:27": {
+    "cuv": "神就照着自己的形像造人，乃是照着他的形像造男造女。",
+    "ccb": "于是，上帝照着自己的形象创造了人，就是照着上帝的形象创造了人，造了男人和女人。",
+    "csb": "于是，神照着自己的形象创造人，照着神的形象创造了人，他创造了男人和女人。",
+    "esv": "So God created man in his own image, in the image of God he created him; male and female he created them."
+  },
+  "以赛亚书 53:10": {
+    "cuv": "耶和华却定意将他压伤，使他受痛苦。耶和华以他为赎罪祭。他必看见后裔，并且延长年日。耶和华所喜悦的事必在他手中亨通。",
+    "ccb": "然而，耶和华定意将他压伤，使他受痛苦。耶和华让他作赎罪祭。他必看见自己的后裔，并且长寿。耶和华的旨意必在他手中实现。",
+    "csb": "原来，耶和华的意愿是要压伤他，使他受痛楚。当他把自己的性命作为赎罪祭时，他就必看见后裔，并且年日延绵；耶和华所喜悦的必在他手中兴盛。",
+    "esv": "Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an offering for guilt, he shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand."
+  },
+  "哥林多后书 5:21": {
+    "cuv": "神使那无罪的，替我们成为罪，好叫我们在他里面成为神的义。",
+    "ccb": "上帝使无罪的基督担当我们的罪，使我们可以藉着祂被上帝称为义人。",
+    "csb": "神使那位没有罪的替我们成为罪，好使我们在他里面成为神的义。",
+    "esv": "For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God."
+  },
+  "罗马书 5:8": {
+    "cuv": "惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了。",
+    "ccb": "但基督在我们还做罪人的时候为我们死，上帝的爱就这样显明了。",
+    "csb": "但是，当我们还是罪人的时候，基督就替我们死了。神的爱就在此向我们显明了。",
+    "esv": "but God shows his love for us in that while we were still sinners, Christ died for us."
+  },
+  "以弗所书 1:7": {
+    "cuv": "我们借这爱子的血得蒙救赎，过犯得以赦免，乃是照他丰富的恩典。",
+    "ccb": "我们藉着爱子的血蒙救赎，过犯得到赦免，这都是出于上帝丰富的恩典。",
+    "csb": "在他里面，我们藉着他的血，得蒙救赎、过犯得到赦免，都是出于神恩典的丰盛。",
+    "esv": "In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace,"
+  },
+  "以弗所书 2:13": {
+    "cuv": "你们从前远离神的人，如今却在基督耶稣里，靠着他的血，已经得亲近了。",
+    "ccb": "你们从前远离上帝的人，如今在基督耶稣里，靠着祂的血已经得亲近了。",
+    "csb": "但如今，在基督耶稣里，你们这些从前在远处的人，藉着基督的血，已经被带到近处了。",
+    "esv": "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ."
+  },
+  "约翰福音 1:12": {
+    "ccb": "凡接受祂的，就是信祂名的人，祂就赐给他们权柄成为上帝的儿女。",
+    "esv": "But to all who did receive him, who believed in his name, he gave the right to become children of God,"
+  },
+  "启示录 3:20": {
+    "ccb": "看啊！我站在门外敲门。如果有人听见我的声音就开门，我要进到他那里，与他一同坐席，他也与我一同坐席。",
+    "esv": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me."
+  },
+  "罗马书 10:9-10": {
+    "cuv": "你若口里认耶稣为主，心里信神叫他从死里复活，就必得救。因为，人心里相信就可以称义，口里承认就可以得救。",
+    "ccb": "你若口里承认耶稣是主，心里相信上帝叫祂从死里复活，就必得救。因为人心里相信，就可以被称为义人；口里承认，就可以得救。",
+    "csb": "你如果口里承认耶稣是主，心里相信神使他从死人中复活，就将得救。就是说，人心里相信以致称义，口里承认以致救恩，",
+    "esv": "because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes and is justified, and with the mouth one confesses and is saved."
+  },
+  "哥林多后书 5:17": {
+    "cuv": "若有人在基督里，他就是新造的人，旧事已过，都变成新的了。",
+    "ccb": "因此，若有人在基督里，他就是新造的人，旧事已过，都变成新的了。",
+    "csb": "因此，如果有人在基督里，他就是新造的人；旧的已经过去，看哪，一切都成为新的了！",
+    "esv": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come."
+  },
+  "使徒行传 2:41": {
+    "cuv": "于是领受他话的人就受了洗。那一天，门徒约添了三千人。",
+    "ccb": "于是，那些接受他话的人都受了洗，那一天门徒增加了约三千人。",
+    "csb": "于是，接受他话的人就受了洗；那一天大约增加了三千人。",
+    "esv": "So those who received his word were baptized, and there were added that day about three thousand souls."
+  },
+  "罗马书 6:1-4": {
+    "cuv": "这样，怎么说呢？我们可以仍在罪中，叫恩典显多吗？断乎不可！我们在罪上死了的人，岂可仍在罪中活着呢？岂不知我们这受洗归入基督耶稣的人是受洗归入他的死吗？所以，我们藉着洗礼归入死，和他一同埋葬，原是叫我们一举一动有新生的样式，像基督藉着父的荣耀从死里复活一样。",
+    "ccb": "这样，我们该怎么说呢？我们可以继续犯罪，好叫恩典增多吗？绝不可以！我们这些向罪死了的人，怎能继续活在罪中呢？难道你们不知道，我们受洗归入基督耶稣的人，就是受洗归入祂的死吗？所以，我们藉着洗礼归入死，与祂同葬，为的是要我们过新生命的生活，像基督藉着父的荣耀从死里复活一样。",
+    "csb": "那么，我们怎么说呢？我们可以留在罪中，好让恩典增多吗？绝对不可！我们向罪死了的人，怎么能继续活在罪中呢？难道你们不明白，所有受洗归入基督耶稣的人，就是受洗归入了他的死吗？所以，我们藉着洗礼归入死，与他一同埋葬，好使我们也能以生命的新样式行事为人，就像基督藉着父的荣耀从死人中复活那样。",
+    "esv": "What shall we say then? Are we to continue in sin that grace may abound? By no means! How can we who died to sin still live in it? Do you not know that all of us who have been baptized into Christ Jesus were baptized into his death? We were buried therefore with him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life."
+  },
+  "约翰福音 16:7,13": {
+    "cuv": "然而，我将真情告诉你们，我去是与你们有益的；我若不去，保惠师就不到你们这里来；我若去，就差他来。只等真理的圣灵来了，他要引导你们明白一切的真理；因为他不是凭自己说的，乃是把他所听见的都说出来，并要把将来的事告诉你们。",
+    "ccb": "然而，我把实情告诉你们，我去对你们是有益的，因为如果我不去，护慰者就不会来，我去了就会派祂到你们这里来。等到真理之灵来了，祂会引导你们，让你们明白一切的真理。祂不凭自己说话，而是把祂所听见的和有关将来的事告诉你们。",
+    "csb": "但我把真相告诉你们：我离去对你们是有益处的，因为我如果不去，慰助者就不会到你们这里来；如果我去了，我就会派遣他到你们这里来。不过当那位真理的灵来了，他就会引导你们进入一切真理。那时，他不会凭着自己说话，只把所听到的说出来，并且把那些就要来的事传讲给你们。",
+    "esv": "Nevertheless, I tell you the truth: it is to your advantage that I go away, for if I do not go away, the Helper will not come to you. But if I go, I will send him to you. When the Spirit of truth comes, he will guide you into all the truth, for he will not speak on his own authority, but whatever he hears he will speak, and he will declare to you the things that are to come."
+  },
+  "使徒行传 1:8": {
+    "cuv": "“但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地，和撒马利亚，直到地极，作我的见证。”",
+    "ccb": "“但圣灵降临在你们身上后，你们必得到能力，在耶路撒冷、犹太全境和撒玛利亚，直到地极，做我的见证人。”",
+    "csb": "“不过圣灵临到你们的时候，你们将得着能力，并且要在耶路撒冷，在犹太和撒玛利亚全地，直到地极，做我的见证人。”",
+    "esv": "“But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.”"
+  },
+  "使徒行传 2:38-39": {
+    "cuv": "彼得说：“你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵。因为这应许是给你们和你们的儿女，并一切在远方的人，就是主我们神所召来的。”",
+    "ccb": "彼得说：“你们都要悔改，奉耶稣基督的名受洗，使你们的罪得到赦免，你们就必领受所赐的圣灵。因为这应许是给你们和你们的儿女，并一切在远方的人，就是主——我们的上帝所召来的。”",
+    "csb": "彼得对他们说：“你们应当悔改，每一个人都当奉耶稣基督的名受洗，使你们的罪得赦免，你们就将领受所赐的圣灵。因为这应许是给你们和你们的儿女，以及所有远处的人，就是主我们的神所召来的人。”",
+    "esv": "And Peter said to them, \"Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. For the promise is for you and for your children and for all who are far off, everyone whom the Lord our God calls to himself.\""
+  },
+  "路加福音 11:13": {
+    "cuv": "“你们虽然不好，尚且知道拿好东西给儿女；何况天父，岂不更将圣灵给求他的人吗？”",
+    "ccb": "“你们虽然不好，尚且知道拿好东西给儿女，何况天父，岂不更要把圣灵赐给求祂的人吗？”",
+    "csb": "“所以，如果你们做为恶人也知道把好的东西给自己的儿女，更何况天上的父要赐圣灵给求他的人呢！”",
+    "esv": "“If you then, who are evil, know how to give good gifts to your children, how much more will the heavenly Father give the Holy Spirit to those who ask him!”"
+  },
+  "使徒行传 8:17": {
+    "cuv": "于是使徒按手在他们头上，他们就受了圣灵。",
+    "ccb": "于是使徒按手在他们头上，他们就领受了圣灵。",
+    "csb": "于是彼得和约翰按手在他们身上，他们就领受了圣灵。",
+    "esv": "Then they laid their hands on them and they received the Holy Spirit."
+  },
+  "使徒行传 2:4": {
+    "cuv": "他们就都被圣灵充满，按着圣灵所赐的口才说起别国的话来。",
+    "ccb": "他们都被圣灵充满，照着圣灵所赐的口才，用别国的语言说起话来。",
+    "csb": "他们都被圣灵充满，就照着圣灵所赐的话语开始说出别种语言。",
+    "esv": "And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance."
+  },
+  "使徒行传 19:6": {
+    "cuv": "保罗按手在他们头上，圣灵便降在他们身上，他们就说方言，又说预言（或作：又讲道）。",
+    "ccb": "保罗把手按在他们身上时，圣灵便降在他们身上，他们就说方言，讲上帝的信息。",
+    "csb": "保罗按手在他们身上，圣灵就临到了他们，他们就说起语言，又说预言。",
+    "esv": "And when Paul had laid his hands on them, the Holy Spirit came on them, and they began speaking in tongues and prophesying."
+  },
+  "使徒行传 2:42": {
+    "cuv": "都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。",
+    "ccb": "他们都恒心遵守使徒的教导，彼此团契，擘饼，祈祷。",
+    "csb": "他们恒心持守使徒们的教训，彼此团契、掰饼、祷告。",
+    "esv": "And they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers."
+  },
+  "提摩太后书 3:16-17": {
+    "cuv": "圣经都是神所默示的，于教训、督责、使人归正、教导人学义都是有益的，叫属神的人得以完全，预备行各样的善事。",
+    "ccb": "圣经都是上帝所默示的，对于教导、责备、纠正、训练人行义都是有益的，叫属上帝的人得以完全，预备行各样的善事。",
+    "csb": "圣经都是神所默示的，对于教导、责备、规正、在义中的训练都是有益处的，要使属神的人完备，为一切美善的工作，装备齐全。",
+    "esv": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work."
+  },
+  "马太福音 4:4": {
+    "cuv": "耶稣却回答说：“经上记着说：人活着，不是单靠食物，乃是靠神口里所出的一切话。”",
+    "ccb": "耶稣回答说：“经上记着：‘人活着不是单靠食物，乃是靠上帝口里所出的一切话。’”",
+    "csb": "耶稣回答说：“经上记着：‘人活着不是单靠食物，而是靠神口里所出的每一句话。’”",
+    "esv": "But he answered, “It is written, “‘Man shall not live by bread alone, but by every word that comes from the mouth of God.’””"
+  },
+  "约伯记 23:12": {
+    "cuv": "他嘴唇的命令，我未曾背弃；我看重他口中的言语，过于我需用的饮食。",
+    "ccb": "我没有偏离祂嘴唇的命令，我看重祂口中的言语，过于我需用的饮食。",
+    "csb": "他嘴唇的诫命，我未曾背弃；我珍藏他口中的言语，胜过日用的食物。",
+    "esv": "I have not departed from the commandment of his lips; I have treasured the words of his mouth more than my portion of food."
+  },
+  "彼得前书 2:2-3": {
+    "cuv": "就要爱慕那纯净的灵奶，像才生的婴孩爱慕奶一样，叫你们因此渐长，以致得救。你们若尝过主恩的滋味，就必如此。",
+    "ccb": "像初生的婴孩爱慕纯净的灵奶一样，叫你们因此渐长，以致得救。你们若尝过主恩的滋味，就必如此。",
+    "csb": "要像刚出生的婴孩一样，爱慕那纯净的话语之奶，好使你们藉着它成长，以至于救恩，因为你们尝过主仁慈的滋味。",
+    "esv": "Like newborn infants, long for the pure spiritual milk, that by it you may grow up into salvation — if indeed you have tasted that the Lord is good."
+  },
+  "诗篇 119:9": {
+    "cuv": "少年人用什么洁净他的行为呢？是要遵行你的话！",
+    "ccb": "青年如何保持纯洁呢？就是要遵守你的话。",
+    "csb": "少年人如何保持自己的行为纯洁呢？就是要遵守你的话语！",
+    "esv": "How can a young man keep his way pure? By guarding it according to your word."
+  },
+  "诗篇 119:11": {
+    "cuv": "我将你的话藏在心里，免得我得罪你。",
+    "ccb": "我把你的话藏在心里，免得我得罪你。",
+    "csb": "我将你的话语珍藏在我心里，免得我得罪你。",
+    "esv": "I have stored up your word in my heart, that I might not sin against you."
+  },
+  "雅各书 1:22": {
+    "cuv": "只是你们要行道，不要单单听道，自己欺哄自己。",
+    "ccb": "你们要行道，不要只是听道，自己欺骗自己。",
+    "csb": "你们要成为这话语的实行者，不要只成为听者而欺骗自己。",
+    "esv": "But be doers of the word, and not hearers only, deceiving yourselves."
+  },
+  "罗马书 12:2": {
+    "cuv": "不要效法这个世界，只要心意更新而变化，叫你们察验何为神的善良、纯全、可喜悦的旨意。",
+    "ccb": "你们不可追随世界的潮流，要随着思想的不断更新而改变，这样就能明辨上帝的旨意，知道什么是良善、纯全、蒙祂悦纳的。",
+    "csb": "不要效法这世代，要藉着理性的更新而改变，使你们可以分辨什么是神的旨意——那美善、可喜悦、完美的旨意。",
+    "esv": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect."
+  },
+  "以弗所书 6:18": {
+    "cuv": "靠着圣灵，随时多方祷告祈求；并要在此警醒不倦，为众圣徒祈求，",
+    "ccb": "要靠着圣灵随时多方祷告和祈求，警醒不怠地为众圣徒祷告。",
+    "csb": "你们要以各样的祷告和祈求，藉着圣灵时刻祈祷；而且为此警醒，以极大的忍耐，为所有圣徒祈求，",
+    "esv": "praying at all times in the Spirit, with all prayer and supplication. To that end, keep alert with all perseverance, making supplication for all the saints,"
+  },
+  "马太福音 6:9-13": {
+    "cuv": "所以，你们祷告要这样说：我们在天上的父：愿人都尊你的名为圣。愿你的国降临；愿你的旨意行在地上，如同行在天上。我们日用的饮食，今日赐给我们。免我们的债，如同我们免了人的债。不叫我们遇见试探；救我们脱离凶恶。因为国度、权柄、荣耀，全是你的，直到永远。阿们！",
+    "ccb": "“你们应当这样祷告，“‘我们天上的父，愿人们都尊崇你的圣名，愿你的国度降临，愿你的旨意在地上成就，就像在天上成就一样。求你今天赐给我们日用的饮食。饶恕我们的罪，就像我们饶恕了得罪我们的人。不要让我们遇见诱惑，救我们脱离那恶者。因为国度、权柄、荣耀都是你的，直到永远。阿们！’”",
+    "csb": "“因此，你们要这样祷告：我们在天上的父，愿你的名被尊为圣，愿你的国度来临。愿你的旨意行在地上，如同行在天上。我们日用的食粮，愿你今天赐给我们。愿你饶恕我们的亏欠，如同我们也饶恕了亏欠我们的人。不要让我们陷入试探，救我们脱离那恶者。因为国度、权柄、荣耀，全是你的，直到永远！阿们。”",
+    "esv": "Pray then like this: “Our Father in heaven, hallowed be your name. Your kingdom come, your will be done, on earth as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we also have forgiven our debtors. And lead us not into temptation, but deliver us from evil.”"
+  },
+  "马太福音 6:5-6": {
+    "cuv": "“你们祷告的时候，不可像那假冒为善的人，爱站在会堂里和十字路口上祷告，故意叫人看见。我实在告诉你们，他们已经得了他们的赏赐。你祷告的时候，要进你的内屋，关上门，祷告你在暗中的父；你父在暗中察看，必然报答你。”",
+    "ccb": "“你们祷告时，不要像伪君子那样。他们喜欢站在会堂里和十字路口上公开祷告，故意让人看见。我实在告诉你们，他们得到的赏赐不过是人的赞赏。你们祷告的时候，要进入内室，关上门，向你们肉眼看不见的父祈祷，鉴察隐秘事的父必赏赐你们。”",
+    "csb": "“你们祷告的时候，不要像那些伪善的人；他们喜欢站在会堂里和十字路口上祷告，好让人们看见。我确实地告诉你们：他们已经得到了他们的报偿。但你祷告的时候，要进入你的内室，关上门，向你在隐密中的父祷告；你的父在隐密中察看，就将回报你。”",
+    "esv": "\"And when you pray, you must not be like the hypocrites. For they love to stand and pray in the synagogues and at the street corners, that they may be seen by others. Truly, I say to you, they have received their reward. But when you pray, go into your room and shut the door and pray to your Father who is in secret. And your Father who sees in secret will reward you.\""
+  },
+  "罗马书 8:26-27": {
+    "cuv": "况且，我们的软弱有圣灵帮助；我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告。鉴察人心的，晓得圣灵的意思，因为圣灵照着神的旨意替圣徒祈求。",
+    "ccb": "况且，我们软弱的时候，有圣灵帮助我们。我们本来不知道怎样祷告，但圣灵亲自用说不出来的叹息替我们祈祷。洞悉人心的上帝知道圣灵的意思，因为圣灵是照着上帝的旨意替圣徒祈祷。",
+    "csb": "况且，圣灵也照样扶助我们的软弱。事实上，我们不知道该祷告什么、如何祷告，但圣灵却亲自用说不出的叹息，为我们代求。而且，洞察人心的那一位，知道圣灵的意念是什么，因为圣灵是按神的意思为圣徒代求的。",
+    "esv": "Likewise the Spirit helps us in our weakness. For we do not know what to pray for as we ought, but the Spirit himself intercedes for us with groanings too deep for words. And he who searches hearts knows what is the mind of the Spirit, because the Spirit intercedes for the saints according to the will of God."
+  },
+  "约翰一书 5:14-15": {
+    "cuv": "我们若照他的旨意求什么，他就听我们，这是我们向他所存坦然无惧的心。既然知道他听我们一切所求的，就知道我们所求于他的，无不得着。",
+    "ccb": "我们若按着上帝的旨意祈求，祂必垂听，这是我们对上帝的信心。我们既然知道上帝垂听我们一切的祈求，就知道我们能得到所求的。",
+    "csb": "我们对神所怀的确信是这样的：如果我们按照他的旨意求什么，他就垂听我们。如果我们已经知道凡是我们所求的他都垂听，我们就知道我们已经拥有了向他所求的。",
+    "esv": "And this is the confidence that we have toward him, that if we ask anything according to his will he hears us. And if we know that he hears us in whatever we ask, we know that we have the requests that we have asked of him."
+  },
+  "马太福音 16:16-18": {
+    "cuv": "西门‧彼得回答说：“你是基督，是永生神的儿子。”耶稣对他说：“西门‧巴‧约拿，你是有福的！因为这不是属血肉的指示你的，乃是我在天上的父指示的。我还告诉你，你是彼得，我要把我的教会建造在这磐石上；阴间的权柄不能胜过他。”",
+    "ccb": "西门·彼得回答说：“你是基督，是永活上帝的儿子！”耶稣对他说：“约拿的儿子西门啊，你是有福的！因为这件事不是属血肉的人告诉你的，而是我天上的父启示你的。我告诉你，你是彼得，我要在这磐石上建立我的教会，阴间的势力不能胜过它。”",
+    "csb": "西门彼得回答说：“你是基督，是永生神的儿子！”耶稣对他说：“约拿的儿子西门，你是蒙福的，因为这不是任何人启示你的，而是我在天上的父启示你的。我还告诉你：你是彼得，我要在这磐石上建立我的教会，阴间的门不能胜过它。”",
+    "esv": "Simon Peter replied, “You are the Christ, the Son of the living God.” And Jesus answered him, “Blessed are you, Simon Bar-Jonah! For flesh and blood has not revealed this to you, but my Father who is in heaven. And I tell you, you are Peter, and on this rock I will build my church, and the gates of hell shall not prevail against it.”"
+  },
+  "箴言 17:17": {
+    "cuv": "朋友乃时常亲爱，弟兄为患难而生。",
+    "ccb": "朋友时刻关怀，兄弟为患难而生。",
+    "csb": "朋友会时时关爱，兄弟为患难而生。",
+    "esv": "A friend loves at all times, and a brother is born for adversity."
+  },
+  "箴言 18:24": {
+    "cuv": "滥交朋友的，自取败坏；但有一朋友比弟兄更亲密。",
+    "ccb": "滥交友，自招损；得知己，胜手足。",
+    "csb": "朋友太多的人，会受损害；但有一知己，比兄弟更亲密。",
+    "esv": "A man of many companions may come to ruin, but there is a friend who sticks closer than a brother."
+  },
+  "使徒行传 2:42,44-46": {
+    "cuv": "都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。信的人都在一处，凡物公用；并且卖了田产、家业，照各人所需用的分给各人。他们天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭。",
+    "ccb": "他们都一心遵守使徒的教导，一起团契、掰饼、祷告。信徒聚在一起，共用所有的东西。他们把田产家业变卖了，按照各人的需要把钱分给大家。他们天天同心合意地聚集在圣殿里敬拜上帝，又在各人家中掰饼聚会，以欢喜、慷慨的心分享食物，",
+    "csb": "他们恒心持守使徒们的教训，彼此团契、掰饼、祷告。所有信了的人都在一处，凡物公用。他们变卖财产和财物，按照各人的需要分给大家。他们同心合意，天天在圣殿里恒切地相聚，又一家一家地掰饼，怀着喜乐和真诚的心用饭。",
+    "esv": "And they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers. And all who believed were together and had all things in common. And they were selling their possessions and belongings and distributing the proceeds to all, as any had need. And day by day, attending the temple together and breaking bread in their homes, they received their food with glad and generous hearts."
+  },
+  "哥林多后书 6:14": {
+    "cuv": "你们和不信的原不相配，不要同负一轭。义和不义有什么相交呢？光明和黑暗有什么相通呢？",
+    "ccb": "不要和非信徒同负一轭，因为公义和不法怎能合作呢？光明和黑暗怎能共存呢？",
+    "csb": "你们不可与不信的人同负一轭。公义和罪恶到底有什么相通呢？光明与黑暗有什么相合呢？",
+    "esv": "Do not be unequally yoked with unbelievers. For what partnership has righteousness with lawlessness? Or what fellowship has light with darkness?"
+  },
+  "约翰福音 4:23-24": {
+    "cuv": "“时候将到，如今就是了，那真正拜父的，要用心灵和诚实拜他，因为父要这样的人拜他。”神是个灵，所以拜他的必须用心灵和诚实拜他。",
+    "ccb": "“时候快到了，其实就是现在，真正敬拜父的，要用心灵按真理敬拜祂，因为父寻找的正是这样敬拜祂的人。上帝是灵，所以必须用心灵按真理敬拜祂。”",
+    "csb": "“然而，时候就要到了，现在就是了！那时真正敬拜的人，要在灵里和真理中敬拜父，因为父就是想要这样的人来敬拜他。神是灵，敬拜他的人必须在灵里和真理中敬拜。”",
+    "esv": "“But the hour is coming, and is now here, when the true worshipers will worship the Father in spirit and truth, for the Father is seeking such people to worship him. God is spirit, and those who worship him must worship in spirit and truth.”"
+  },
+  "马太福音 28:19-20": {
+    "cuv": "“所以，你们要去，使万民作我的门徒，奉父、子、圣灵的名给他们施洗。凡我所吩咐你们的，都教训他们遵守，我就常与你们同在，直到世界的末了。”",
+    "ccb": "“所以，你们要去使万民做我的门徒，奉父、子、圣灵的名给他们施洗，教导他们遵守我吩咐你们的一切。记住，我必常与你们同在，一直到世界的末了。”",
+    "csb": "“所以你们要去，使万民成为我的门徒；奉父、子、圣灵的名给他们施洗；凡我所吩咐你们的，都教导他们遵守。看哪，我就天天都与你们同在，直到这世代的终结。”",
+    "esv": "“Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.”"
+  },
+  "以弗所书 4:11-12": {
+    "cuv": "他所赐的，有使徒，有先知，有传福音的，有牧师和教师，为要成全圣徒，各尽其职，建立基督的身体，",
+    "ccb": "祂赐恩让一些人做使徒，一些人做先知，一些人做传福音的，一些人做牧师和教师，为要装备信徒，使他们各尽其职，建立基督的身体，",
+    "csb": "他赐下一些人做使徒，一些人做先知传道，一些人做传福音者，一些人做牧人或教师，为了要装备圣徒去做服事的工作，以建立基督的身体；",
+    "esv": "And he gave the apostles, the prophets, the evangelists, the shepherds and teachers, to equip the saints for the work of ministry, for building up the body of Christ,"
+  },
+  "彼得前书 3:15": {
+    "cuv": "只要心里尊主基督为圣。有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人；",
+    "ccb": "只要心里尊基督为主，尊祂为圣。有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人；",
+    "csb": "只要你们心里尊主基督为圣，无论谁要你们对你们里面的盼望做个交代，你们都要随时预备好答复他；",
+    "esv": "but in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect,"
+  },
+  "马可福音 5:18-19": {
+    "cuv": "耶稣上船的时候，那从前被鬼附着的人恳求和耶稣同在。耶稣不许，却对他说：“你回家去，到你的亲属那里，将主为你所做的是何等大的事，是怎样怜悯你，都告诉他们。”",
+    "ccb": "耶稣上了船准备离开的时候，那被鬼附过的人恳求耶稣让他随行。耶稣没有答应，只对他说：“回去见你的家人，将主为你所做的事和祂怜悯你的经过告诉他们吧！”",
+    "csb": "耶稣上船的时候，那曾被鬼魔附身的人恳求他，要与他在一起。耶稣没有答应，却对他说：“你回家去吧，到你的亲友那里，告诉他们主为你做了什么，以及他怎样怜悯你。”",
+    "esv": "As he was getting into the boat, the man who had been possessed with demons begged him that he might be with him. And he did not permit him but said to him, “Go home to your friends and tell them how much the Lord has done for you, and how he has had mercy on you.”"
+  },
+  "启示录 12:11": {
+    "cuv": "弟兄胜过牠，是因羔羊的血和自己所见证的道。他们虽至于死，也不爱惜性命。",
+    "ccb": "弟兄们是靠着羔羊的血和自己所见证的道战胜了它，他们甘愿牺牲，视死如归。",
+    "csb": "他们藉着羔羊的血，藉着自己所见证的话语而胜过了它，他们至死也没有爱惜自己的生命。",
+    "esv": "And they have conquered him by the blood of the Lamb and by the word of their testimony, for they loved not their lives even unto death."
+  },
+  "罗马书 1:16": {
+    "cuv": "我不以福音为耻；这福音本是神的大能，要救一切相信的，先是犹太人，后是希腊人。",
+    "ccb": "我不以福音为耻，因为这福音是上帝的大能，要拯救一切相信的人，先是犹太人，然后是希腊人。",
+    "csb": "我不以福音为耻；因为这是神的大能，使每个信的人——先是犹太人，后是希腊人——都得救。",
+    "esv": "For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek."
+  },
+  "提摩太后书 2:2": {
+    "cuv": "你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人。",
+    "ccb": "你在许多见证人面前听见我所教导的，也要交托给那些忠心、能够教导别人的人。",
+    "csb": "你要把那些在许多见证人面前从我所听见的，交托给那些忠心可靠、又有能力教导别人的人。",
+    "esv": "and what you have heard from me in the presence of many witnesses entrust to faithful men, who will be able to teach others also."
+  },
+  "使徒行传 2:38": {
+    "cuv": "彼得说：“你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵。”",
+    "ccb": "彼得说：“你们都要悔改，奉耶稣基督的名受洗，使你们的罪得到赦免，你们就必领受所赐的圣灵。”",
+    "csb": "彼得对他们说：“你们应当悔改，每一个人都当奉耶稣基督的名受洗，使你们的罪得赦免，你们就将领受所赐的圣灵。”",
+    "esv": "And Peter said to them, \"Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.\""
+  },
+  "使徒行传 2:36": {
+    "cuv": "“故此，以色列全家当确实地知道，你们钉在十字架上的这位耶稣，神已经立他为主，为基督了。”",
+    "ccb": "“所以，以色列全体人民应当确实知道，这位被你们钉在十字架上的耶稣，上帝已经立祂为主、为基督了。”",
+    "csb": "“因此，以色列全家都当确实知道：被你们钉上十字架的这位耶稣，神已经委任他为主、为基督了。”",
+    "esv": "“Let all the house of Israel therefore know for certain that God has made him both Lord and Christ, this Jesus whom you crucified.”"
+  },
+  "罗马书 10:9": {
+    "cuv": "你若口里认耶稣为主，心里信神叫他从死里复活，就必得救。",
+    "ccb": "你若口里承认耶稣是主，心里相信上帝叫祂从死里复活，就必得救。",
+    "csb": "你如果口里承认耶稣是主，心里相信神使他从死人中复活，就将得救。",
+    "esv": "because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved."
+  },
+  "路加福音 6:46": {
+    "cuv": "“你们为什么称呼我‘主啊，主啊’却不遵我的话行呢？”",
+    "ccb": "“你们为什么称呼我‘主啊，主啊’，却不遵行我的话呢？”",
+    "csb": "“你们为什么称呼我‘主啊，主啊！’却不遵行我所说的话呢？”",
+    "esv": "“Why do you call me ‘Lord, Lord,’ and not do what I tell you?”"
+  },
+  "马太福音 7:21": {
+    "cuv": "“凡称呼我‘主啊，主啊’的人不能都进天国；惟独遵行我天父旨意的人才能进去。”",
+    "ccb": "“凡称呼我‘主啊，主啊’的人不都能进天国，只有遵行我天父旨意的人才能进去。”",
+    "csb": "“不是每一个称呼我‘主啊，主啊’的人，都能进入天国；只有遵行我天父旨意的人，才能进去。”",
+    "esv": "“Not everyone who says to me, ‘Lord, Lord,’ will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven.”"
+  },
+  "彼得前书 3:15 和修版": {
+    "ccb": "只要心里尊基督为主，尊祂为圣。",
+    "esv": "but in your hearts honor Christ the Lord as holy,",
+    "cuv": "只要心里奉主基督为圣，尊他为主。"
+  },
+  "歌罗西书 2:6": {
+    "cuv": "你们既然接受了主基督耶稣，就当遵他而行，",
+    "ccb": "你们既然接受了基督耶稣为主，就要在祂里面而行。",
+    "csb": "所以，你们怎样接受了主基督耶稣，就应当怎样在他里面行事，",
+    "esv": "Therefore, as you received Christ Jesus the Lord, so walk in him,"
+  },
+  "申命记 6:4,5": {
+    "cuv": "“以色列啊，你要听！耶和华──我们神是独一的主。你要尽心、尽性、尽力爱耶和华──你的神。”",
+    "ccb": "“以色列啊，你要听！耶和华我们的上帝是独一的主。你要全心、全情、全力爱耶和华你的上帝。”",
+    "csb": "以色列啊，你要听：耶和华是我们的神，耶和华是唯一的！你要全心、全灵、全力爱耶和华你的神。",
+    "esv": "“Hear, O Israel: The LORD our God, the LORD is one. You shall love the LORD your God with all your heart and with all your soul and with all your might.”"
+  },
+  "马太福音 22:36-38": {
+    "cuv": "“夫子，律法上的诫命，哪一条是最大的呢？”耶稣对他说：“你要尽心、尽性、尽意爱主──你的神。这是诫命中的第一，且是最大的。”",
+    "ccb": "“老师，律法中哪一条诫命最重要呢？”耶稣回答说：“‘你要全心、全情、全意爱主——你的上帝’，这是第一条也是最重要的诫命。”",
+    "csb": "“老师，律法中最大的诫命是哪一条呢？”耶稣对他说：“‘你要以全心、全灵、全意爱主——你的神’，这是最大的，也是最重要的诫命。”",
+    "esv": "“Teacher, which is the great commandment in the Law?” And he said to him, “You shall love the Lord your God with all your heart and with all your soul and with all your mind. This is the great and first commandment.”"
+  },
+  "哥林多后书 7:10": {
+    "cuv": "因为依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死。",
+    "ccb": "因为按照上帝的心意忧愁会带来悔改，使人得救，永不后悔；但世俗的忧愁只会带来死亡。",
+    "csb": "因为按神的意思忧伤，就生出悔改通向救恩，是不懊悔的；可是属世界的忧伤，却带来死亡。",
+    "esv": "For godly grief produces a repentance that leads to salvation without regret, whereas worldly grief produces death."
+  },
+  "诗篇 32:5": {
+    "cuv": "我向你陈明我的罪，不隐瞒我的恶。我说：我要向耶和华承认我的过犯，你就赦免我的罪恶。（细拉）",
+    "ccb": "我向你承认我的罪，不再隐瞒我的恶。我说：“我要向耶和华承认我的过犯。”你就赦免了我的罪恶。",
+    "csb": "我向你告白我的罪，没有掩盖我的罪孽；我说：“我要为我的过犯向耶和华认罪”，你就赦免了我的罪愆。细拉",
+    "esv": "I acknowledged my sin to you, and I did not cover my iniquity; I said, “I will confess my transgressions to the LORD,” and you forgave the iniquity of my sin. Selah"
+  },
+  "使徒行传 26:20": {
+    "cuv": "先在大马士革，后在耶路撒冷和犹太全地，以及外邦，劝勉他们应当悔改归向神，行事与悔改的心相称。",
+    "ccb": "劝导他们悔改归向上帝，行事为人要与悔改的心相称。",
+    "csb": "我首先在大马士革，然后在耶路撒冷、犹太全地以及外邦人中，告诫人们要悔改，归向神，行事与悔改的心相称。",
+    "esv": "but declared first to those in Damascus, then in Jerusalem and throughout all the region of Judea, and also to the Gentiles, that they should repent and turn to God, performing deeds in keeping with their repentance."
+  },
+  "马太福音 3:8": {
+    "cuv": "你们要结出果子来，与悔改的心相称。",
+    "ccb": "你们要结出与悔改相称的果子。",
+    "csb": "你们应当结出果子，与悔改的心相称！",
+    "esv": "Bear fruit in keeping with repentance."
+  },
+  "约翰一书 1:9": {
+    "cuv": "我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。",
+    "ccb": "我们若认自己的罪，上帝是信实公义的，必赦免我们的罪，洗净我们一切的不义。",
+    "csb": "如果我们承认自己的罪孽，神是信实的、公义的，他就会赦免我们的罪孽，洁净我们脱离一切的不义。",
+    "esv": "If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness."
+  },
+  "使徒行传 3:19,20": {
+    "cuv": "所以，你们当悔改归正，使你们的罪得以涂抹，这样，那安舒的日子就必从主面前来到；主也必差遣所预定给你们的基督（耶稣）降临。",
+    "ccb": "所以，你们要悔改归正，使你们的罪得到涂抹，好叫主赐给你们安舒的日子，",
+    "csb": "所以，你们应当悔改，应当回转，使你们的罪孽被抹去，这样，更新的日子就会从主面前来到；并且他要将耶稣，就是预先指定给你们的那位基督差来。",
+    "esv": "Repent therefore, and turn back, that your sins may be blotted out, that times of refreshing may come from the presence of the Lord, and that he may send the Christ appointed for you, Jesus,"
+  },
+  "马太福音 18:21-22": {
+    "cuv": "那时，彼得进前来，对耶稣说：“主啊，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣说：“我对你说，不是到七次，乃是到七十个七次。”",
+    "ccb": "那时，彼得进前来问耶稣：“主啊，如果我的弟兄得罪了我，我要饶恕他多少次呢？七次够吗？”耶稣回答说：“我告诉你，不是七次，是七十个七次。”",
+    "csb": "那时，彼得前来问耶稣：“主啊，如果弟兄对我犯罪，我该饶恕多少次呢？到七次可以吗？”耶稣对他说：“我告诉你：不是七次，而是七十个七次。”",
+    "esv": "Then Peter came up and said to him, “Lord, how often will my brother sin against me, and I forgive him? As many as seven times?” Jesus said to him, “I do not say to you seven times, but seventy-seven times.”"
+  },
+  "希伯来书 12:15": {
+    "cuv": "又要谨慎，恐怕有人失了神的恩；恐怕有毒根生出来扰乱你们，因此叫众人沾染污秽；",
+    "ccb": "你们要谨慎，免得有人失去了上帝的恩典，免得有苦毒的根长起来扰乱你们，玷污许多人。",
+    "csb": "你们要谨慎，免得有人亏缺了神的恩典；免得有苦毒的根长起来搅扰你们，使许多人因此被污秽了；",
+    "esv": "See to it that no one fails to obtain the grace of God; that no “root of bitterness” springs up and causes trouble, and by it many become defiled;"
+  },
+  "罗马书 1:19-20": {
+    "cuv": "神的事情人所能知道的，原显明在人心里，因为神已经给他们显明。自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得，叫人无可推诿。",
+    "ccb": "有关上帝的事情，可以让人类知道的都已经显而易见，因为上帝已经向人类显明了。自从创造天地以来，上帝永恒的大能和神性是明明可知的，虽然肉眼看不见，但透过受造之物就可以领悟，因而人类毫无借口推说不知。",
+    "csb": "实际上，有关神的事，人所能知道的，在他们里面是清清楚楚的，因为神已经向他们显明了。原来，自从创世以来，神那不可见的本性，就是他永恒的大能和神性，都藉着所造之物，被人明白、被人看见，以致使人无法推诿。",
+    "esv": "For what can be known about God is plain to them, because God has shown it to them. For his invisible attributes, namely, his eternal power and divine nature, have been clearly perceived, ever since the creation of the world, in the things that have been made. So they are without excuse."
+  },
+  "希伯来书 11:3": {
+    "cuv": "我们因着信，就知道诸世界是借神话造成的；这样，所看见的并不是从显然之物造出来的。",
+    "ccb": "我们凭信心知道宇宙是借着上帝的话造成的，所以看得见的是从看不见的造出来的。",
+    "csb": "因着信，我们明白宇宙是藉着神的话语形成的，从而明白那看得见的事是从看不见的事造出来的。",
+    "esv": "By faith we understand that the universe was created by the word of God, so that what is seen was not made out of things that are visible."
+  },
+  "使徒行传 14:17": {
+    "cuv": "“然而为自己未尝不显出证据来，就如常施恩惠，从天降雨赏赐丰年，叫你们饮食饱足、满心喜乐。”",
+    "ccb": "“却从未停止用美善的事证实自己的存在。祂常施恩惠，降下甘霖，赏赐丰年，又叫你们衣食饱足，满心喜乐。”",
+    "csb": "“其实神并不是没有为自己留下证据，因为他常行美善：从天上赐给你们雨水和丰收的季节，使你们食物充足，满心喜乐。”",
+    "esv": "“Yet he did not leave himself without witness, for he did good by giving you rains from heaven and fruitful seasons, satisfying your hearts with food and gladness.”"
+  },
+  "加拉太书 4:19": {
+    "cuv": "我小子啊，我为你们再受生产之苦，直等到基督成形在你们心里。",
+    "ccb": "孩子们，为了你们，我像一位母亲再次经历生产的痛苦，一直到基督的生命在你们里面成形。",
+    "csb": "我的孩子们哪，为了你们，我再次经受临产的阵痛，直到基督在你们里面成形！",
+    "esv": "my little children, for whom I am again in the anguish of childbirth until Christ is formed in you!"
+  },
+  "使徒行传 20:27,32": {
+    "cuv": "因为神的旨意我并没有一样避讳不传给你们的。如今我把你们交托神和他恩惠的道，这道能建立你们，叫你们和一切成圣的人同得基业。",
+    "ccb": "因为上帝的整个计划，我没有向你们避而不宣。“现在，我把你们交托给上帝和祂充满恩典的道，这道能造就你们，使你们与一切圣洁的人同得产业。”",
+    "csb": "因为神的整个计划，我没有一样因畏缩而不传讲给你们。“现在我把你们交托给神和他恩典的话语。这话语能造就你们，并且在所有被分别为圣的人中间赐给你们那继业。”",
+    "esv": "for I did not shrink from declaring to you the whole counsel of God. And now I commend you to God and to the word of his grace, which is able to build you up and to give you the inheritance among all those who are sanctified."
+  },
+  "歌罗西书 1:28": {
+    "cuv": "我们传扬他，是用诸般的智慧劝诫各人，教导各人，要把各人在基督里完完全全地引到神面前。",
+    "ccb": "我们传扬基督，用各样的智慧劝诫、教导众人，使他们在基督里长大成熟，好把他们带到上帝面前。",
+    "csb": "我们传扬基督，用一切的智慧劝诫所有人，教导所有人，好让我们使所有的人在基督里成熟，能够献给神。",
+    "esv": "Him we proclaim, warning everyone and teaching everyone with all wisdom, that we may present everyone mature in Christ."
+  },
+  "彼得后书 3:18": {
+    "cuv": "你们却要在我们主救主耶稣基督的恩典和知识上有长进。愿荣耀归给他，从今直到永远！阿门。",
+    "ccb": "相反，你们要在我们的主和救主耶稣基督的恩典中不断长进，越来越认识祂。愿荣耀归给祂，从现在直到永远。阿们！",
+    "csb": "你们要在我们的主、救主耶稣基督的恩典和知识中不断长进。愿荣耀归于他，从现在直到永远之日！阿们。",
+    "esv": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and to the day of eternity. Amen."
+  },
+  "约翰福音 14:21": {
+    "cuv": "“有了我的命令又遵守的，这人就是爱我的。爱我的必蒙我父爱他，我也要爱他，并且要向他显现。”",
+    "ccb": "“接受我的命令又遵行的，就是爱我的人。爱我的，父必定爱他，我也要爱他，并且要亲自向他显现。”",
+    "csb": "“那领受我命令并遵守的人，就是爱我的。爱我的会蒙我父所爱，我也会爱他，并且会向他显明我自己。”",
+    "esv": "“Whoever has my commandments and keeps them, he it is who loves me. And he who loves me will be loved by my Father, and I will love him and manifest myself to him.”"
+  },
+  "马可福音 5:19-20": {
+    "cuv": "耶稣不许，却对他说：“你回家去到你的亲属那里，将主为你所做的是何等大的事，是怎样怜悯你，都告诉他们。”那人就走了，在低加波利传扬耶稣为他做了何等大的事，众人就都稀奇。",
+    "ccb": "耶稣没有答应，只对他说：“回去见你的家人，将主为你所做的事和祂怜悯你的经过告诉他们吧！”这人就回到低加坡里一带宣扬耶稣为他所行的奇事，大家都很惊奇。",
+    "csb": "耶稣没有答应，却对他说：“你回家去吧，到你的亲友那里，告诉他们主为你做了什么，以及他怎样怜悯你。”于是那个人离开了，开始在德卡波利斯地区传扬耶稣为他做了什么样的事。众人都感到惊奇。",
+    "esv": "And he did not permit him but said to him, “Go home to your friends and tell them how much the Lord has done for you, and how he has had mercy on you.” And he went away and began to proclaim in the Decapolis how much Jesus had done for him, and everyone marveled."
+  }
 }

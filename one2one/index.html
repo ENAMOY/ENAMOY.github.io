@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="zh-CN">
 <head>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -129,7 +128,29 @@
             transform: translateY(-2px);
         }
 </style>
-<link href="css/multilang.css" rel="stylesheet"/></head>
+<link href="css/multilang.css" rel="stylesheet"/>
+<style>
+    .translation-bar {
+        background: rgba(255,255,255,0.95);
+        padding: 12px 24px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .translation-bar .tl-label { font-size: 0.9em; color: #666; margin-right: 4px; }
+    .translation-bar button {
+        padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+        background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+    }
+    .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+    .translation-bar button.active { background: #667eea; color: white; border-color: #667eea; }
+</style>
+</head>
 <body>
 <div class="container">
 <header>
@@ -138,21 +159,26 @@
 <div class="subtitle">个人跟进及带门徒</div>
 </header>
 
-        <div class="translation-bar">
-            <span class="tl-label">🌐 圣经译本:</span>
-            <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
-            <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
-            <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
-            <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
-        </div>
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
 
 <div class="chapters">
 <a class="chapter-item" href="preface.html">
 <div class="chapter-title">前言</div>
+<div class="chapter-subtitle">一对一的由来</div>
 </a>
 <a class="chapter-item" href="intro.html">
 <div class="chapter-title">开始作门徒</div>
-<div class="chapter-subtitle">三关系</div>
+<div class="chapter-subtitle">三种关系</div>
+</a>
+<a class="chapter-item" href="prologue.html">
+<div class="chapter-title">引言：天地有主</div>
+<div class="chapter-subtitle">从所造之物与普遍恩典认识神</div>
 </a>
 <a class="chapter-item" href="chapter_1.html">
 <div class="chapter-title">新起点 得救</div>
@@ -182,28 +208,39 @@
 <div class="chapter-title">新使命 带门徒</div>
 <div class="chapter-subtitle">第7课</div>
 </a>
+<a class="chapter-item" href="epilogue.html">
+<div class="chapter-title">结语：长大成熟</div>
+<div class="chapter-subtitle">使基督成形在你们心里</div>
+</a>
 </div>
 <footer>
-<p>耶稣对他们说:"来跟从我,我要叫你们得人如得鱼一样。"</p>
-<p>(马可福音 1:17)</p>
+<p id="footerVerseText">耶稣对他们说：“来跟从我，我要叫你们得人如得鱼一样。”</p>
+<p id="footerVerseRef">（马可福音 1:17）</p>
 </footer>
 </div>
-<script>=> {
-                });
-        </script>    <script>
-        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
-        document.addEventListener('DOMContentLoaded', function() {
-            document.querySelectorAll('.tl-btn').forEach(b => {
-                b.classList.toggle('active', b.dataset.trans === currentTranslation);
-            });
+<script>
+    const FOOTER_VERSE = {"ref": "马可福音 1:17", "text": "耶稣对他们说：“来跟从我，我要叫你们得人如得鱼一样。”", "ccb": "耶稣对他们说：“来跟从我！我要使你们成为得人的渔夫。”", "csb": "耶稣就对他们说：“来跟从我！我将要使你们成为得人的渔夫。”", "esv": "And Jesus said to them, “Follow me, and I will make you become fishers of men.”", "has_data": true, "has_ccb": true, "has_csb": true, "has_esv": true};
+    const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+    let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+    function applyFooter(trans) {
+        const txt = (trans === 'cuv') ? FOOTER_VERSE.text : (FOOTER_VERSE[trans] || FOOTER_VERSE.text);
+        document.getElementById('footerVerseText').textContent = txt;
+        document.getElementById('footerVerseRef').textContent = '（马可福音 1:17' + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + '）';
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('.tl-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.trans === currentTranslation);
         });
-        function setTranslation(trans) {
-            currentTranslation = trans;
-            localStorage.setItem('one2one_translation', trans);
-            document.querySelectorAll('.tl-btn').forEach(b => {
-                b.classList.toggle('active', b.dataset.trans === trans);
-            });
-        }
-    </script>
+        applyFooter(currentTranslation);
+    });
+    function setTranslation(trans) {
+        currentTranslation = trans;
+        localStorage.setItem('one2one_translation', trans);
+        document.querySelectorAll('.tl-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.trans === trans);
+        });
+        applyFooter(trans);
+    }
+</script>
 </body>
 </html>

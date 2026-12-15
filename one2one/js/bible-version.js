@@ -178,7 +178,6 @@ class BibleVersionManager {
             }
         });
     }
-}
 
     showToast(msg) {
         var existing = document.querySelector('.bible-toast');
