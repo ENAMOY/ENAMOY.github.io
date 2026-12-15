@@ -39,6 +39,16 @@
       "esv": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near."
     }
   },
+  "5bc2a435": {
+    "ref": "马太福音 18:20",
+    "versions": {
+      "cunps": "因为无论在哪里，有两三个人奉我的名聚会，那里就有我在他们中间。”",
+      "cuv": "因为无论在哪里，有两三个人奉我的名聚会，那里就有我在他们中间。”",
+      "ccb": "因为哪里有两三个人奉我的名聚会，我就在哪里与他们同在。”",
+      "csb": "因为哪里有两三个人奉我的名聚集，我就在哪里，在他们当中。”",
+      "esv": "For where two or three are gathered in my name, there am I among them.”"
+    }
+  },
   "23f43a9e": {
     "ref": "约翰福音 4:23-24",
     "versions": {
@@ -67,6 +77,16 @@
       "ccb": "我赐给你们一条新命令：你们要彼此相爱。我怎样爱你们，你们也要怎样彼此相爱。……你们如果彼此相爱，世人就会认出你们是我的门徒。”",
       "csb": "“我给你们一条新的命令：就是要你们彼此相爱，就如我爱你们，为要使你们也彼此相爱。……如果你们彼此之间有了爱，众人从这一点就会知道你们是我的门徒了。”",
       "esv": "A new commandment I give to you, that you love one another: just as I have loved you, you also are to love one another.……By this all people will know that you are my disciples, if you have love for one another.”"
+    }
+  },
+  "3aa7375f": {
+    "ref": "彼得前书 4:8",
+    "versions": {
+      "cunps": "最要紧的是彼此切实相爱，因为爱能遮掩许多的罪。",
+      "cuv": "最要紧的是彼此切实相爱，因为爱能遮掩许多的罪。",
+      "ccb": "最重要的是要彼此真诚相爱，因为爱可以遮盖许多罪。",
+      "csb": "最要紧的是：要持守彼此之间热切的爱，因为爱能遮盖众多的罪孽。",
+      "esv": "Above all, keep loving one another earnestly, since love covers a multitude of sins."
     }
   }
 }
