@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>新恩赐 圣灵 | 一对一（十二课完整版）</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .breadcrumb {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .content h3 {
+            color: #333;
+            margin: 35px 0 20px 0;
+            font-size: 1.4em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content h4 {
+            color: #555;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        .content p {
+            color: #444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        /* 圣经经文样式 */
+        .scripture {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+        }
+
+        
+
+        
+
+        /* 导航 */
+        .navigation {
+            background: #f8f9fa;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 28px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .nav-btn.home {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn.home:hover {
+            background: #5a67d8;
+        }
+
+        .nav-btn:disabled,
+        .nav-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .content h3 {
+                font-size: 1.2em;
+            }
+
+            .scripture {
+                padding: 20px;
+            }
+
+            .navigation {
+                flex-direction: row;
+                gap: 8px;
+                justify-content: space-between;
+            }
+
+            .nav-btn {
+                width: auto;
+                flex: 1;
+                text-align: center;
+                padding: 8px 4px;
+                font-size: 0.9em;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* === 译本选择条 === */
+        .translation-bar {
+            background: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+            border-bottom: 1px solid #eee;
+        }
+        .translation-bar .tl-label { font-size: 0.9em; color: #888; margin-right: 4px; }
+        .translation-bar button {
+            padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+            background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+        }
+        .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+        .translation-bar button.active {
+            background: #667eea; color: white; border-color: #667eea;
+        }
+        /* === 经文弹窗 === */
+        .verse-modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .verse-modal-overlay.show { display: flex; }
+        .verse-modal {
+            background: white; border-radius: 15px; padding: 30px; max-width: 600px;
+            width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+        .verse-modal h3 { color: #667eea; margin-bottom: 4px; }
+        .verse-modal .vm-ref { color: #888; font-size: 0.9em; margin-bottom: 16px; }
+        .verse-modal .vm-text { line-height: 2; color: #333; font-size: 1.05em; }
+        .verse-modal .vm-trans { color: #888; font-size: 0.85em; margin-top: 12px; text-align: right; }
+        .verse-modal .btn-close { margin-top: 16px; padding: 8px 24px; background: #667eea;
+            color: white; border: none; border-radius: 8px; cursor: pointer; float: right; }
+        /* === 经文容器 === */
+        .scripture-container {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .scripture-text {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+        .scripture-ref {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: right;
+        }
+        /* 经文控制按钮 */
+        .sc-controls {
+            display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px;
+        }
+        .btn-sc {
+            padding: 4px 10px; border: 1px solid #27ae60; border-radius: 12px;
+            background: white; cursor: pointer; font-size: 0.78em; color: #27ae60; transition: all 0.2s;
+        }
+        .btn-sc:hover { background: #27ae60; color: white; }
+        .btn-sc.hidden-state { background: #27ae60; color: white; }
+        /* 内联经文按钮 */
+        .btn-verse-inline {
+            padding: 2px 6px; border: 1px solid #ddd; border-radius: 4px;
+            background: #f8f9fa; cursor: pointer; font-size: 0.75em; margin: 0 2px;
+            vertical-align: middle;
+        }
+        .btn-verse-inline:hover { background: #667eea; color: white; border-color: #667eea; }
+        /* Toast */
+        .bible-toast {
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: rgba(0,0,0,0.8); color: white; padding: 10px 24px; border-radius: 20px;
+            font-size: 0.9em; z-index: 9999; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+        }
+        .bible-toast.show { opacity: 1; }
+        @media (max-width: 768px) {
+            .translation-bar { justify-content: center; }
+        }
+
+    </style>
+<link href="css/multilang.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="breadcrumb">
+<a href="index.html">一对一·十二课</a> &gt; 新恩赐 圣灵
+</div>
+<h1>新恩赐 圣灵</h1>
+<div class="subtitle">第8课</div>
+</header>
+
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
+
+<div class="content">
+<div class="scripture-container" data-id="8e6ecc4d" data-ref="马太福音 3:11"></div>
+<p>耶稣是主、是弥赛亚、是救主。但当施洗约翰见证耶稣时，这些头衔一个也没出现——他只简单地介绍说：耶稣是将来要用圣灵为门徒施洗的那一位。谁是圣灵？为什么圣灵的洗如此重要？我们怎样才能领受圣灵的洗？这一课就来回答这些问题。</p>
+<p>神把圣灵赐给我们，是要我们成为有力的见证人——见证人不只是会说出真理，更能活出真理。离开了圣灵，我们的生命就失去能力，也不可能成为基督有力的见证。耶稣应许：圣灵会来带领我们进入一切的真理。</p>
+<div class="scripture-container" data-id="e937f2f3" data-ref="约翰福音 16:7,13"></div>
+
+<h3>得能力作见证</h3>
+<p>圣灵给我们能力，使我们成为耶稣基督的见证人——不仅传扬基督，更活出祂的生命。</p>
+<div class="scripture-container" data-id="16661415" data-ref="使徒行传 1:8"></div>
+
+<h3>神今天的应许</h3>
+<p>彼得在五旬节教导说，所赐的圣灵是神给每位蒙召信徒的应许，而不只是给当时在场的信徒：</p>
+<div class="scripture-container" data-id="9006e581" data-ref="使徒行传 2:38-39"></div>
+<p>需要留意的是，圣经也清楚教导：一个人悔改信主、重生的那一刻，就已经领受了圣灵的内住（罗 8:9：“人若没有基督的灵，就不是属基督的”；林前 12:13：“都从一位圣灵受洗，成了一个身体”）。《使徒行传》中记载圣灵以特别的方式降临、显明，是在福音开拓的关键节点上神主权的作为（如撒玛利亚、哥尼流家、以弗所），次序并不固定——有时在听道时直接浇灌，有时在按手时显明。今天，我们每个信徒都已有圣灵内住，也当不住地渴慕、凭信心祈求圣灵的充满（弗 5:18），好叫我们有能力为主作见证。</p>
+<div class="scripture-container" data-id="16661415" data-ref="使徒行传 1:8"></div>
+
+<h3>凭信心祈求</h3>
+<p>雅各说，我们得不着，是因为不求。所以领受圣灵的工作，一定要祈求，而且凭着信心求：</p>
+<div class="scripture-container" data-id="d706a1f0" data-ref="路加福音 11:13"></div>
+
+<h3>按手</h3>
+<p>在《使徒行传》的记载中，圣灵也在使徒和同工按手祷告时显明地降临：</p>
+<div class="scripture-container" data-id="77dfba1e" data-ref="使徒行传 8:17"></div>
+<div class="scripture-container" data-id="545b41c4" data-ref="使徒行传 9:17"></div>
+<div class="scripture-container" data-id="ee6e7e1f" data-ref="使徒行传 19:6"></div>
+
+<h3>属灵恩赐</h3>
+<p>伴随着圣灵的工作，会有各样属灵恩赐的彰显。在《使徒行传》的记载中，说方言是圣灵充满时常见的记号之一：</p>
+<div class="scripture-container" data-id="813c1390" data-ref="使徒行传 2:4"></div>
+<div class="scripture-container" data-id="106ec486" data-ref="使徒行传 10:44-46"></div>
+<div class="scripture-container" data-id="ee6e7e1f" data-ref="使徒行传 19:6"></div>
+
+<h3>方言和预言的恩赐</h3>
+<p>方言和预言都有造就的功用：方言造就自己，预言造就教会。</p>
+<div class="scripture-container" data-id="b7ad7858" data-ref="哥林多前书 14:1-3"></div>
+<div class="scripture-container" data-id="dc0bdd08" data-ref="哥林多前书 14:4-5"></div>
+<div class="scripture-container" data-id="6369104a" data-ref="哥林多前书 14:14-15"></div>
+<p>保罗的结论是：两样都要切慕，凡事规规矩矩地按次序行：</p>
+<div class="scripture-container" data-id="6abc49bf" data-ref="哥林多前书 14:39-40"></div>
+
+<h3>个人应用</h3>
+<ul>
+<li>你承认自己重生信主时已领受了圣灵内住吗？</li>
+<li>是否有一些属灵的恩赐已经在你的生命中显明出来了？</li>
+<li>你愿意凭信心祈求圣灵的充满，让人和你一起祷告吗？</li>
+<li>期待得胜营会！参加得胜营会之前，你需要先完成《预备得胜》。</li>
+</ul>
+<hr/>
+</div>
+
+<div class="navigation">
+<div><a class="nav-btn" href="chapter_7.html">← 上一课</a></div>
+<div><a class="nav-btn home" href="index.html">📚 目录</a></div>
+<div><a class="nav-btn" href="chapter_9.html">下一课 →</a></div>
+</div>
+</div>
+    <div class="verse-modal-overlay" id="verseModal">
+        <div class="verse-modal">
+            <h3 id="vmTitle"></h3>
+            <div class="vm-ref" id="vmRef"></div>
+            <div class="vm-text" id="vmText"></div>
+            <div class="vm-trans" id="vmTrans"></div>
+            <button class="btn-close" onclick="document.getElementById('verseModal').classList.remove('show')">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        // ====== 多译本支持 ======
+        const VERSE_DATA = {"8e6ecc4d": {"ref": "马太福音 3:11", "has_data": true, "text": "“我是用水给你们施洗，叫你们悔改；但那在我以后来的，能力比我更大，我就是给他提鞋也不配，他要用圣灵与火给你们施洗。", "ccb": "我用水给你们施洗，叫你们悔改。但在我之后，有一位比我更有能力的要来，我连给祂提鞋都不配。祂要用圣灵和火给你们施洗。", "csb": "“我用水 给你们施洗，是为了你们的 悔改。但在我之后来的那一位，是比我更强有力的，我就是为他提鞋子也不配。他要用圣灵和火给你们施洗。", "esv": "“I baptize you with water for repentance, but he who is coming after me is mightier than I, whose sandals I am not worthy to carry. He will baptize you with the Holy Spirit and fire.", "has_ccb": true, "has_csb": true, "has_esv": true}, "e937f2f3": {"ref": "约翰福音 16:7,13", "text": "然而，我将真情告诉你们，我去是与你们有益的；我若不去，保惠师就不到你们这里来；我若去，就差他来。只等真理的圣灵来了，他要引导你们明白一切的真理；因为他不是凭自己说的，乃是把他所听见的都说出来，并要把将来的事告诉你们。", "ccb": "然而，我把实情告诉你们，我去对你们是有益的，因为如果我不去，护慰者就不会来，我去了就会派祂到你们这里来。等到真理之灵来了，祂会引导你们，让你们明白一切的真理。祂不凭自己说话，而是把祂所听见的和有关将来的事告诉你们。", "csb": "但我把真相告诉你们：我离去对你们是有益处的，因为我如果不去，慰助者就不会到你们这里来；如果我去了，我就会派遣他到你们这里来。不过当那位真理的灵来了，他就会引导你们进入一切真理。那时，他不会凭着自己说话，只把所听到的说出来，并且把那些就要来的事传讲给你们。", "esv": "Nevertheless, I tell you the truth: it is to your advantage that I go away, for if I do not go away, the Helper will not come to you. But if I go, I will send him to you. When the Spirit of truth comes, he will guide you into all the truth, for he will not speak on his own authority, but whatever he hears he will speak, and he will declare to you the things that are to come.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "16661415": {"ref": "使徒行传 1:8", "text": "“但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地，和撒马利亚，直到地极，作我的见证。”", "ccb": "“但圣灵降临在你们身上后，你们必得到能力，在耶路撒冷、犹太全境和撒玛利亚，直到地极，做我的见证人。”", "csb": "“不过圣灵临到你们的时候，你们将得着能力，并且要在耶路撒冷，在犹太和撒玛利亚全地，直到地极，做我的见证人。”", "esv": "“But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.”", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "9006e581": {"ref": "使徒行传 2:38-39", "text": "彼得说：“你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵。因为这应许是给你们和你们的儿女，并一切在远方的人，就是主我们神所召来的。”", "ccb": "彼得说：“你们都要悔改，奉耶稣基督的名受洗，使你们的罪得到赦免，你们就必领受所赐的圣灵。因为这应许是给你们和你们的儿女，并一切在远方的人，就是主——我们的上帝所召来的。”", "csb": "彼得对他们说：“你们应当悔改，每一个人都当奉耶稣基督的名受洗，使你们的罪得赦免，你们就将领受所赐的圣灵。因为这应许是给你们和你们的儿女，以及所有远处的人，就是主我们的神所召来的人。”", "esv": "And Peter said to them, \"Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. For the promise is for you and for your children and for all who are far off, everyone whom the Lord our God calls to himself.\"", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "d706a1f0": {"ref": "路加福音 11:13", "text": "“你们虽然不好，尚且知道拿好东西给儿女；何况天父，岂不更将圣灵给求他的人吗？”", "ccb": "“你们虽然不好，尚且知道拿好东西给儿女，何况天父，岂不更要把圣灵赐给求祂的人吗？”", "csb": "“所以，如果你们做为恶人也知道把好的东西给自己的儿女，更何况天上的父要赐圣灵给求他的人呢！”", "esv": "“If you then, who are evil, know how to give good gifts to your children, how much more will the heavenly Father give the Holy Spirit to those who ask him!”", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "77dfba1e": {"ref": "使徒行传 8:17", "text": "于是使徒按手在他们头上，他们就受了圣灵。", "ccb": "于是使徒按手在他们头上，他们就领受了圣灵。", "csb": "于是彼得和约翰按手在他们身上，他们就领受了圣灵。", "esv": "Then they laid their hands on them and they received the Holy Spirit.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "545b41c4": {"ref": "使徒行传 9:17", "has_data": true, "text": "亚拿尼亚就去了，进入那家，把手按在扫罗身上，说：“兄弟扫罗，在你来的路上向你显现的主，就是耶稣，打发我来叫你能看见，又被圣灵充满。”", "ccb": "亚拿尼亚去了，进了那家，就把手按在扫罗身上，说：“扫罗弟兄，在你来的路上向你显现的主耶稣派我来使你重见光明、被圣灵充满。”", "csb": "阿纳尼亚就去了。他进了那家，按手在扫罗身上，说：“扫罗弟兄，在你来的路上向你显现的主耶稣差派我来，使你重见光明，并且被圣灵充满。”", "esv": "So Ananias departed and entered the house. And laying his hands on him he said, “Brother Saul, the Lord Jesus who appeared to you on the road by which you came has sent me so that you may regain your sight and be filled with the Holy Spirit.”", "has_ccb": true, "has_csb": true, "has_esv": true}, "ee6e7e1f": {"ref": "使徒行传 19:6", "text": "保罗按手在他们头上，圣灵便降在他们身上，他们就说方言，又说预言（或作：又讲道）。", "ccb": "保罗把手按在他们身上时，圣灵便降在他们身上，他们就说方言，讲上帝的信息。", "csb": "保罗按手在他们身上，圣灵就临到了他们，他们就说起语言，又说预言。", "esv": "And when Paul had laid his hands on them, the Holy Spirit came on them, and they began speaking in tongues and prophesying.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "813c1390": {"ref": "使徒行传 2:4", "text": "他们就都被圣灵充满，按着圣灵所赐的口才说起别国的话来。", "ccb": "他们都被圣灵充满，照着圣灵所赐的口才，用别国的语言说起话来。", "csb": "他们都被圣灵充满，就照着圣灵所赐的话语开始说出别种语言。", "esv": "And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "106ec486": {"ref": "使徒行传 10:44-46", "has_data": true, "text": "彼得还说这话的时候，圣灵降在一切听道的人身上。……那些奉割礼、和彼得同来的信徒，见圣灵的恩赐也浇在外邦人身上，就都稀奇，……因听见他们说方言，称赞神为大。", "ccb": "彼得还在说话的时候，圣灵就降临在每一个听道的人身上。……跟彼得一起来的那些严守割礼的信徒看见圣灵的恩赐也浇灌到外族人身上，都很惊奇。……因为他们听见这些人又说方言又赞美上帝。于是彼得说：", "csb": "彼得还在讲这些话的时候，圣灵降临在每个听这话语的人身上。……所有陪彼得一起来的割礼派的 信徒，看见所赐的圣灵 也被倾注在外邦人身上，都十分惊讶，……因为他们听见外邦人说着殊言 ，又尊神为大。于是彼得说：", "esv": "While Peter was still saying these things, the Holy Spirit fell on all who heard the word.……And the believers from among the circumcised who had come with Peter were amazed, because the gift of the Holy Spirit was poured out even on the Gentiles.……For they were hearing them speaking in tongues and extolling God. Then Peter declared,", "has_ccb": true, "has_csb": true, "has_esv": true}, "b7ad7858": {"ref": "哥林多前书 14:1-3", "has_data": true, "text": "你们要追求爱，也要切慕属灵的恩赐，其中更要羡慕的是做先知讲道 。……那说方言的原不是对人说，乃是对神说，因为没有人听出来，然而他在心灵里却是讲说各样的奥秘。……但做先知讲道的是对人说，要造就、安慰、劝勉人。", "ccb": "你们要追求爱，也要切慕属灵的恩赐，尤其是做先知讲道的恩赐。……人说方言，是对上帝说的，并非对人说的，因为没有人听得懂，他是在心灵里 述说各种奥秘。……但先知讲道是对人讲的，为了要造就、鼓励、安慰人。", "csb": "你们要追求爱，也要渴慕属灵的事 ，但更要渴慕做先知传道 。……原来那说殊言 的，不是对人说，而是对神说，因为没有人听得懂；他是在灵里讲说各样的奥秘。……可是那做先知传道的是对人说，为要造就、鼓励和安慰人。", "esv": "Pursue love, and earnestly desire the spiritual gifts, especially that you may prophesy.……For one who speaks in a tongue speaks not to men but to God; for no one understands him, but he utters mysteries in the Spirit.……On the other hand, the one who prophesies speaks to people for their upbuilding and encouragement and consolation.", "has_ccb": true, "has_csb": true, "has_esv": true}, "dc0bdd08": {"ref": "哥林多前书 14:4-5", "has_data": true, "text": "说方言的是造就自己，做先知讲道的乃是造就教会。……我愿意你们都说方言，更愿意你们做先知讲道；因为说方言的若不翻出来，使教会被造就，那做先知讲道的就比他强了。", "ccb": "说方言只是造就自己，但做先知讲道是造就教会。……我希望你们都能说方言，不过，我更希望你们都能做先知讲道。说方言的不如做先知讲道的重要，除非把方言翻译出来，使教会得造就。", "csb": "那说殊言的是造就自己，但那做先知传道的是造就教会。……我虽然希望你们都说殊言，但更希望你们都做先知传道。因为，除非说殊言的能把殊言翻译出来使教会得到造就，否则那做先知传道的就比说殊言的更大了。", "esv": "The one who speaks in a tongue builds up himself, but the one who prophesies builds up the church.……Now I want you all to speak in tongues, but even more to prophesy. The one who prophesies is greater than the one who speaks in tongues, unless someone interprets, so that the church may be built up.", "has_ccb": true, "has_csb": true, "has_esv": true}, "6369104a": {"ref": "哥林多前书 14:14-15", "has_data": true, "text": "我若用方言祷告，是我的灵祷告，但我的悟性没有果效。……这却怎么样呢？我要用灵祷告，也要用悟性祷告；我要用灵歌唱，也要用悟性歌唱。", "ccb": "如果我用方言祷告，那是我的灵在祷告，但我的悟性没有发挥作用。……那么，我该怎么做呢？我要用灵祷告，也要用悟性祷告；我要用灵歌唱，也要用悟性歌唱。", "csb": "如果我用殊言祷告，是我的灵在祷告，但我的理性却是结不出果子的。……那么该怎么办呢？我要用灵祷告，也要用理性祷告；我要用灵歌颂，也要用理性歌颂。", "esv": "For if I pray in a tongue, my spirit prays but my mind is unfruitful.……What am I to do? I will pray with my spirit, but I will pray with my mind also; I will sing praise with my spirit, but I will sing with my mind also.", "has_ccb": true, "has_csb": true, "has_esv": true}, "6abc49bf": {"ref": "哥林多前书 14:39-40", "has_data": true, "text": "所以我弟兄们，你们要切慕做先知讲道，也不要禁止说方言。……凡事都要规规矩矩地按着次序行。", "ccb": "所以，我的弟兄姊妹，你们要切慕做先知讲道，也不要禁止说方言。……但无论做什么事，都要按规矩，有次序。", "csb": "所以，我的弟兄们，你们要渴慕做先知传道，也不要禁止说殊言。……然而，一切事都要行得端正，并且要按着秩序行。", "esv": "So, my brothers, earnestly desire to prophesy, and do not forbid speaking in tongues.……But all things should be done decently and in order.", "has_ccb": true, "has_csb": true, "has_esv": true}};
+        const REF_LOOKUP = {};
+        for (const [id, entry] of Object.entries(VERSE_DATA)) {
+            if (entry.ref && entry.has_data) REF_LOOKUP[entry.ref] = entry;
+        }
+        const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+
+        function getVerseText(ref, trans) {
+            const entry = REF_LOOKUP[ref];
+            if (!entry) return null;
+            if (trans === 'cuv') return entry.text;
+            if (entry['has_' + trans] && entry[trans] && entry[trans].trim()) return entry[trans];
+            return entry.text || null;
+        }
+
+        function setTranslation(trans) {
+            currentTranslation = trans;
+            localStorage.setItem('one2one_translation', trans);
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === trans);
+            });
+            updateAllScriptures();
+        }
+
+        function showVerseDisplay(ref) {
+            const text = getVerseText(ref, currentTranslation);
+            if (!text) { showToast('暂无经文数据'); return; }
+            document.getElementById('vmTitle').textContent = '📖 ' + ref;
+            document.getElementById('vmRef').textContent = TRANS_NAMES[currentTranslation] || currentTranslation;
+            document.getElementById('vmText').innerHTML = text;
+            document.getElementById('vmTrans').textContent = '— ' + (TRANS_NAMES[currentTranslation] || currentTranslation);
+            document.getElementById('verseModal').classList.add('show');
+        }
+
+        function updateAllScriptures() {
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                const id = div.dataset.id;
+                const entry = VERSE_DATA[id];
+                if (!entry) return;
+                const trans = currentTranslation;
+                const hasTrans = entry['has_' + trans];
+                const text = (hasTrans && entry[trans]) ? entry[trans] : (entry.text || '暂无译文');
+                div.removeAttribute('onclick');
+                let textEl = div.querySelector('.scripture-text');
+                let refEl = div.querySelector('.scripture-ref');
+                if (!textEl) {
+                    div.innerHTML = '';
+                    const ctrl = document.createElement('div');
+                    ctrl.className = 'sc-controls';
+                    const btn1 = document.createElement('button');
+                    btn1.className = 'btn-sc';
+                    btn1.textContent = '📖 经文';
+                    btn1.onclick = function(e) { e.stopPropagation(); showVerseDisplay(entry.ref); };
+                    ctrl.appendChild(btn1);
+                    const btn2 = document.createElement('button');
+                    btn2.className = 'btn-sc btn-toggle';
+                    btn2.textContent = '🙈 隐藏';
+                    btn2.onclick = function(e) { e.stopPropagation(); toggleScripture(id); };
+                    ctrl.appendChild(btn2);
+                    div.appendChild(ctrl);
+                    textEl = document.createElement('div');
+                    textEl.className = 'scripture-text';
+                    div.appendChild(textEl);
+                    refEl = document.createElement('div');
+                    refEl.className = 'scripture-ref';
+                    div.appendChild(refEl);
+                }
+                if (textEl) textEl.innerHTML = text;
+                if (refEl) refEl.textContent = '(' + entry.ref + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + ')';
+            });
+        }
+
+        function toggleScripture(uid) {
+            const div = document.querySelector('.scripture-container[data-id="' + uid + '"]');
+            if (!div) return;
+            const textEl = div.querySelector('.scripture-text');
+            const btn = div.querySelector('.btn-toggle');
+            if (!textEl) return;
+            if (div.classList.contains('hidden-state')) {
+                div.classList.remove('hidden-state');
+                const entry = VERSE_DATA[uid];
+                const trans = currentTranslation;
+                const hasTrans = entry && entry['has_' + trans];
+                textEl.innerHTML = (hasTrans && entry[trans]) ? entry[trans] : (entry ? entry.text : '');
+                if (btn) btn.textContent = '🙈 隐藏';
+                if (btn) btn.classList.remove('hidden-state');
+            } else {
+                div.classList.add('hidden-state');
+                textEl.textContent = '💡 思考这段经文...';
+                if (btn) btn.textContent = '👁️ 显示';
+                if (btn) btn.classList.add('hidden-state');
+            }
+        }
+
+        function showToast(msg) {
+            var existing = document.querySelector('.bible-toast');
+            if (existing) existing.remove();
+            var toast = document.createElement('div');
+            toast.className = 'bible-toast';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(function() { toast.classList.add('show'); }, 10);
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 2000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === currentTranslation);
+            });
+            const modal = document.getElementById('verseModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) this.classList.remove('show');
+                });
+            }
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                div.removeAttribute('onclick');
+            });
+            updateAllScriptures();
+            document.querySelectorAll('.scripture-container.hidden-state').forEach(div => {
+                const textEl = div.querySelector('.scripture-text');
+                if (textEl) textEl.textContent = '💡 思考这段经文...';
+                const btn = div.querySelector('.btn-toggle');
+                if (btn) { btn.textContent = '👁️ 显示'; btn.classList.add('hidden-state'); }
+            });
+        });
+    </script>
+</body>
+</html>

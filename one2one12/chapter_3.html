@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>新方向 悔改 | 一对一（十二课完整版）</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .breadcrumb {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .content h3 {
+            color: #333;
+            margin: 35px 0 20px 0;
+            font-size: 1.4em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content h4 {
+            color: #555;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        .content p {
+            color: #444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        /* 圣经经文样式 */
+        .scripture {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+        }
+
+        
+
+        
+
+        /* 导航 */
+        .navigation {
+            background: #f8f9fa;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 28px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .nav-btn.home {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn.home:hover {
+            background: #5a67d8;
+        }
+
+        .nav-btn:disabled,
+        .nav-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .content h3 {
+                font-size: 1.2em;
+            }
+
+            .scripture {
+                padding: 20px;
+            }
+
+            .navigation {
+                flex-direction: row;
+                gap: 8px;
+                justify-content: space-between;
+            }
+
+            .nav-btn {
+                width: auto;
+                flex: 1;
+                text-align: center;
+                padding: 8px 4px;
+                font-size: 0.9em;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* === 译本选择条 === */
+        .translation-bar {
+            background: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+            border-bottom: 1px solid #eee;
+        }
+        .translation-bar .tl-label { font-size: 0.9em; color: #888; margin-right: 4px; }
+        .translation-bar button {
+            padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+            background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+        }
+        .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+        .translation-bar button.active {
+            background: #667eea; color: white; border-color: #667eea;
+        }
+        /* === 经文弹窗 === */
+        .verse-modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .verse-modal-overlay.show { display: flex; }
+        .verse-modal {
+            background: white; border-radius: 15px; padding: 30px; max-width: 600px;
+            width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+        .verse-modal h3 { color: #667eea; margin-bottom: 4px; }
+        .verse-modal .vm-ref { color: #888; font-size: 0.9em; margin-bottom: 16px; }
+        .verse-modal .vm-text { line-height: 2; color: #333; font-size: 1.05em; }
+        .verse-modal .vm-trans { color: #888; font-size: 0.85em; margin-top: 12px; text-align: right; }
+        .verse-modal .btn-close { margin-top: 16px; padding: 8px 24px; background: #667eea;
+            color: white; border: none; border-radius: 8px; cursor: pointer; float: right; }
+        /* === 经文容器 === */
+        .scripture-container {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .scripture-text {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+        .scripture-ref {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: right;
+        }
+        /* 经文控制按钮 */
+        .sc-controls {
+            display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px;
+        }
+        .btn-sc {
+            padding: 4px 10px; border: 1px solid #27ae60; border-radius: 12px;
+            background: white; cursor: pointer; font-size: 0.78em; color: #27ae60; transition: all 0.2s;
+        }
+        .btn-sc:hover { background: #27ae60; color: white; }
+        .btn-sc.hidden-state { background: #27ae60; color: white; }
+        /* 内联经文按钮 */
+        .btn-verse-inline {
+            padding: 2px 6px; border: 1px solid #ddd; border-radius: 4px;
+            background: #f8f9fa; cursor: pointer; font-size: 0.75em; margin: 0 2px;
+            vertical-align: middle;
+        }
+        .btn-verse-inline:hover { background: #667eea; color: white; border-color: #667eea; }
+        /* Toast */
+        .bible-toast {
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: rgba(0,0,0,0.8); color: white; padding: 10px 24px; border-radius: 20px;
+            font-size: 0.9em; z-index: 9999; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+        }
+        .bible-toast.show { opacity: 1; }
+        @media (max-width: 768px) {
+            .translation-bar { justify-content: center; }
+        }
+
+    </style>
+<link href="css/multilang.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="breadcrumb">
+<a href="index.html">一对一·十二课</a> &gt; 新方向 悔改
+</div>
+<h1>新方向 悔改</h1>
+<div class="subtitle">第3课</div>
+</header>
+
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
+
+<div class="content">
+<div class="scripture-container" data-id="b24928d9" data-ref="哥林多后书 7:9-10"></div>
+<p>开着车在单行道上逆向狂奔，真是愚蠢，更别提有多危险了！有的人这样做，是因为他们根本不知道自己弄错了方向；有的人则是出于叛逆，偏偏喜欢寻找这样的刺激。在属灵的事上也是一样：无论出于无知还是叛逆，世人都在一条单行道上逆行，其结果将导致永远与神隔绝。除非我们悔改、开始跟随耶稣，否则我们所走的每一步都是在错误的方向上——每一步都在远离神。</p>
+<p>圣经中浪子回头的比喻，就是一幅真心悔改的美好图画：那个叛逆的小儿子醒悟过来后，转离了自己的愚昧，回转归向父亲——他转了一个一百八十度的大弯，从此不再一样，而父亲也欢欢喜喜地接纳了他（参路加福音 15:11-24）。</p>
+
+<h3>按神的意思忧伤</h3>
+<p>当我们真心地为自己的罪难过时，真正的悔改便开始了。这样的难过是一种虔诚的懊悔，是“按神的意思忧伤”：不找任何借口，对自己的罪负起完全的责任，不怪责他人、社会或环境。按神的意思忧伤，就是承认我们首要的罪是得罪了神自己——这样的忧伤带来的是改变生命的悔改。</p>
+<div class="scripture-container" data-id="af923819" data-ref="诗篇 51:4"></div>
+<div class="scripture-container" data-id="b24928d9" data-ref="哥林多后书 7:9-10"></div>
+
+<h3>属世界的忧伤</h3>
+<p>按神的意思忧伤产生真正的悔改，使生命得以改变；然而属世界的忧伤只生出各样的借口。前者是人真正认识到自己冒犯了圣洁的神，心里破碎痛悔；后者只是为事情败露而懊恼，或为要承担罪的后果而焦躁不安。二者最大的不同在于所结的果子——属世界的忧伤永远结不出改变生命的果子，只会带人走向死亡。</p>
+
+<h3>悔改要结出相称的果子</h3>
+<div class="scripture-container" data-id="08c611a6" data-ref="使徒行传 26:20"></div>
+<div class="scripture-container" data-id="5da1e078" data-ref="马太福音 3:8"></div>
+
+<h3>不再懊悔</h3>
+<p>悔改是远离罪、转向神。这意味着我们不再相信自己的好行为可以弥补过失，而是诚心实意地为罪难过，并愿意从此改变，专心信靠、跟随耶稣。因为耶稣已经完全担当了我们罪的刑罚，我们就不必再活在懊悔之中。悔改是新生命的起点，从此以后，我们的生命要彰显神的荣耀。</p>
+<div class="scripture-container" data-id="8e7c1b38" data-ref="使徒行传 3:19"></div>
+
+<h3>个人应用</h3>
+<ul>
+<li>你对自己的罪有了什么更深的认识？</li>
+<li>你愿意一百八十度转弯，远离罪、跟随耶稣吗？</li>
+<li>你的生命结出了哪些果子？</li>
+<li>你为哪些罪忧伤？是按神的意思忧伤，还是属世界的忧伤？</li>
+<li>你是否仍在为生命中的一些罪挣扎？</li>
+<li>“安舒的日子”是怎样的？你有什么经历？</li>
+</ul>
+<hr/>
+</div>
+
+<div class="navigation">
+<div><a class="nav-btn" href="chapter_2.html">← 上一课</a></div>
+<div><a class="nav-btn home" href="index.html">📚 目录</a></div>
+<div><a class="nav-btn" href="chapter_4.html">下一课 →</a></div>
+</div>
+</div>
+    <div class="verse-modal-overlay" id="verseModal">
+        <div class="verse-modal">
+            <h3 id="vmTitle"></h3>
+            <div class="vm-ref" id="vmRef"></div>
+            <div class="vm-text" id="vmText"></div>
+            <div class="vm-trans" id="vmTrans"></div>
+            <button class="btn-close" onclick="document.getElementById('verseModal').classList.remove('show')">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        // ====== 多译本支持 ======
+        const VERSE_DATA = {"b24928d9": {"ref": "哥林多后书 7:9-10", "has_data": true, "text": "如今我欢喜，不是因你们忧愁，是因你们从忧愁中生出懊悔来。你们依着神的意思忧愁，凡事就不至于因我们受亏损了。……因为依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死。", "ccb": "现在我很欢喜，当然不是因为你们忧伤而欢喜，而是看见你们因忧伤而悔改了。因为你们这样忧伤合乎上帝的心意，使你们不致因我们而受到任何损失。……合乎上帝心意的忧伤会带来悔改，使人得到救恩，永不后悔，但世俗的忧伤只会带来死亡。", "csb": "现在我还是感到欢喜。这并不是因为你们忧伤，而是因为你们忧伤以至于悔改。实际上，你们按神的意思 忧伤，使你们在任何事上都不会因我们而受到损失；……因为按神的意思 忧伤，就生出悔改通向救恩，是不懊悔的；可是属世界的忧伤，却带来死亡。", "esv": "As it is, I rejoice, not because you were grieved, but because you were grieved into repenting. For you felt a godly grief, so that you suffered no loss through us.……For godly grief produces a repentance that leads to salvation without regret, whereas worldly grief produces death.", "has_ccb": true, "has_csb": true, "has_esv": true}, "af923819": {"ref": "诗篇 51:4", "text": "我向你犯罪，唯独得罪了你，在你眼前行了这恶，以致你责备我的时候显为公义，判断我的时候显为清正。", "ccb": "我犯罪得罪了你，唯独得罪了你，做了你看为邪恶的事，所以你责备我是正当的，你对我的审判是公正的。", "csb": "我对你，唯独对你犯了罪，我做了你眼中看为恶的事；因此你说话的时候就显为公义，你审判的时候就显为清正。", "esv": "Against you, you only, have I sinned and done what is evil in your sight, so that you may be justified in your words and blameless in your judgment.", "has_esv": true, "has_data": true, "has_ccb": true, "has_csb": true}, "08c611a6": {"ref": "使徒行传 26:20", "text": "先在大马士革，后在耶路撒冷和犹太全地，以及外邦，劝勉他们应当悔改归向神，行事与悔改的心相称。", "ccb": "劝导他们悔改归向上帝，行事为人要与悔改的心相称。", "csb": "我首先在大马士革，然后在耶路撒冷、犹太全地以及外邦人中，告诫人们要悔改，归向神，行事与悔改的心相称。", "esv": "but declared first to those in Damascus, then in Jerusalem and throughout all the region of Judea, and also to the Gentiles, that they should repent and turn to God, performing deeds in keeping with their repentance.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "5da1e078": {"ref": "马太福音 3:8", "text": "你们要结出果子来，与悔改的心相称。", "ccb": "你们要结出与悔改相称的果子。", "csb": "你们应当结出果子，与悔改的心相称！", "esv": "Bear fruit in keeping with repentance.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "8e7c1b38": {"ref": "使徒行传 3:19", "text": "所以，你们当悔改归正，使你们的罪得以涂抹，这样那安舒的日子就必从主面前来到，", "ccb": "所以你们要悔改，归向上帝，祂将除去你们的罪恶，", "csb": "所以，你们应当悔改，应当回转，使你们的罪孽被抹去，", "esv": "Repent therefore, and turn back, that your sins may be blotted out,", "has_esv": true, "has_data": true, "has_ccb": true, "has_csb": true}};
+        const REF_LOOKUP = {};
+        for (const [id, entry] of Object.entries(VERSE_DATA)) {
+            if (entry.ref && entry.has_data) REF_LOOKUP[entry.ref] = entry;
+        }
+        const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+
+        function getVerseText(ref, trans) {
+            const entry = REF_LOOKUP[ref];
+            if (!entry) return null;
+            if (trans === 'cuv') return entry.text;
+            if (entry['has_' + trans] && entry[trans] && entry[trans].trim()) return entry[trans];
+            return entry.text || null;
+        }
+
+        function setTranslation(trans) {
+            currentTranslation = trans;
+            localStorage.setItem('one2one_translation', trans);
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === trans);
+            });
+            updateAllScriptures();
+        }
+
+        function showVerseDisplay(ref) {
+            const text = getVerseText(ref, currentTranslation);
+            if (!text) { showToast('暂无经文数据'); return; }
+            document.getElementById('vmTitle').textContent = '📖 ' + ref;
+            document.getElementById('vmRef').textContent = TRANS_NAMES[currentTranslation] || currentTranslation;
+            document.getElementById('vmText').innerHTML = text;
+            document.getElementById('vmTrans').textContent = '— ' + (TRANS_NAMES[currentTranslation] || currentTranslation);
+            document.getElementById('verseModal').classList.add('show');
+        }
+
+        function updateAllScriptures() {
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                const id = div.dataset.id;
+                const entry = VERSE_DATA[id];
+                if (!entry) return;
+                const trans = currentTranslation;
+                const hasTrans = entry['has_' + trans];
+                const text = (hasTrans && entry[trans]) ? entry[trans] : (entry.text || '暂无译文');
+                div.removeAttribute('onclick');
+                let textEl = div.querySelector('.scripture-text');
+                let refEl = div.querySelector('.scripture-ref');
+                if (!textEl) {
+                    div.innerHTML = '';
+                    const ctrl = document.createElement('div');
+                    ctrl.className = 'sc-controls';
+                    const btn1 = document.createElement('button');
+                    btn1.className = 'btn-sc';
+                    btn1.textContent = '📖 经文';
+                    btn1.onclick = function(e) { e.stopPropagation(); showVerseDisplay(entry.ref); };
+                    ctrl.appendChild(btn1);
+                    const btn2 = document.createElement('button');
+                    btn2.className = 'btn-sc btn-toggle';
+                    btn2.textContent = '🙈 隐藏';
+                    btn2.onclick = function(e) { e.stopPropagation(); toggleScripture(id); };
+                    ctrl.appendChild(btn2);
+                    div.appendChild(ctrl);
+                    textEl = document.createElement('div');
+                    textEl.className = 'scripture-text';
+                    div.appendChild(textEl);
+                    refEl = document.createElement('div');
+                    refEl.className = 'scripture-ref';
+                    div.appendChild(refEl);
+                }
+                if (textEl) textEl.innerHTML = text;
+                if (refEl) refEl.textContent = '(' + entry.ref + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + ')';
+            });
+        }
+
+        function toggleScripture(uid) {
+            const div = document.querySelector('.scripture-container[data-id="' + uid + '"]');
+            if (!div) return;
+            const textEl = div.querySelector('.scripture-text');
+            const btn = div.querySelector('.btn-toggle');
+            if (!textEl) return;
+            if (div.classList.contains('hidden-state')) {
+                div.classList.remove('hidden-state');
+                const entry = VERSE_DATA[uid];
+                const trans = currentTranslation;
+                const hasTrans = entry && entry['has_' + trans];
+                textEl.innerHTML = (hasTrans && entry[trans]) ? entry[trans] : (entry ? entry.text : '');
+                if (btn) btn.textContent = '🙈 隐藏';
+                if (btn) btn.classList.remove('hidden-state');
+            } else {
+                div.classList.add('hidden-state');
+                textEl.textContent = '💡 思考这段经文...';
+                if (btn) btn.textContent = '👁️ 显示';
+                if (btn) btn.classList.add('hidden-state');
+            }
+        }
+
+        function showToast(msg) {
+            var existing = document.querySelector('.bible-toast');
+            if (existing) existing.remove();
+            var toast = document.createElement('div');
+            toast.className = 'bible-toast';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(function() { toast.classList.add('show'); }, 10);
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 2000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === currentTranslation);
+            });
+            const modal = document.getElementById('verseModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) this.classList.remove('show');
+                });
+            }
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                div.removeAttribute('onclick');
+            });
+            updateAllScriptures();
+            document.querySelectorAll('.scripture-container.hidden-state').forEach(div => {
+                const textEl = div.querySelector('.scripture-text');
+                if (textEl) textEl.textContent = '💡 思考这段经文...';
+                const btn = div.querySelector('.btn-toggle');
+                if (btn) { btn.textContent = '👁️ 显示'; btn.classList.add('hidden-state'); }
+            });
+        });
+    </script>
+</body>
+</html>

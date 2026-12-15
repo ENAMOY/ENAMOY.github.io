@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>新心灵 饶恕 | 一对一（十二课完整版）</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .breadcrumb {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .content h3 {
+            color: #333;
+            margin: 35px 0 20px 0;
+            font-size: 1.4em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content h4 {
+            color: #555;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        .content p {
+            color: #444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        /* 圣经经文样式 */
+        .scripture {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+        }
+
+        
+
+        
+
+        /* 导航 */
+        .navigation {
+            background: #f8f9fa;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 28px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .nav-btn.home {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn.home:hover {
+            background: #5a67d8;
+        }
+
+        .nav-btn:disabled,
+        .nav-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .content h3 {
+                font-size: 1.2em;
+            }
+
+            .scripture {
+                padding: 20px;
+            }
+
+            .navigation {
+                flex-direction: row;
+                gap: 8px;
+                justify-content: space-between;
+            }
+
+            .nav-btn {
+                width: auto;
+                flex: 1;
+                text-align: center;
+                padding: 8px 4px;
+                font-size: 0.9em;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* === 译本选择条 === */
+        .translation-bar {
+            background: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+            border-bottom: 1px solid #eee;
+        }
+        .translation-bar .tl-label { font-size: 0.9em; color: #888; margin-right: 4px; }
+        .translation-bar button {
+            padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+            background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+        }
+        .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+        .translation-bar button.active {
+            background: #667eea; color: white; border-color: #667eea;
+        }
+        /* === 经文弹窗 === */
+        .verse-modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .verse-modal-overlay.show { display: flex; }
+        .verse-modal {
+            background: white; border-radius: 15px; padding: 30px; max-width: 600px;
+            width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+        .verse-modal h3 { color: #667eea; margin-bottom: 4px; }
+        .verse-modal .vm-ref { color: #888; font-size: 0.9em; margin-bottom: 16px; }
+        .verse-modal .vm-text { line-height: 2; color: #333; font-size: 1.05em; }
+        .verse-modal .vm-trans { color: #888; font-size: 0.85em; margin-top: 12px; text-align: right; }
+        .verse-modal .btn-close { margin-top: 16px; padding: 8px 24px; background: #667eea;
+            color: white; border: none; border-radius: 8px; cursor: pointer; float: right; }
+        /* === 经文容器 === */
+        .scripture-container {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .scripture-text {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+        .scripture-ref {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: right;
+        }
+        /* 经文控制按钮 */
+        .sc-controls {
+            display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px;
+        }
+        .btn-sc {
+            padding: 4px 10px; border: 1px solid #27ae60; border-radius: 12px;
+            background: white; cursor: pointer; font-size: 0.78em; color: #27ae60; transition: all 0.2s;
+        }
+        .btn-sc:hover { background: #27ae60; color: white; }
+        .btn-sc.hidden-state { background: #27ae60; color: white; }
+        /* 内联经文按钮 */
+        .btn-verse-inline {
+            padding: 2px 6px; border: 1px solid #ddd; border-radius: 4px;
+            background: #f8f9fa; cursor: pointer; font-size: 0.75em; margin: 0 2px;
+            vertical-align: middle;
+        }
+        .btn-verse-inline:hover { background: #667eea; color: white; border-color: #667eea; }
+        /* Toast */
+        .bible-toast {
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: rgba(0,0,0,0.8); color: white; padding: 10px 24px; border-radius: 20px;
+            font-size: 0.9em; z-index: 9999; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+        }
+        .bible-toast.show { opacity: 1; }
+        @media (max-width: 768px) {
+            .translation-bar { justify-content: center; }
+        }
+
+    </style>
+<link href="css/multilang.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="breadcrumb">
+<a href="index.html">一对一·十二课</a> &gt; 新心灵 饶恕
+</div>
+<h1>新心灵 饶恕</h1>
+<div class="subtitle">第4课</div>
+</header>
+
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
+
+<div class="content">
+<div class="scripture-container" data-id="1ce23a87" data-ref="约翰一书 1:9"></div>
+<p>你是否曾经很想洗掉衬衣上的污渍，却怎么也洗不掉？想象一下，有一种去污剂，不仅能完全去掉污渍，而且洗后跟新的一样。我们悔改、接受耶稣为主的时候就是这样：主耶稣不仅洗去我们心中罪的污渍，更给我们一颗新心。祂不仅赦免我们一切的罪，而且给我们恩典和力量去饶恕那些伤害过我们的人。而这一切，都是从认罪开始的。</p>
+
+<h3>“我们若认自己的罪……”</h3>
+<p><strong>问：认罪的意思是什么？</strong><br/>答：承认自己有罪，并承认具体的罪。</p>
+<div class="scripture-container" data-id="19fbca56" data-ref="诗篇 32:5"></div>
+<p><strong>问：我们不认罪会怎样？</strong><br/>答：常常感到不安、内疚、自责，并受罪的捆绑。</p>
+<div class="scripture-container" data-id="5896d11e" data-ref="箴言 28:13"></div>
+<div class="scripture-container" data-id="f02db7a5" data-ref="诗篇 32:3-4"></div>
+<p><strong>问：我们该向谁认罪，才能得到赦免？</strong><br/>答：向神认罪。</p>
+<div class="scripture-container" data-id="af923819" data-ref="诗篇 51:4"></div>
+<p><strong>问：我们该在什么时候彼此认罪？</strong><br/>答：当我们在某些方面自己无法胜过、需要帮助得医治的时候。</p>
+<div class="scripture-container" data-id="105c097e" data-ref="雅各书 5:16"></div>
+
+<h3>认罪的结果</h3>
+<p><strong>问：我们认罪的时候，神会做什么？</strong><br/>答：神会赦免我们的罪，并洁净我们。</p>
+<div class="scripture-container" data-id="1ce23a87" data-ref="约翰一书 1:9"></div>
+<p><strong>问：我们能够有清洁的良心吗？如何能够？</strong><br/>答：能！藉着耶稣的宝血就能有清洁的良心。</p>
+<div class="scripture-container" data-id="bce1fa28" data-ref="希伯来书 9:14"></div>
+<p><strong>问：神如何处理我们的罪？</strong><br/>答：祂把我们一切的罪都挪去了。</p>
+<div class="scripture-container" data-id="1e65cf05" data-ref="诗篇 103:11-12"></div>
+<div class="scripture-container" data-id="bef45d80" data-ref="以赛亚书 1:18"></div>
+
+<h3>饶恕他人的重要性</h3>
+<p><strong>问：当别人得罪了我们，我们应当饶恕他几次？</strong><br/>答：我们总要饶恕。</p>
+<div class="scripture-container" data-id="4340d01f" data-ref="路加福音 17:4"></div>
+<div class="scripture-container" data-id="c08df99c" data-ref="马太福音 18:21-22"></div>
+<p><strong>问：如果我们不饶恕别人，会怎样呢？</strong><br/>答：我们会被苦毒折磨和压制。</p>
+<div class="scripture-container" data-id="2a88aa0b" data-ref="马太福音 18:34-35"></div>
+<div class="scripture-container" data-id="ccd89e4f" data-ref="希伯来书 12:15"></div>
+
+<h3>个人应用</h3>
+<ul>
+<li>你愿意接受神的赦免吗？你经历了罪得赦免吗？带给你的身心灵怎样的影响？</li>
+<li>有没有一些罪你已经认了，却仍然感到没有力量去克服？你可以向更成熟的基督徒坦白自己的罪，请他们为你代祷。</li>
+<li>有没有一些罪你已经认了、也远离了，但心里还是感到内疚、有被定罪的感觉？</li>
+<li>有什么人你需要请求他的饶恕？你要怎么做？什么时候去做？</li>
+<li>有什么人是你需要去饶恕的吗？</li>
+</ul>
+<hr/>
+</div>
+
+<div class="navigation">
+<div><a class="nav-btn" href="chapter_3.html">← 上一课</a></div>
+<div><a class="nav-btn home" href="index.html">📚 目录</a></div>
+<div><a class="nav-btn" href="chapter_5.html">下一课 →</a></div>
+</div>
+</div>
+    <div class="verse-modal-overlay" id="verseModal">
+        <div class="verse-modal">
+            <h3 id="vmTitle"></h3>
+            <div class="vm-ref" id="vmRef"></div>
+            <div class="vm-text" id="vmText"></div>
+            <div class="vm-trans" id="vmTrans"></div>
+            <button class="btn-close" onclick="document.getElementById('verseModal').classList.remove('show')">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        // ====== 多译本支持 ======
+        const VERSE_DATA = {"1ce23a87": {"ref": "约翰一书 1:9", "text": "我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", "ccb": "我们若认自己的罪，上帝是信实公义的，必赦免我们的罪，洗净我们一切的不义。", "csb": "如果我们承认自己的罪孽，神是信实的、公义的，他就会赦免我们的罪孽，洁净我们脱离一切的不义。", "esv": "If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "19fbca56": {"ref": "诗篇 32:5", "text": "我向你陈明我的罪，不隐瞒我的恶。我说：我要向耶和华承认我的过犯，你就赦免我的罪恶。（细拉）", "ccb": "我向你承认我的罪，不再隐瞒我的恶。我说：“我要向耶和华承认我的过犯。”你就赦免了我的罪恶。", "csb": "我向你告白我的罪，没有掩盖我的罪孽；我说：“我要为我的过犯向耶和华认罪”，你就赦免了我的罪愆。细拉", "esv": "I acknowledged my sin to you, and I did not cover my iniquity; I said, “I will confess my transgressions to the LORD,” and you forgave the iniquity of my sin. Selah", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "5896d11e": {"ref": "箴言 28:13", "has_data": true, "text": "遮掩自己罪过的必不亨通，承认、离弃罪过的必蒙怜恤。", "ccb": "自掩其罪，必不亨通；痛改前非，必蒙怜悯。", "csb": "掩盖自己过犯的，不会兴盛；承认并离弃过犯的，必蒙怜悯。", "esv": "Whoever conceals his transgressions will not prosper, but he who confesses and forsakes them will obtain mercy.", "has_ccb": true, "has_csb": true, "has_esv": true}, "f02db7a5": {"ref": "诗篇 32:3-4", "has_data": true, "text": "我闭口不认罪的时候，因终日唉哼而骨头枯干。……黑夜白日，你的手在我身上沉重，我的精液耗尽，如同夏天的干旱。（细拉）", "ccb": "我默然不语、拒绝认罪的时候，就因整日哀叹而身心疲惫。……你的手昼夜重压我，我的精力如水在盛夏枯竭。（细拉）", "csb": "我保持沉默、不认罪的时候，就因终日唉哼而骨头衰朽；……因为你的手昼夜重压在我身上，我的精力耗尽，如同在夏天的干旱中。细拉", "esv": "For when I kept silent, my bones wasted away through my groaning all day long.……For day and night your hand was heavy upon me; my strength was dried up  as by the heat of summer. <i>Selah</i>", "has_ccb": true, "has_csb": true, "has_esv": true}, "af923819": {"ref": "诗篇 51:4", "text": "我向你犯罪，唯独得罪了你，在你眼前行了这恶，以致你责备我的时候显为公义，判断我的时候显为清正。", "ccb": "我犯罪得罪了你，唯独得罪了你，做了你看为邪恶的事，所以你责备我是正当的，你对我的审判是公正的。", "csb": "我对你，唯独对你犯了罪，我做了你眼中看为恶的事；因此你说话的时候就显为公义，你审判的时候就显为清正。", "esv": "Against you, you only, have I sinned and done what is evil in your sight, so that you may be justified in your words and blameless in your judgment.", "has_esv": true, "has_data": true, "has_ccb": true, "has_csb": true}, "105c097e": {"ref": "雅各书 5:16", "text": "所以你们要彼此认罪，互相代求，使你们可以得医治。义人祈祷所发的力量是大有功效的。", "ccb": "所以，你们要彼此认罪，互相代祷，以便得到医治。义人的祷告有极大的力量和功效。", "csb": "所以你们当彼此认罪，彼此代求，好使你们得痊愈。义人所做的祈祷是大有力量的。", "esv": "Therefore, confess your sins to one another and pray for one another, that you may be healed. The prayer of a righteous person has great power as it is working.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "bce1fa28": {"ref": "希伯来书 9:14", "has_data": true, "text": "何况基督藉着永远的灵，将自己无瑕无疵献给神，他的血岂不更能洗净你们的心 ，除去你们的死行，使你们侍奉那永生神吗？", "ccb": "更何况基督借着永恒的灵把自己毫无瑕疵地献给上帝呢？祂的血岂不更能洗净我们的良心，使我们脱离导致灭亡的行为，以便事奉永活的上帝吗？", "csb": "更何况基督的血呢！基督藉着永恒的圣灵 ，将自己毫无瑕疵地献给神，他的血难道不能洁净我们 的良心脱离致死的行为，使我们事奉永生的神吗？", "esv": "how much more will the blood of Christ, who through the eternal Spirit offered himself without blemish to God, purify our  conscience from dead works to serve the living God.", "has_ccb": true, "has_csb": true, "has_esv": true}, "1e65cf05": {"ref": "诗篇 103:11-12", "has_data": true, "text": "天离地何等的高，他的慈爱向敬畏他的人也是何等的大。……东离西有多远，他叫我们的过犯离我们也有多远。", "ccb": "因为天离地有多高，祂对敬畏祂之人的爱也多大！……东离西有多远，祂叫我们的过犯离我们也多远！", "csb": "因为天离地有多么高，他的慈爱向敬畏他的人也多么大；……东离西有多么远，他使我们的过犯离我们也多么远；", "esv": "For as high as the heavens are above the earth, so great is his steadfast love toward those who fear him;……as far as the east is from the west, so far does he remove our transgressions from us.", "has_ccb": true, "has_csb": true, "has_esv": true}, "bef45d80": {"ref": "以赛亚书 1:18", "has_data": true, "text": "耶和华说：“你们来，我们彼此辩论。你们的罪虽像朱红，必变成雪白；虽红如丹颜，必白如羊毛。", "ccb": "耶和华说：“来吧，我们彼此理论！你们的罪虽如朱红，也必洁白如雪；你们的罪虽如绯红，也必白如羊毛。", "csb": "耶和华说：“来吧，让我们彼此理论；你们的罪虽像朱红，必洁白如雪；虽赤如丹红，必白如羊毛。", "esv": "“Come now, let us reason  together, says the LORD: though your sins are like scarlet, they shall be as white as snow; though they are red like crimson, they shall become like wool.", "has_ccb": true, "has_csb": true, "has_esv": true}, "4340d01f": {"ref": "路加福音 17:4", "has_data": true, "text": "倘若他一天七次得罪你，又七次回转，说：‘我懊悔了’，你总要饶恕他。”", "ccb": "就算他一天得罪你七次，每次都对你说，‘我悔改’，你都要饶恕他。”", "csb": "如果他一天七次对你犯了罪，又 七次回转过来，对你说：‘我悔改！’你要饶恕他。”", "esv": "and if he sins against you seven times in the day, and turns to you seven times, saying, ‘I repent,’ you must forgive him.”", "has_ccb": true, "has_csb": true, "has_esv": true}, "c08df99c": {"ref": "马太福音 18:21-22", "text": "那时，彼得进前来，对耶稣说：“主啊，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣说：“我对你说，不是到七次，乃是到七十个七次。”", "ccb": "那时，彼得进前来问耶稣：“主啊，如果我的弟兄得罪了我，我要饶恕他多少次呢？七次够吗？”耶稣回答说：“我告诉你，不是七次，是七十个七次。”", "csb": "那时，彼得前来问耶稣：“主啊，如果弟兄对我犯罪，我该饶恕多少次呢？到七次可以吗？”耶稣对他说：“我告诉你：不是七次，而是七十个七次。”", "esv": "Then Peter came up and said to him, “Lord, how often will my brother sin against me, and I forgive him? As many as seven times?” Jesus said to him, “I do not say to you seven times, but seventy-seven times.”", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "2a88aa0b": {"ref": "马太福音 18:34-35", "has_data": true, "text": "主人就大怒，把他交给掌刑的，等他还清了所欠的债。……你们各人若不从心里饶恕你的弟兄，我天父也要这样待你们了。”", "ccb": "主人大怒，把他交给狱卒受刑，直到他还清全部的债务。……如果你们每个人不从心里饶恕自己的弟兄，我的天父也要这样对待你们。”", "csb": "主人就发怒，把他交给掌刑官，直到他能还清所欠的一切债。……如果你们每个人不从心里饶恕自己的弟兄 ，我的天父也会照样对待你们。”", "esv": "And in anger his master delivered him to the jailers,  until he should pay all his debt.……So also my heavenly Father will do to every one of you, if you do not forgive your brother from your heart.”", "has_ccb": true, "has_csb": true, "has_esv": true}, "ccd89e4f": {"ref": "希伯来书 12:15", "text": "又要谨慎，恐怕有人失了神的恩；恐怕有毒根生出来扰乱你们，因此叫众人沾染污秽；", "ccb": "你们要谨慎，免得有人失去了上帝的恩典，免得有苦毒的根长起来扰乱你们，玷污许多人。", "csb": "你们要谨慎，免得有人亏缺了神的恩典；免得有苦毒的根长起来搅扰你们，使许多人因此被污秽了；", "esv": "See to it that no one fails to obtain the grace of God; that no “root of bitterness” springs up and causes trouble, and by it many become defiled;", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}};
+        const REF_LOOKUP = {};
+        for (const [id, entry] of Object.entries(VERSE_DATA)) {
+            if (entry.ref && entry.has_data) REF_LOOKUP[entry.ref] = entry;
+        }
+        const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+
+        function getVerseText(ref, trans) {
+            const entry = REF_LOOKUP[ref];
+            if (!entry) return null;
+            if (trans === 'cuv') return entry.text;
+            if (entry['has_' + trans] && entry[trans] && entry[trans].trim()) return entry[trans];
+            return entry.text || null;
+        }
+
+        function setTranslation(trans) {
+            currentTranslation = trans;
+            localStorage.setItem('one2one_translation', trans);
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === trans);
+            });
+            updateAllScriptures();
+        }
+
+        function showVerseDisplay(ref) {
+            const text = getVerseText(ref, currentTranslation);
+            if (!text) { showToast('暂无经文数据'); return; }
+            document.getElementById('vmTitle').textContent = '📖 ' + ref;
+            document.getElementById('vmRef').textContent = TRANS_NAMES[currentTranslation] || currentTranslation;
+            document.getElementById('vmText').innerHTML = text;
+            document.getElementById('vmTrans').textContent = '— ' + (TRANS_NAMES[currentTranslation] || currentTranslation);
+            document.getElementById('verseModal').classList.add('show');
+        }
+
+        function updateAllScriptures() {
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                const id = div.dataset.id;
+                const entry = VERSE_DATA[id];
+                if (!entry) return;
+                const trans = currentTranslation;
+                const hasTrans = entry['has_' + trans];
+                const text = (hasTrans && entry[trans]) ? entry[trans] : (entry.text || '暂无译文');
+                div.removeAttribute('onclick');
+                let textEl = div.querySelector('.scripture-text');
+                let refEl = div.querySelector('.scripture-ref');
+                if (!textEl) {
+                    div.innerHTML = '';
+                    const ctrl = document.createElement('div');
+                    ctrl.className = 'sc-controls';
+                    const btn1 = document.createElement('button');
+                    btn1.className = 'btn-sc';
+                    btn1.textContent = '📖 经文';
+                    btn1.onclick = function(e) { e.stopPropagation(); showVerseDisplay(entry.ref); };
+                    ctrl.appendChild(btn1);
+                    const btn2 = document.createElement('button');
+                    btn2.className = 'btn-sc btn-toggle';
+                    btn2.textContent = '🙈 隐藏';
+                    btn2.onclick = function(e) { e.stopPropagation(); toggleScripture(id); };
+                    ctrl.appendChild(btn2);
+                    div.appendChild(ctrl);
+                    textEl = document.createElement('div');
+                    textEl.className = 'scripture-text';
+                    div.appendChild(textEl);
+                    refEl = document.createElement('div');
+                    refEl.className = 'scripture-ref';
+                    div.appendChild(refEl);
+                }
+                if (textEl) textEl.innerHTML = text;
+                if (refEl) refEl.textContent = '(' + entry.ref + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + ')';
+            });
+        }
+
+        function toggleScripture(uid) {
+            const div = document.querySelector('.scripture-container[data-id="' + uid + '"]');
+            if (!div) return;
+            const textEl = div.querySelector('.scripture-text');
+            const btn = div.querySelector('.btn-toggle');
+            if (!textEl) return;
+            if (div.classList.contains('hidden-state')) {
+                div.classList.remove('hidden-state');
+                const entry = VERSE_DATA[uid];
+                const trans = currentTranslation;
+                const hasTrans = entry && entry['has_' + trans];
+                textEl.innerHTML = (hasTrans && entry[trans]) ? entry[trans] : (entry ? entry.text : '');
+                if (btn) btn.textContent = '🙈 隐藏';
+                if (btn) btn.classList.remove('hidden-state');
+            } else {
+                div.classList.add('hidden-state');
+                textEl.textContent = '💡 思考这段经文...';
+                if (btn) btn.textContent = '👁️ 显示';
+                if (btn) btn.classList.add('hidden-state');
+            }
+        }
+
+        function showToast(msg) {
+            var existing = document.querySelector('.bible-toast');
+            if (existing) existing.remove();
+            var toast = document.createElement('div');
+            toast.className = 'bible-toast';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(function() { toast.classList.add('show'); }, 10);
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 2000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === currentTranslation);
+            });
+            const modal = document.getElementById('verseModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) this.classList.remove('show');
+                });
+            }
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                div.removeAttribute('onclick');
+            });
+            updateAllScriptures();
+            document.querySelectorAll('.scripture-container.hidden-state').forEach(div => {
+                const textEl = div.querySelector('.scripture-text');
+                if (textEl) textEl.textContent = '💡 思考这段经文...';
+                const btn = div.querySelector('.btn-toggle');
+                if (btn) { btn.textContent = '👁️ 显示'; btn.classList.add('hidden-state'); }
+            });
+        });
+    </script>
+</body>
+</html>

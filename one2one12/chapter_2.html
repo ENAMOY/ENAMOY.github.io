@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>新主人 主权 | 一对一（十二课完整版）</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .breadcrumb {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .content h3 {
+            color: #333;
+            margin: 35px 0 20px 0;
+            font-size: 1.4em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content h4 {
+            color: #555;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        .content p {
+            color: #444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        /* 圣经经文样式 */
+        .scripture {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+        }
+
+        
+
+        
+
+        /* 导航 */
+        .navigation {
+            background: #f8f9fa;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 28px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .nav-btn.home {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn.home:hover {
+            background: #5a67d8;
+        }
+
+        .nav-btn:disabled,
+        .nav-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .content h3 {
+                font-size: 1.2em;
+            }
+
+            .scripture {
+                padding: 20px;
+            }
+
+            .navigation {
+                flex-direction: row;
+                gap: 8px;
+                justify-content: space-between;
+            }
+
+            .nav-btn {
+                width: auto;
+                flex: 1;
+                text-align: center;
+                padding: 8px 4px;
+                font-size: 0.9em;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* === 译本选择条 === */
+        .translation-bar {
+            background: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+            border-bottom: 1px solid #eee;
+        }
+        .translation-bar .tl-label { font-size: 0.9em; color: #888; margin-right: 4px; }
+        .translation-bar button {
+            padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+            background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+        }
+        .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+        .translation-bar button.active {
+            background: #667eea; color: white; border-color: #667eea;
+        }
+        /* === 经文弹窗 === */
+        .verse-modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .verse-modal-overlay.show { display: flex; }
+        .verse-modal {
+            background: white; border-radius: 15px; padding: 30px; max-width: 600px;
+            width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+        .verse-modal h3 { color: #667eea; margin-bottom: 4px; }
+        .verse-modal .vm-ref { color: #888; font-size: 0.9em; margin-bottom: 16px; }
+        .verse-modal .vm-text { line-height: 2; color: #333; font-size: 1.05em; }
+        .verse-modal .vm-trans { color: #888; font-size: 0.85em; margin-top: 12px; text-align: right; }
+        .verse-modal .btn-close { margin-top: 16px; padding: 8px 24px; background: #667eea;
+            color: white; border: none; border-radius: 8px; cursor: pointer; float: right; }
+        /* === 经文容器 === */
+        .scripture-container {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .scripture-text {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+        .scripture-ref {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: right;
+        }
+        /* 经文控制按钮 */
+        .sc-controls {
+            display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px;
+        }
+        .btn-sc {
+            padding: 4px 10px; border: 1px solid #27ae60; border-radius: 12px;
+            background: white; cursor: pointer; font-size: 0.78em; color: #27ae60; transition: all 0.2s;
+        }
+        .btn-sc:hover { background: #27ae60; color: white; }
+        .btn-sc.hidden-state { background: #27ae60; color: white; }
+        /* 内联经文按钮 */
+        .btn-verse-inline {
+            padding: 2px 6px; border: 1px solid #ddd; border-radius: 4px;
+            background: #f8f9fa; cursor: pointer; font-size: 0.75em; margin: 0 2px;
+            vertical-align: middle;
+        }
+        .btn-verse-inline:hover { background: #667eea; color: white; border-color: #667eea; }
+        /* Toast */
+        .bible-toast {
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: rgba(0,0,0,0.8); color: white; padding: 10px 24px; border-radius: 20px;
+            font-size: 0.9em; z-index: 9999; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+        }
+        .bible-toast.show { opacity: 1; }
+        @media (max-width: 768px) {
+            .translation-bar { justify-content: center; }
+        }
+
+    </style>
+<link href="css/multilang.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="breadcrumb">
+<a href="index.html">一对一·十二课</a> &gt; 新主人 主权
+</div>
+<h1>新主人 主权</h1>
+<div class="subtitle">第2课</div>
+</header>
+
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
+
+<div class="content">
+<div class="scripture-container" data-id="ef02c8de" data-ref="使徒行传 2:36"></div>
+<p>我们不仅接受耶稣作我们的救主，让祂拯救我们脱离罪的捆绑和永恒的灭亡；更重要的是，我们要让耶稣作我们生命的主宰。</p>
+<p>神创造了这个世界，并按祂的形象创造了人，把世界交给人管理。神创造了自然规律，我们只有按这些规律工作，才能在物质上更加丰富；神也设定了生命与属灵的规律，我们只有让耶稣作生命的主，才能享受神为我们预备的一切丰盛。</p>
+<p>把主权交给耶稣会让我们失去“自由”吗？的确，当我们顺服耶稣的主权，就会失去撒谎、欺骗、赌博、奸淫、自私、仇恨等等的“自由”；但我们将得到诚实、正直、勤劳、忠诚、慷慨和爱——这些才是真正的自由！</p>
+
+<h3>把主权交给耶稣是得救的要素</h3>
+<p>救恩的起点就是承认耶稣的主权。承认耶稣是主，意味着生命的每一个层面都要降服在祂的主权之下。如果我们不把主权交给耶稣，就意味着还是自己在作主，仍然在罪和死的权势之下。</p>
+<div class="scripture-container" data-id="90ab4fab" data-ref="罗马书 10:9"></div>
+
+<h3>把主权交给耶稣要求我们顺服</h3>
+<p>当我们宣称耶稣是主，就应该按耶稣所要求的去做。单单理性上的接受和认可是不够的；如果我们说耶稣是主，就应该活出与之相称的生活。</p>
+<div class="scripture-container" data-id="14de1ddc" data-ref="路加福音 6:46"></div>
+<div class="scripture-container" data-id="6ca2cece" data-ref="马太福音 7:21"></div>
+
+<h3>把主权交给耶稣是从心里开始</h3>
+<p>把主权交给耶稣，不是要遵循一系列的宗教规条和传统，不在于什么可以、什么不可以，而是心里让耶稣作主。当我们里面有了真正顺服的心，就会有外在顺服的表现。</p>
+<div class="scripture-container" data-id="a007e08a" data-ref="彼得前书 3:15"></div>
+
+<h3>把主权交给耶稣是一生的功课</h3>
+<p>接受耶稣为主是基督徒生命的开始。我们必须一生持续行在耶稣的主权之下——不只是一时的决定，而是一生之久的委身。我们对耶稣的认识越深，就越能顺服祂。</p>
+<div class="scripture-container" data-id="4749ccae" data-ref="歌罗西书 2:6"></div>
+
+<h3>把主权交给耶稣，最重要的是全心地爱祂</h3>
+<p>让耶稣作主，在于建立和耶稣之间真实、深入、亲密的关系——爱的关系。祂多么渴望我们认识祂的爱，并且以爱来回应祂！我们让耶稣作主的根本动机是因为我们爱神：因为爱，我们乐意顺服；因为爱，顺服就成了一种享受。</p>
+<div class="scripture-container" data-id="e41c58d2" data-ref="申命记 6:4-5"></div>
+<div class="scripture-container" data-id="b3df7b94" data-ref="马太福音 22:36-38"></div>
+
+<h3>个人应用</h3>
+<ul>
+<li>耶稣爱你吗？你有什么个人的经历？</li>
+<li>“主”是什么意思？耶稣是主意味着什么？</li>
+<li>你把人际关系的主权交给耶稣了吗？</li>
+<li>耶稣是你金钱的主吗？你要怎样更好地做祂的管家？</li>
+<li>在时间安排上，你让耶稣作主了吗？你需要如何调整？</li>
+<li>还有哪些方面，你需要把主权交给耶稣？</li>
+</ul>
+<hr/>
+</div>
+
+<div class="navigation">
+<div><a class="nav-btn" href="chapter_1.html">← 上一课</a></div>
+<div><a class="nav-btn home" href="index.html">📚 目录</a></div>
+<div><a class="nav-btn" href="chapter_3.html">下一课 →</a></div>
+</div>
+</div>
+    <div class="verse-modal-overlay" id="verseModal">
+        <div class="verse-modal">
+            <h3 id="vmTitle"></h3>
+            <div class="vm-ref" id="vmRef"></div>
+            <div class="vm-text" id="vmText"></div>
+            <div class="vm-trans" id="vmTrans"></div>
+            <button class="btn-close" onclick="document.getElementById('verseModal').classList.remove('show')">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        // ====== 多译本支持 ======
+        const VERSE_DATA = {"ef02c8de": {"ref": "使徒行传 2:36", "text": "“故此，以色列全家当确实地知道，你们钉在十字架上的这位耶稣，神已经立他为主，为基督了。”", "ccb": "“所以，以色列全体人民应当确实知道，这位被你们钉在十字架上的耶稣，上帝已经立祂为主、为基督了。”", "csb": "“因此，以色列全家都当确实知道：被你们钉上十字架的这位耶稣，神已经委任他为主、为基督了。”", "esv": "“Let all the house of Israel therefore know for certain that God has made him both Lord and Christ, this Jesus whom you crucified.”", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "90ab4fab": {"ref": "罗马书 10:9", "text": "你若口里认耶稣为主，心里信神叫他从死里复活，就必得救。", "ccb": "你若口里承认耶稣是主，心里相信上帝叫祂从死里复活，就必得救。", "csb": "你如果口里承认耶稣是主，心里相信神使他从死人中复活，就将得救。", "esv": "because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "14de1ddc": {"ref": "路加福音 6:46", "text": "“你们为什么称呼我‘主啊，主啊’却不遵我的话行呢？”", "ccb": "“你们为什么称呼我‘主啊，主啊’，却不遵行我的话呢？”", "csb": "“你们为什么称呼我‘主啊，主啊！’却不遵行我所说的话呢？”", "esv": "“Why do you call me ‘Lord, Lord,’ and not do what I tell you?”", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "6ca2cece": {"ref": "马太福音 7:21", "text": "“凡称呼我‘主啊，主啊’的人不能都进天国；惟独遵行我天父旨意的人才能进去。”", "ccb": "“凡称呼我‘主啊，主啊’的人不都能进天国，只有遵行我天父旨意的人才能进去。”", "csb": "“不是每一个称呼我‘主啊，主啊’的人，都能进入天国；只有遵行我天父旨意的人，才能进去。”", "esv": "“Not everyone who says to me, ‘Lord, Lord,’ will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven.”", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "a007e08a": {"ref": "彼得前书 3:15", "text": "只要心里奉主基督为圣，尊他为主。", "ccb": "只要心里尊基督为主，尊祂为圣。", "csb": "只要你们心里尊主基督 为圣，无论谁要你们对你们里面的盼望做个交代，你们都要随时预备好答复他；", "esv": "but in your hearts honor Christ the Lord as holy,", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "4749ccae": {"ref": "歌罗西书 2:6", "text": "你们既然接受了主基督耶稣，就当遵他而行，", "ccb": "你们既然接受了基督耶稣为主，就要在祂里面而行。", "csb": "所以，你们怎样接受了主基督耶稣，就应当怎样在他里面行事，", "esv": "Therefore, as you received Christ Jesus the Lord, so walk in him,", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "e41c58d2": {"ref": "申命记 6:4-5", "has_data": true, "text": "“以色列啊，你要听！耶和华我们神是独一的主。……你要尽心、尽性、尽力爱耶和华你的神。", "ccb": "听啊，以色列人，耶和华是我们的上帝，耶和华是独一的。……你们要全心、全意、全力爱你们的上帝耶和华。", "csb": "以色列啊，你要听：耶和华是我们的神，耶和华是唯一的！……你要全心、全灵、全力爱耶和华你的神。", "esv": "“Hear, O Israel: The LORD our God, the LORD is one.……You shall love the LORD your God with all your heart and with all your soul and with all your might.", "has_ccb": true, "has_csb": true, "has_esv": true}, "b3df7b94": {"ref": "马太福音 22:36-38", "text": "“夫子，律法上的诫命，哪一条是最大的呢？”耶稣对他说：“你要尽心、尽性、尽意爱主──你的神。这是诫命中的第一，且是最大的。”", "ccb": "“老师，律法中哪一条诫命最重要呢？”耶稣回答说：“‘你要全心、全情、全意爱主——你的上帝’，这是第一条也是最重要的诫命。”", "csb": "“老师，律法中最大的诫命是哪一条呢？”耶稣对他说：“‘你要以全心、全灵、全意爱主——你的神’，这是最大的，也是最重要的诫命。”", "esv": "“Teacher, which is the great commandment in the Law?” And he said to him, “You shall love the Lord your God with all your heart and with all your soul and with all your mind. This is the great and first commandment.”", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}};
+        const REF_LOOKUP = {};
+        for (const [id, entry] of Object.entries(VERSE_DATA)) {
+            if (entry.ref && entry.has_data) REF_LOOKUP[entry.ref] = entry;
+        }
+        const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+
+        function getVerseText(ref, trans) {
+            const entry = REF_LOOKUP[ref];
+            if (!entry) return null;
+            if (trans === 'cuv') return entry.text;
+            if (entry['has_' + trans] && entry[trans] && entry[trans].trim()) return entry[trans];
+            return entry.text || null;
+        }
+
+        function setTranslation(trans) {
+            currentTranslation = trans;
+            localStorage.setItem('one2one_translation', trans);
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === trans);
+            });
+            updateAllScriptures();
+        }
+
+        function showVerseDisplay(ref) {
+            const text = getVerseText(ref, currentTranslation);
+            if (!text) { showToast('暂无经文数据'); return; }
+            document.getElementById('vmTitle').textContent = '📖 ' + ref;
+            document.getElementById('vmRef').textContent = TRANS_NAMES[currentTranslation] || currentTranslation;
+            document.getElementById('vmText').innerHTML = text;
+            document.getElementById('vmTrans').textContent = '— ' + (TRANS_NAMES[currentTranslation] || currentTranslation);
+            document.getElementById('verseModal').classList.add('show');
+        }
+
+        function updateAllScriptures() {
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                const id = div.dataset.id;
+                const entry = VERSE_DATA[id];
+                if (!entry) return;
+                const trans = currentTranslation;
+                const hasTrans = entry['has_' + trans];
+                const text = (hasTrans && entry[trans]) ? entry[trans] : (entry.text || '暂无译文');
+                div.removeAttribute('onclick');
+                let textEl = div.querySelector('.scripture-text');
+                let refEl = div.querySelector('.scripture-ref');
+                if (!textEl) {
+                    div.innerHTML = '';
+                    const ctrl = document.createElement('div');
+                    ctrl.className = 'sc-controls';
+                    const btn1 = document.createElement('button');
+                    btn1.className = 'btn-sc';
+                    btn1.textContent = '📖 经文';
+                    btn1.onclick = function(e) { e.stopPropagation(); showVerseDisplay(entry.ref); };
+                    ctrl.appendChild(btn1);
+                    const btn2 = document.createElement('button');
+                    btn2.className = 'btn-sc btn-toggle';
+                    btn2.textContent = '🙈 隐藏';
+                    btn2.onclick = function(e) { e.stopPropagation(); toggleScripture(id); };
+                    ctrl.appendChild(btn2);
+                    div.appendChild(ctrl);
+                    textEl = document.createElement('div');
+                    textEl.className = 'scripture-text';
+                    div.appendChild(textEl);
+                    refEl = document.createElement('div');
+                    refEl.className = 'scripture-ref';
+                    div.appendChild(refEl);
+                }
+                if (textEl) textEl.innerHTML = text;
+                if (refEl) refEl.textContent = '(' + entry.ref + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + ')';
+            });
+        }
+
+        function toggleScripture(uid) {
+            const div = document.querySelector('.scripture-container[data-id="' + uid + '"]');
+            if (!div) return;
+            const textEl = div.querySelector('.scripture-text');
+            const btn = div.querySelector('.btn-toggle');
+            if (!textEl) return;
+            if (div.classList.contains('hidden-state')) {
+                div.classList.remove('hidden-state');
+                const entry = VERSE_DATA[uid];
+                const trans = currentTranslation;
+                const hasTrans = entry && entry['has_' + trans];
+                textEl.innerHTML = (hasTrans && entry[trans]) ? entry[trans] : (entry ? entry.text : '');
+                if (btn) btn.textContent = '🙈 隐藏';
+                if (btn) btn.classList.remove('hidden-state');
+            } else {
+                div.classList.add('hidden-state');
+                textEl.textContent = '💡 思考这段经文...';
+                if (btn) btn.textContent = '👁️ 显示';
+                if (btn) btn.classList.add('hidden-state');
+            }
+        }
+
+        function showToast(msg) {
+            var existing = document.querySelector('.bible-toast');
+            if (existing) existing.remove();
+            var toast = document.createElement('div');
+            toast.className = 'bible-toast';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(function() { toast.classList.add('show'); }, 10);
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 2000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === currentTranslation);
+            });
+            const modal = document.getElementById('verseModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) this.classList.remove('show');
+                });
+            }
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                div.removeAttribute('onclick');
+            });
+            updateAllScriptures();
+            document.querySelectorAll('.scripture-container.hidden-state').forEach(div => {
+                const textEl = div.querySelector('.scripture-text');
+                if (textEl) textEl.textContent = '💡 思考这段经文...';
+                const btn = div.querySelector('.btn-toggle');
+                if (btn) { btn.textContent = '👁️ 显示'; btn.classList.add('hidden-state'); }
+            });
+        });
+    </script>
+</body>
+</html>

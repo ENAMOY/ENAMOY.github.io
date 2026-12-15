@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>新标准 圣经 | 一对一（十二课完整版）</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .breadcrumb {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .content h3 {
+            color: #333;
+            margin: 35px 0 20px 0;
+            font-size: 1.4em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content h4 {
+            color: #555;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        .content p {
+            color: #444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        /* 圣经经文样式 */
+        .scripture {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+        }
+
+        
+
+        
+
+        /* 导航 */
+        .navigation {
+            background: #f8f9fa;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 28px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .nav-btn.home {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn.home:hover {
+            background: #5a67d8;
+        }
+
+        .nav-btn:disabled,
+        .nav-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .content h3 {
+                font-size: 1.2em;
+            }
+
+            .scripture {
+                padding: 20px;
+            }
+
+            .navigation {
+                flex-direction: row;
+                gap: 8px;
+                justify-content: space-between;
+            }
+
+            .nav-btn {
+                width: auto;
+                flex: 1;
+                text-align: center;
+                padding: 8px 4px;
+                font-size: 0.9em;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* === 译本选择条 === */
+        .translation-bar {
+            background: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+            border-bottom: 1px solid #eee;
+        }
+        .translation-bar .tl-label { font-size: 0.9em; color: #888; margin-right: 4px; }
+        .translation-bar button {
+            padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+            background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+        }
+        .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+        .translation-bar button.active {
+            background: #667eea; color: white; border-color: #667eea;
+        }
+        /* === 经文弹窗 === */
+        .verse-modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .verse-modal-overlay.show { display: flex; }
+        .verse-modal {
+            background: white; border-radius: 15px; padding: 30px; max-width: 600px;
+            width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+        .verse-modal h3 { color: #667eea; margin-bottom: 4px; }
+        .verse-modal .vm-ref { color: #888; font-size: 0.9em; margin-bottom: 16px; }
+        .verse-modal .vm-text { line-height: 2; color: #333; font-size: 1.05em; }
+        .verse-modal .vm-trans { color: #888; font-size: 0.85em; margin-top: 12px; text-align: right; }
+        .verse-modal .btn-close { margin-top: 16px; padding: 8px 24px; background: #667eea;
+            color: white; border: none; border-radius: 8px; cursor: pointer; float: right; }
+        /* === 经文容器 === */
+        .scripture-container {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .scripture-text {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+        .scripture-ref {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: right;
+        }
+        /* 经文控制按钮 */
+        .sc-controls {
+            display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px;
+        }
+        .btn-sc {
+            padding: 4px 10px; border: 1px solid #27ae60; border-radius: 12px;
+            background: white; cursor: pointer; font-size: 0.78em; color: #27ae60; transition: all 0.2s;
+        }
+        .btn-sc:hover { background: #27ae60; color: white; }
+        .btn-sc.hidden-state { background: #27ae60; color: white; }
+        /* 内联经文按钮 */
+        .btn-verse-inline {
+            padding: 2px 6px; border: 1px solid #ddd; border-radius: 4px;
+            background: #f8f9fa; cursor: pointer; font-size: 0.75em; margin: 0 2px;
+            vertical-align: middle;
+        }
+        .btn-verse-inline:hover { background: #667eea; color: white; border-color: #667eea; }
+        /* Toast */
+        .bible-toast {
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: rgba(0,0,0,0.8); color: white; padding: 10px 24px; border-radius: 20px;
+            font-size: 0.9em; z-index: 9999; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+        }
+        .bible-toast.show { opacity: 1; }
+        @media (max-width: 768px) {
+            .translation-bar { justify-content: center; }
+        }
+
+    </style>
+<link href="css/multilang.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="breadcrumb">
+<a href="index.html">一对一·十二课</a> &gt; 新标准 圣经
+</div>
+<h1>新标准 圣经</h1>
+<div class="subtitle">第5课</div>
+</header>
+
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
+
+<div class="content">
+<div class="scripture-container" data-id="dba78c70" data-ref="约伯记 23:12"></div>
+<p>正常的饮食与有规律的锻炼是身体健康的关键：人不是天天吃饭就会虚弱无力，长期不吃就会饿死。同样，正常的属灵食物与有规律的操练，也是属灵生命健康成长的关键。不天天阅读并思想神的话语，人的灵性就会软弱；从来不读也不想，属灵生命就会慢慢枯死。为了保持属灵生命的健康，我们就该像约伯那样，看重神的话语过于日用的饮食。</p>
+<p>我们属灵的食物就是神的话语，我们属灵的操练就是顺服——我们每天都需要读神的话，并顺服神。</p>
+
+<h3>认识圣经</h3>
+<p>圣经是由四十多位不同身份、学识的人，在三大洲，用三种语言，历经一千六百多年写成的，却有罕见的连贯性：内容前后呼应、互相印证。圣经是神所默示的话语，能教导、指正、引导我们做正确的事，叫我们更像耶稣，去做神呼召我们做的事。</p>
+<div class="scripture-container" data-id="cb117e1a" data-ref="提摩太后书 3:16-17"></div>
+
+<h3>属灵成长的关键是什么？</h3>
+<p>如同新生儿渴慕母乳一样，初信的基督徒自然会渴慕神的话语。信徒的信心因神的话语得以成长坚固，正如婴儿因母乳健康成长一样。缺奶的婴儿往往体弱多病，同样，基督徒忽视了神的话语，灵性也将软弱无力。</p>
+<div class="scripture-container" data-id="b112b648" data-ref="彼得前书 2:2-3"></div>
+
+<h3>我怎样才能抵挡诱惑？</h3>
+<p>耶稣抵挡试探，并非凭着意志力，而是信靠并运用神的话语。我们也能胜过诱惑，只要我们相信并持守神的话语。</p>
+<div class="scripture-container" data-id="cecfba73" data-ref="马太福音 4:3-4"></div>
+
+<h3>我怎样才能过圣洁的生活？</h3>
+<p>我们能够在道德败坏的环境里活出正直的生活吗？当然能！又该怎样做呢？要将神的话藏在心里——知识本身并不能结出圣洁的果子，只有把神的话根植在心中，我们才能远离罪、过圣洁的生活。</p>
+<div class="scripture-container" data-id="b3d24534" data-ref="诗篇 119:9"></div>
+<div class="scripture-container" data-id="859813c1" data-ref="诗篇 119:11"></div>
+
+<h3>我的信心如何才能成长？</h3>
+<p>练举重，肌肉就会变得更结实；对神的信心也是如此——多读、多听、多遵行神的话语，我们对神的信心就会成长。</p>
+<div class="scripture-container" data-id="6a099b40" data-ref="罗马书 10:17"></div>
+
+<h3>我怎样才能凡事顺利？</h3>
+<p>昼夜默想并遵行神的话语，道路就必亨通。顺服带来真正的顺利。</p>
+<div class="scripture-container" data-id="9e88c6c0" data-ref="约书亚记 1:8"></div>
+
+<h3>我如何知道神的旨意？</h3>
+<p>研读神的话语，可使我们的思想得到更新，生命随之改变，进而明白神在我们生命中的旨意。思想越更新，我们就越能察验神的旨意。</p>
+<div class="scripture-container" data-id="43c4c969" data-ref="罗马书 12:2"></div>
+
+<h3>如果我知而不行，会有什么后果？</h3>
+<p>真正衡量灵性成长的，不在于我们对圣经了解多少，而是我们遵行了多少。那些时常学习却不遵行神话语的人，最终只是自己欺骗自己。</p>
+<div class="scripture-container" data-id="67fe0c3b" data-ref="雅各书 1:22"></div>
+
+<h3>总结</h3>
+<p>信耶稣以前，我们按世界的标准活着；现在，圣经是我们信仰和生活的最高准则。在生活的每一个层面，我们都要顺服神的话语。</p>
+
+<h3>个人应用</h3>
+<ul>
+<li>你有自己的圣经和读经笔记本吗？</li>
+<li>你每天什么时候读经？一般在哪里读？</li>
+<li>你可以从福音书、箴言和创世记开始，把观察、感动、祷告或问题都写下来。</li>
+<li>你有读经计划吗？可以请带领你的人帮你制定，或跟随教会的读经计划。</li>
+<li>你有和弟兄姊妹一起查经吗？</li>
+</ul>
+<hr/>
+</div>
+
+<div class="navigation">
+<div><a class="nav-btn" href="chapter_4.html">← 上一课</a></div>
+<div><a class="nav-btn home" href="index.html">📚 目录</a></div>
+<div><a class="nav-btn" href="chapter_6.html">下一课 →</a></div>
+</div>
+</div>
+    <div class="verse-modal-overlay" id="verseModal">
+        <div class="verse-modal">
+            <h3 id="vmTitle"></h3>
+            <div class="vm-ref" id="vmRef"></div>
+            <div class="vm-text" id="vmText"></div>
+            <div class="vm-trans" id="vmTrans"></div>
+            <button class="btn-close" onclick="document.getElementById('verseModal').classList.remove('show')">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        // ====== 多译本支持 ======
+        const VERSE_DATA = {"dba78c70": {"ref": "约伯记 23:12", "text": "他嘴唇的命令，我未曾背弃；我看重他口中的言语，过于我需用的饮食。", "ccb": "我没有偏离祂嘴唇的命令，我看重祂口中的言语，过于我需用的饮食。", "csb": "他嘴唇的诫命，我未曾背弃；我珍藏他口中的言语，胜过日用的食物。", "esv": "I have not departed from the commandment of his lips; I have treasured the words of his mouth more than my portion of food.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "cb117e1a": {"ref": "提摩太后书 3:16-17", "text": "圣经都是神所默示的，于教训、督责、使人归正、教导人学义都是有益的，叫属神的人得以完全，预备行各样的善事。", "ccb": "圣经都是上帝所默示的，对于教导、责备、纠正、训练人行义都是有益的，叫属上帝的人得以完全，预备行各样的善事。", "csb": "圣经都是神所默示的，对于教导、责备、规正、在义中的训练都是有益处的，要使属神的人完备，为一切美善的工作，装备齐全。", "esv": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "b112b648": {"ref": "彼得前书 2:2-3", "text": "就要爱慕那纯净的灵奶，像才生的婴孩爱慕奶一样，叫你们因此渐长，以致得救。你们若尝过主恩的滋味，就必如此。", "ccb": "像初生的婴孩爱慕纯净的灵奶一样，叫你们因此渐长，以致得救。你们若尝过主恩的滋味，就必如此。", "csb": "要像刚出生的婴孩一样，爱慕那纯净的话语之奶，好使你们藉着它成长，以至于救恩，因为你们尝过主仁慈的滋味。", "esv": "Like newborn infants, long for the pure spiritual milk, that by it you may grow up into salvation — if indeed you have tasted that the Lord is good.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "cecfba73": {"ref": "马太福音 4:3-4", "has_data": true, "text": "那试探人的进前来，对他说：“你若是神的儿子，可以吩咐这些石头变成食物！”……耶稣却回答说：“经上记着说：‘人活着不是单靠食物，乃是靠神口里所出的一切话。’”", "ccb": "试探者前来对祂说：“你如果是上帝的儿子，就叫这些石头变成食物吧。”……耶稣回答说：“圣经上说，‘人活着不是单靠食物，而是靠上帝口中的每一句话。’ ”", "csb": "那试探者前来对他说：“你如果是神的儿子，就吩咐这些石头变成食物吧！”……耶稣回答说：“经上记着：‘人活着不是单靠食物，而是靠神口里所出的每一句话。’”", "esv": "And the tempter came and said to him, “If you are the Son of God, command these stones to become loaves of bread.”……But he answered,  “It is written,  “‘Man shall not live by bread alone, but by every word that comes from the mouth of God.’”", "has_ccb": true, "has_csb": true, "has_esv": true}, "b3d24534": {"ref": "诗篇 119:9", "text": "少年人用什么洁净他的行为呢？是要遵行你的话！", "ccb": "青年如何保持纯洁呢？就是要遵守你的话。", "csb": "少年人如何保持自己的行为纯洁呢？就是要遵守你的话语！", "esv": "How can a young man keep his way pure? By guarding it according to your word.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "859813c1": {"ref": "诗篇 119:11", "text": "我将你的话藏在心里，免得我得罪你。", "ccb": "我把你的话藏在心里，免得我得罪你。", "csb": "我将你的话语珍藏在我心里，免得我得罪你。", "esv": "I have stored up your word in my heart, that I might not sin against you.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "6a099b40": {"ref": "罗马书 10:17", "has_data": true, "text": "可见信道是从听道来的，听道是从基督的话来的。", "ccb": "由此可见，听了道，才会信道；有了基督的话，才有道可听。", "csb": "因此，信是由听而来，听是藉着基督 的话而来。", "esv": "So faith comes from hearing, and hearing through the word of Christ.", "has_ccb": true, "has_csb": true, "has_esv": true}, "9e88c6c0": {"ref": "约书亚记 1:8", "text": "这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行这书上所写的一切话。如此，你的道路就可以亨通，凡事顺利。", "ccb": "你要日夜思想这部律法书，不可离口，以便谨慎遵行书上的一切记载。这样，你的道路必亨通，凡事顺利。", "csb": "不要让这律法书离开你的口，而要昼思夜想，好使你谨守遵行其中所记的一切。这样你的道路才会顺利，你才会通达。", "esv": "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night, so that you may be careful to do according to all that is written in it. For then you will make your way prosperous, and then you will have good success.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "43c4c969": {"ref": "罗马书 12:2", "text": "不要效法这个世界，只要心意更新而变化，叫你们察验何为神的善良、纯全、可喜悦的旨意。", "ccb": "你们不可追随世界的潮流，要随着思想的不断更新而改变，这样就能明辨上帝的旨意，知道什么是良善、纯全、蒙祂悦纳的。", "csb": "不要效法这世代，要藉着理性的更新而改变，使你们可以分辨什么是神的旨意——那美善、可喜悦、完美的旨意。", "esv": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "67fe0c3b": {"ref": "雅各书 1:22", "text": "只是你们要行道，不要单单听道，自己欺哄自己。", "ccb": "你们要行道，不要只是听道，自己欺骗自己。", "csb": "你们要成为这话语的实行者，不要只成为听者而欺骗自己。", "esv": "But be doers of the word, and not hearers only, deceiving yourselves.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}};
+        const REF_LOOKUP = {};
+        for (const [id, entry] of Object.entries(VERSE_DATA)) {
+            if (entry.ref && entry.has_data) REF_LOOKUP[entry.ref] = entry;
+        }
+        const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+
+        function getVerseText(ref, trans) {
+            const entry = REF_LOOKUP[ref];
+            if (!entry) return null;
+            if (trans === 'cuv') return entry.text;
+            if (entry['has_' + trans] && entry[trans] && entry[trans].trim()) return entry[trans];
+            return entry.text || null;
+        }
+
+        function setTranslation(trans) {
+            currentTranslation = trans;
+            localStorage.setItem('one2one_translation', trans);
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === trans);
+            });
+            updateAllScriptures();
+        }
+
+        function showVerseDisplay(ref) {
+            const text = getVerseText(ref, currentTranslation);
+            if (!text) { showToast('暂无经文数据'); return; }
+            document.getElementById('vmTitle').textContent = '📖 ' + ref;
+            document.getElementById('vmRef').textContent = TRANS_NAMES[currentTranslation] || currentTranslation;
+            document.getElementById('vmText').innerHTML = text;
+            document.getElementById('vmTrans').textContent = '— ' + (TRANS_NAMES[currentTranslation] || currentTranslation);
+            document.getElementById('verseModal').classList.add('show');
+        }
+
+        function updateAllScriptures() {
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                const id = div.dataset.id;
+                const entry = VERSE_DATA[id];
+                if (!entry) return;
+                const trans = currentTranslation;
+                const hasTrans = entry['has_' + trans];
+                const text = (hasTrans && entry[trans]) ? entry[trans] : (entry.text || '暂无译文');
+                div.removeAttribute('onclick');
+                let textEl = div.querySelector('.scripture-text');
+                let refEl = div.querySelector('.scripture-ref');
+                if (!textEl) {
+                    div.innerHTML = '';
+                    const ctrl = document.createElement('div');
+                    ctrl.className = 'sc-controls';
+                    const btn1 = document.createElement('button');
+                    btn1.className = 'btn-sc';
+                    btn1.textContent = '📖 经文';
+                    btn1.onclick = function(e) { e.stopPropagation(); showVerseDisplay(entry.ref); };
+                    ctrl.appendChild(btn1);
+                    const btn2 = document.createElement('button');
+                    btn2.className = 'btn-sc btn-toggle';
+                    btn2.textContent = '🙈 隐藏';
+                    btn2.onclick = function(e) { e.stopPropagation(); toggleScripture(id); };
+                    ctrl.appendChild(btn2);
+                    div.appendChild(ctrl);
+                    textEl = document.createElement('div');
+                    textEl.className = 'scripture-text';
+                    div.appendChild(textEl);
+                    refEl = document.createElement('div');
+                    refEl.className = 'scripture-ref';
+                    div.appendChild(refEl);
+                }
+                if (textEl) textEl.innerHTML = text;
+                if (refEl) refEl.textContent = '(' + entry.ref + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + ')';
+            });
+        }
+
+        function toggleScripture(uid) {
+            const div = document.querySelector('.scripture-container[data-id="' + uid + '"]');
+            if (!div) return;
+            const textEl = div.querySelector('.scripture-text');
+            const btn = div.querySelector('.btn-toggle');
+            if (!textEl) return;
+            if (div.classList.contains('hidden-state')) {
+                div.classList.remove('hidden-state');
+                const entry = VERSE_DATA[uid];
+                const trans = currentTranslation;
+                const hasTrans = entry && entry['has_' + trans];
+                textEl.innerHTML = (hasTrans && entry[trans]) ? entry[trans] : (entry ? entry.text : '');
+                if (btn) btn.textContent = '🙈 隐藏';
+                if (btn) btn.classList.remove('hidden-state');
+            } else {
+                div.classList.add('hidden-state');
+                textEl.textContent = '💡 思考这段经文...';
+                if (btn) btn.textContent = '👁️ 显示';
+                if (btn) btn.classList.add('hidden-state');
+            }
+        }
+
+        function showToast(msg) {
+            var existing = document.querySelector('.bible-toast');
+            if (existing) existing.remove();
+            var toast = document.createElement('div');
+            toast.className = 'bible-toast';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(function() { toast.classList.add('show'); }, 10);
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 2000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === currentTranslation);
+            });
+            const modal = document.getElementById('verseModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) this.classList.remove('show');
+                });
+            }
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                div.removeAttribute('onclick');
+            });
+            updateAllScriptures();
+            document.querySelectorAll('.scripture-container.hidden-state').forEach(div => {
+                const textEl = div.querySelector('.scripture-text');
+                if (textEl) textEl.textContent = '💡 思考这段经文...';
+                const btn = div.querySelector('.btn-toggle');
+                if (btn) { btn.textContent = '👁️ 显示'; btn.classList.add('hidden-state'); }
+            });
+        });
+    </script>
+</body>
+</html>

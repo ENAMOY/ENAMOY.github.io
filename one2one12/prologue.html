@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>前言：真的有神吗 | 一对一（十二课完整版）</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .breadcrumb {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .content h3 {
+            color: #333;
+            margin: 35px 0 20px 0;
+            font-size: 1.4em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content h4 {
+            color: #555;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        .content p {
+            color: #444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        /* 圣经经文样式 */
+        .scripture {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+        }
+
+        
+
+        
+
+        /* 导航 */
+        .navigation {
+            background: #f8f9fa;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 28px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .nav-btn.home {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn.home:hover {
+            background: #5a67d8;
+        }
+
+        .nav-btn:disabled,
+        .nav-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .content h3 {
+                font-size: 1.2em;
+            }
+
+            .scripture {
+                padding: 20px;
+            }
+
+            .navigation {
+                flex-direction: row;
+                gap: 8px;
+                justify-content: space-between;
+            }
+
+            .nav-btn {
+                width: auto;
+                flex: 1;
+                text-align: center;
+                padding: 8px 4px;
+                font-size: 0.9em;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* === 译本选择条 === */
+        .translation-bar {
+            background: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+            border-bottom: 1px solid #eee;
+        }
+        .translation-bar .tl-label { font-size: 0.9em; color: #888; margin-right: 4px; }
+        .translation-bar button {
+            padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+            background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+        }
+        .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+        .translation-bar button.active {
+            background: #667eea; color: white; border-color: #667eea;
+        }
+        /* === 经文弹窗 === */
+        .verse-modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .verse-modal-overlay.show { display: flex; }
+        .verse-modal {
+            background: white; border-radius: 15px; padding: 30px; max-width: 600px;
+            width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+        .verse-modal h3 { color: #667eea; margin-bottom: 4px; }
+        .verse-modal .vm-ref { color: #888; font-size: 0.9em; margin-bottom: 16px; }
+        .verse-modal .vm-text { line-height: 2; color: #333; font-size: 1.05em; }
+        .verse-modal .vm-trans { color: #888; font-size: 0.85em; margin-top: 12px; text-align: right; }
+        .verse-modal .btn-close { margin-top: 16px; padding: 8px 24px; background: #667eea;
+            color: white; border: none; border-radius: 8px; cursor: pointer; float: right; }
+        /* === 经文容器 === */
+        .scripture-container {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .scripture-text {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+        .scripture-ref {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: right;
+        }
+        /* 经文控制按钮 */
+        .sc-controls {
+            display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px;
+        }
+        .btn-sc {
+            padding: 4px 10px; border: 1px solid #27ae60; border-radius: 12px;
+            background: white; cursor: pointer; font-size: 0.78em; color: #27ae60; transition: all 0.2s;
+        }
+        .btn-sc:hover { background: #27ae60; color: white; }
+        .btn-sc.hidden-state { background: #27ae60; color: white; }
+        /* 内联经文按钮 */
+        .btn-verse-inline {
+            padding: 2px 6px; border: 1px solid #ddd; border-radius: 4px;
+            background: #f8f9fa; cursor: pointer; font-size: 0.75em; margin: 0 2px;
+            vertical-align: middle;
+        }
+        .btn-verse-inline:hover { background: #667eea; color: white; border-color: #667eea; }
+        /* Toast */
+        .bible-toast {
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: rgba(0,0,0,0.8); color: white; padding: 10px 24px; border-radius: 20px;
+            font-size: 0.9em; z-index: 9999; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+        }
+        .bible-toast.show { opacity: 1; }
+        @media (max-width: 768px) {
+            .translation-bar { justify-content: center; }
+        }
+
+    </style>
+<link href="css/multilang.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="breadcrumb">
+<a href="index.html">一对一·十二课</a> &gt; 前言
+</div>
+<h1>真的有神吗？</h1>
+<div class="subtitle">前言 · 面向还在寻求的朋友</div>
+</header>
+
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
+
+<div class="content">
+<h3>知之为知之</h3>
+<div class="scripture-container" data-id="dd8e7d99" data-ref="马太福音 5:37"></div>
+<p>孔子曾经教导他的弟子说：“知之为知之，不知为不知，是知也。”（《论语·为政》）这是一种客观的态度、科学的态度、负责任的态度。对于世界的认识，本当如此。</p>
+<p>对于不知道的事情，正确的说法应当是“我不知道”，而不是“它不存在”。当我们说“它不存在”的时候，其实是在说“我已经知道全部”。所以，要认识神，我们应有的态度首先是愿意承认“我不知道”，而不是简单地说“祂不存在”。</p>
+<div class="scripture-container" data-id="5eee84a3" data-ref="马太福音 5:3"></div>
+
+<h3>神离我们各人不远</h3>
+<div class="scripture-container" data-id="027646f8" data-ref="使徒行传 17:27"></div>
+<p>你可能觉得神太遥远了，跟我们没有多大关系。可是圣经告诉我们：我们的生命、我们的幸福、我们的平安、我们的一切都在乎祂！汉字“福”字，非常清楚地表明了这种关系。甲骨文“福”字，右边是“示”，代表神、祭坛；左边是人双手恭敬献上盛满祭品的器皿。“福”的本义就是敬奉上帝——或者说，福来自于上帝。</p>
+<p>中国的上古之书《尚书》记载：“惟上帝不常，作善降之百祥，作不善降之百殃。”意思是说：上帝赐福善良的人，降祸给淫恶的人。《论语》记载孔子说：“郊社之礼，所以事上帝也。”意思是：在郊外举行的祭天之礼，是为了敬拜上帝。</p>
+
+<h3>神是宇宙的主宰</h3>
+<p>在中国，当我们谈到神、上帝、耶和华、耶稣，经常听到一种说法：“那是外国的神，不是咱中国的神。”其实，神是创造宇宙万物的主宰：</p>
+<div class="scripture-container" data-id="663f6b60" data-ref="申命记 10:14"></div>
+<p>在中国古代，“上帝”“天”“神”本是同义，都指创造宇宙万物的主宰，而不是现在人们随意拜的所谓“神灵”和偶像：</p>
+<ul>
+<li>“神，天神也，引出万物者也。”——神，是造出天地万物的那一位。（东汉·许慎《说文解字》）</li>
+<li>“天生烝民；天，为万物之主。”——人是天所生的，上天乃是万物的主宰。（东汉·郑玄笺注《毛诗》）</li>
+<li>“上帝者，天之别名也。”（《史记》三家注）</li>
+</ul>
+<p>北京天坛至今仍高挂着“皇天上帝”的牌匾，并无偶像。</p>
+
+<h3>神是灵</h3>
+<div class="scripture-container" data-id="604717c9" data-ref="约翰一书 4:12"></div>
+<p>谈到神，我们面临一个困难：既看不见祂，也摸不着祂，即使借助最强劲的望远镜或显微镜也无能为力。圣经明确地告诉我们：从来没有人见过神。但是，神主动赐下了祂的启示，让我们可以认识祂。</p>
+<p>神先借着祂所创造的大自然，向所有人启示祂自己：</p>
+<div class="scripture-container" data-id="b7e68779" data-ref="罗马书 1:19-20"></div>
+<p>神更赐给了我们特殊的启示，让我们能认识祂，这就是圣经。</p>
+<div class="scripture-container" data-id="0c179829" data-ref="约翰福音 4:24"></div>
+<p>当我们预备好自己的心，愿意诚实地面对神的时候，祂给我们的承诺是：</p>
+<div class="scripture-container" data-id="9b079cf0" data-ref="马太福音 7:7-8"></div>
+<hr/>
+</div>
+
+<div class="navigation">
+<div><a class="nav-btn" href="guide.html">← 使用说明</a></div>
+<div><a class="nav-btn home" href="index.html">📚 目录</a></div>
+<div><a class="nav-btn" href="chapter_1.html">第1课 →</a></div>
+</div>
+</div>
+    <div class="verse-modal-overlay" id="verseModal">
+        <div class="verse-modal">
+            <h3 id="vmTitle"></h3>
+            <div class="vm-ref" id="vmRef"></div>
+            <div class="vm-text" id="vmText"></div>
+            <div class="vm-trans" id="vmTrans"></div>
+            <button class="btn-close" onclick="document.getElementById('verseModal').classList.remove('show')">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        // ====== 多译本支持 ======
+        const VERSE_DATA = {"dd8e7d99": {"ref": "马太福音 5:37", "has_data": true, "text": "你们的话，是就说是，不是就说不是；若再多说，就是出于那恶者 。", "ccb": "你们说话，是就说是，不是就说不是，多说的便是来自那恶者 。", "csb": "你们的话语应该如此：是，就说是；不是，就说不是。再多说，就是出于那恶者。", "esv": "Let what you say be simply ‘Yes’ or ‘No’; anything more than this comes from evil.", "has_ccb": true, "has_csb": true, "has_esv": true}, "5eee84a3": {"ref": "马太福音 5:3", "has_data": true, "text": "“虚心的人有福了！因为天国是他们的。", "ccb": "“心灵贫穷的人有福了，因为天国是他们的。", "csb": "“灵里贫乏的人是蒙福的，因为天国是他们的。", "esv": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven.", "has_ccb": true, "has_csb": true, "has_esv": true}, "027646f8": {"ref": "使徒行传 17:27", "has_data": true, "text": "要叫他们寻求神，或者可以揣摩而得；其实他离我们各人不远。", "ccb": "以便他们寻求祂，或许他们可以摸索着找到祂。祂原本就离我们各人不远，", "csb": "好让他们寻求神 ，或许因此真能摸索而找到他。其实他离我们每一个人并不远，", "esv": "that they should seek God, and perhaps feel their way toward him and find him. Yet he is actually not far from each one of us,", "has_ccb": true, "has_csb": true, "has_esv": true}, "663f6b60": {"ref": "申命记 10:14", "has_data": true, "text": "看哪，天和天上的天，地和地上所有的，都属耶和华你的神，", "ccb": "看啊，天和天上的天、大地和地上的万物，都属于你们的上帝耶和华。", "csb": "看哪，天和天上的天，地和地上的一切，都属于耶和华你的神，", "esv": "Behold, to the LORD your God belong heaven and the heaven of heavens, the earth with all that is in it.", "has_ccb": true, "has_csb": true, "has_esv": true}, "604717c9": {"ref": "约翰一书 4:12", "has_data": true, "text": "从来没有人见过神，我们若彼此相爱，神就住在我们里面，爱他的心在我们里面得以完全了。", "ccb": "从来没有人见过上帝，如果我们彼此相爱，上帝就住在我们里面，祂的爱也在我们身上完全流露出来。", "csb": "从来没有人见过神；如果我们彼此相爱，神就住在我们里面，他的爱也就在我们里面得以完全。", "esv": "No one has ever seen God; if we love one another, God abides in us and his love is perfected in us.", "has_ccb": true, "has_csb": true, "has_esv": true}, "b7e68779": {"ref": "罗马书 1:19-20", "text": "神的事情人所能知道的，原显明在人心里，因为神已经给他们显明。自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得，叫人无可推诿。", "ccb": "有关上帝的事情，可以让人类知道的都已经显而易见，因为上帝已经向人类显明了。自从创造天地以来，上帝永恒的大能和神性是明明可知的，虽然肉眼看不见，但透过受造之物就可以领悟，因而人类毫无借口推说不知。", "csb": "实际上，有关神的事，人所能知道的，在他们里面是清清楚楚的，因为神已经向他们显明了。原来，自从创世以来，神那不可见的本性，就是他永恒的大能和神性，都藉着所造之物，被人明白、被人看见，以致使人无法推诿。", "esv": "For what can be known about God is plain to them, because God has shown it to them. For his invisible attributes, namely, his eternal power and divine nature, have been clearly perceived, ever since the creation of the world, in the things that have been made. So they are without excuse.", "has_ccb": true, "has_csb": true, "has_esv": true, "has_data": true}, "0c179829": {"ref": "约翰福音 4:24", "has_data": true, "text": "神是个 灵，所以拜他的必须用心灵和诚实拜他。”", "ccb": "上帝是灵，所以必须用心灵、按真理敬拜祂。”", "csb": "神是灵，敬拜他的人必须在灵里和真理中敬拜。”", "esv": "God is spirit, and those who worship him must worship in spirit and truth.”", "has_ccb": true, "has_csb": true, "has_esv": true}, "9b079cf0": {"ref": "马太福音 7:7-8", "has_data": true, "text": "“你们祈求，就给你们；寻找，就寻见；叩门，就给你们开门。……因为凡祈求的，就得着；寻找的，就寻见；叩门的，就给他开门。", "ccb": "“祈求，就会给你们；寻找，就会寻见；叩门，就会给你们开门。……因为凡祈求的，就得到；寻找的，就寻见；叩门的，就给他开门。", "csb": "“不断祈求吧，就会给你们；不断寻找吧，就会找到；不断敲门吧，就会为你们开门。……因为凡祈求的，就得到；寻找的，就找到；敲门的，就为他开门。", "esv": "“Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you.……For everyone who asks receives, and the one who seeks finds, and to the one who knocks it will be opened.", "has_ccb": true, "has_csb": true, "has_esv": true}};
+        const REF_LOOKUP = {};
+        for (const [id, entry] of Object.entries(VERSE_DATA)) {
+            if (entry.ref && entry.has_data) REF_LOOKUP[entry.ref] = entry;
+        }
+        const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+
+        function getVerseText(ref, trans) {
+            const entry = REF_LOOKUP[ref];
+            if (!entry) return null;
+            if (trans === 'cuv') return entry.text;
+            if (entry['has_' + trans] && entry[trans] && entry[trans].trim()) return entry[trans];
+            return entry.text || null;
+        }
+
+        function setTranslation(trans) {
+            currentTranslation = trans;
+            localStorage.setItem('one2one_translation', trans);
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === trans);
+            });
+            updateAllScriptures();
+        }
+
+        function showVerseDisplay(ref) {
+            const text = getVerseText(ref, currentTranslation);
+            if (!text) { showToast('暂无经文数据'); return; }
+            document.getElementById('vmTitle').textContent = '📖 ' + ref;
+            document.getElementById('vmRef').textContent = TRANS_NAMES[currentTranslation] || currentTranslation;
+            document.getElementById('vmText').innerHTML = text;
+            document.getElementById('vmTrans').textContent = '— ' + (TRANS_NAMES[currentTranslation] || currentTranslation);
+            document.getElementById('verseModal').classList.add('show');
+        }
+
+        function updateAllScriptures() {
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                const id = div.dataset.id;
+                const entry = VERSE_DATA[id];
+                if (!entry) return;
+                const trans = currentTranslation;
+                const hasTrans = entry['has_' + trans];
+                const text = (hasTrans && entry[trans]) ? entry[trans] : (entry.text || '暂无译文');
+                div.removeAttribute('onclick');
+                let textEl = div.querySelector('.scripture-text');
+                let refEl = div.querySelector('.scripture-ref');
+                if (!textEl) {
+                    div.innerHTML = '';
+                    const ctrl = document.createElement('div');
+                    ctrl.className = 'sc-controls';
+                    const btn1 = document.createElement('button');
+                    btn1.className = 'btn-sc';
+                    btn1.textContent = '📖 经文';
+                    btn1.onclick = function(e) { e.stopPropagation(); showVerseDisplay(entry.ref); };
+                    ctrl.appendChild(btn1);
+                    const btn2 = document.createElement('button');
+                    btn2.className = 'btn-sc btn-toggle';
+                    btn2.textContent = '🙈 隐藏';
+                    btn2.onclick = function(e) { e.stopPropagation(); toggleScripture(id); };
+                    ctrl.appendChild(btn2);
+                    div.appendChild(ctrl);
+                    textEl = document.createElement('div');
+                    textEl.className = 'scripture-text';
+                    div.appendChild(textEl);
+                    refEl = document.createElement('div');
+                    refEl.className = 'scripture-ref';
+                    div.appendChild(refEl);
+                }
+                if (textEl) textEl.innerHTML = text;
+                if (refEl) refEl.textContent = '(' + entry.ref + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + ')';
+            });
+        }
+
+        function toggleScripture(uid) {
+            const div = document.querySelector('.scripture-container[data-id="' + uid + '"]');
+            if (!div) return;
+            const textEl = div.querySelector('.scripture-text');
+            const btn = div.querySelector('.btn-toggle');
+            if (!textEl) return;
+            if (div.classList.contains('hidden-state')) {
+                div.classList.remove('hidden-state');
+                const entry = VERSE_DATA[uid];
+                const trans = currentTranslation;
+                const hasTrans = entry && entry['has_' + trans];
+                textEl.innerHTML = (hasTrans && entry[trans]) ? entry[trans] : (entry ? entry.text : '');
+                if (btn) btn.textContent = '🙈 隐藏';
+                if (btn) btn.classList.remove('hidden-state');
+            } else {
+                div.classList.add('hidden-state');
+                textEl.textContent = '💡 思考这段经文...';
+                if (btn) btn.textContent = '👁️ 显示';
+                if (btn) btn.classList.add('hidden-state');
+            }
+        }
+
+        function showToast(msg) {
+            var existing = document.querySelector('.bible-toast');
+            if (existing) existing.remove();
+            var toast = document.createElement('div');
+            toast.className = 'bible-toast';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(function() { toast.classList.add('show'); }, 10);
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 2000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === currentTranslation);
+            });
+            const modal = document.getElementById('verseModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) this.classList.remove('show');
+                });
+            }
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                div.removeAttribute('onclick');
+            });
+            updateAllScriptures();
+            document.querySelectorAll('.scripture-container.hidden-state').forEach(div => {
+                const textEl = div.querySelector('.scripture-text');
+                if (textEl) textEl.textContent = '💡 思考这段经文...';
+                const btn = div.querySelector('.btn-toggle');
+                if (btn) { btn.textContent = '👁️ 显示'; btn.classList.add('hidden-state'); }
+            });
+        });
+    </script>
+</body>
+</html>

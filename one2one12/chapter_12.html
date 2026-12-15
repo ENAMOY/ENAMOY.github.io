@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>新敌人 属灵争战 | 一对一（十二课完整版）</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .breadcrumb {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .content h3 {
+            color: #333;
+            margin: 35px 0 20px 0;
+            font-size: 1.4em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .content h4 {
+            color: #555;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+        }
+
+        .content p {
+            color: #444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        /* 圣经经文样式 */
+        .scripture {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+        }
+
+        
+
+        
+
+        /* 导航 */
+        .navigation {
+            background: #f8f9fa;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 28px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .nav-btn.home {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn.home:hover {
+            background: #5a67d8;
+        }
+
+        .nav-btn:disabled,
+        .nav-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .content h3 {
+                font-size: 1.2em;
+            }
+
+            .scripture {
+                padding: 20px;
+            }
+
+            .navigation {
+                flex-direction: row;
+                gap: 8px;
+                justify-content: space-between;
+            }
+
+            .nav-btn {
+                width: auto;
+                flex: 1;
+                text-align: center;
+                padding: 8px 4px;
+                font-size: 0.9em;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* === 译本选择条 === */
+        .translation-bar {
+            background: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+            border-bottom: 1px solid #eee;
+        }
+        .translation-bar .tl-label { font-size: 0.9em; color: #888; margin-right: 4px; }
+        .translation-bar button {
+            padding: 6px 16px; border: 2px solid #e0e0e0; border-radius: 20px;
+            background: white; cursor: pointer; font-size: 0.85em; color: #666; transition: all 0.2s;
+        }
+        .translation-bar button:hover { border-color: #667eea; color: #667eea; }
+        .translation-bar button.active {
+            background: #667eea; color: white; border-color: #667eea;
+        }
+        /* === 经文弹窗 === */
+        .verse-modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .verse-modal-overlay.show { display: flex; }
+        .verse-modal {
+            background: white; border-radius: 15px; padding: 30px; max-width: 600px;
+            width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+        .verse-modal h3 { color: #667eea; margin-bottom: 4px; }
+        .verse-modal .vm-ref { color: #888; font-size: 0.9em; margin-bottom: 16px; }
+        .verse-modal .vm-text { line-height: 2; color: #333; font-size: 1.05em; }
+        .verse-modal .vm-trans { color: #888; font-size: 0.85em; margin-top: 12px; text-align: right; }
+        .verse-modal .btn-close { margin-top: 16px; padding: 8px 24px; background: #667eea;
+            color: white; border: none; border-radius: 8px; cursor: pointer; float: right; }
+        /* === 经文容器 === */
+        .scripture-container {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6f7ed 100%);
+            border-left: 5px solid #27ae60;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(39, 174, 96, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .scripture-text {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+        .scripture-ref {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: right;
+        }
+        /* 经文控制按钮 */
+        .sc-controls {
+            display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px;
+        }
+        .btn-sc {
+            padding: 4px 10px; border: 1px solid #27ae60; border-radius: 12px;
+            background: white; cursor: pointer; font-size: 0.78em; color: #27ae60; transition: all 0.2s;
+        }
+        .btn-sc:hover { background: #27ae60; color: white; }
+        .btn-sc.hidden-state { background: #27ae60; color: white; }
+        /* 内联经文按钮 */
+        .btn-verse-inline {
+            padding: 2px 6px; border: 1px solid #ddd; border-radius: 4px;
+            background: #f8f9fa; cursor: pointer; font-size: 0.75em; margin: 0 2px;
+            vertical-align: middle;
+        }
+        .btn-verse-inline:hover { background: #667eea; color: white; border-color: #667eea; }
+        /* Toast */
+        .bible-toast {
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: rgba(0,0,0,0.8); color: white; padding: 10px 24px; border-radius: 20px;
+            font-size: 0.9em; z-index: 9999; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+        }
+        .bible-toast.show { opacity: 1; }
+        @media (max-width: 768px) {
+            .translation-bar { justify-content: center; }
+        }
+
+    </style>
+<link href="css/multilang.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="breadcrumb">
+<a href="index.html">一对一·十二课</a> &gt; 新敌人 属灵争战
+</div>
+<h1>新敌人 属灵争战</h1>
+<div class="subtitle">第12课</div>
+</header>
+
+<div class="translation-bar">
+    <span class="tl-label">🌐 圣经译本:</span>
+    <button class="tl-btn active" data-trans="cuv" onclick="setTranslation('cuv')">和合本</button>
+    <button class="tl-btn" data-trans="ccb" onclick="setTranslation('ccb')">当代译本</button>
+    <button class="tl-btn" data-trans="csb" onclick="setTranslation('csb')">标准译本</button>
+    <button class="tl-btn" data-trans="esv" onclick="setTranslation('esv')">ESV</button>
+</div>
+
+<div class="content">
+<div class="scripture-container" data-id="e9419c8a" data-ref="彼得前书 5:8-9"></div>
+<div class="scripture-container" data-id="d0a2fd37" data-ref="雅各书 4:7"></div>
+<p>我们正处于一场属灵的争战中，有一个共同的敌人——魔鬼，又叫撒但。它的目标就是窃取神的荣耀，阻止我们为荣耀神、讨神喜悦而活；它不但不喜欢人信耶稣，更不喜欢人认真地跟随耶稣。魔鬼有三种武器用来对付跟随耶稣的人：</p>
+
+<h3>武器一：试探</h3>
+<p>撒旦最喜欢用来攻击我们的方法就是试探。然而，神已经应许：我们能够战胜试探。</p>
+<div class="scripture-container" data-id="06a4c334" data-ref="哥林多前书 10:13"></div>
+<div class="scripture-container" data-id="00713d24" data-ref="雅各书 1:12-14"></div>
+
+<h3>武器二：欺骗</h3>
+<p>如果试探不起作用，撒旦并不善罢甘休——它会进行第二个计划：欺骗。脱离撒旦欺骗的方法，是常常活在神的话语之中，用真理击破谎言；还要常和属神的人有团契生活，在大家的鼓励中战胜谎言。</p>
+<div class="scripture-container" data-id="dda9ed67" data-ref="哥林多后书 11:3"></div>
+
+<h3>武器三：控告</h3>
+<p>在撒旦的军械库里，最狡猾、最具杀伤力的武器就是控告：它指控神，制造不信与怀疑；指控我们的弟兄姊妹，制造分裂；指控属灵领袖，制造流言蜚语；甚至让我们控告自己，自我定罪。</p>
+<div class="scripture-container" data-id="5a519930" data-ref="启示录 12:10"></div>
+
+<h3>起来争战</h3>
+<p>面对敌人的攻击，我们该怎么办？神不会让我们赤膊上阵——祂已经用属灵的武器和军装武装了我们。靠着在基督里的信心，我们就能起来与魔鬼争战，胜过它的任何攻击。</p>
+<div class="scripture-container" data-id="e619fbd5" data-ref="以弗所书 6:10-18"></div>
+
+<h3>个人应用</h3>
+<ul>
+<li>在你信主之后，遇到了哪些争战？你是如何面对的？</li>
+<li>你认为每件属灵军装的意义是什么？</li>
+<li>你坚持每天读经祷告了吗？你顺服神的话语吗？</li>
+<li>你有没有受到针对神、弟兄姊妹、教会带领人、或对自己的控告？你是如何回应的？</li>
+</ul>
+<hr/>
+</div>
+
+<div class="navigation">
+<div><a class="nav-btn" href="chapter_11.html">← 上一课</a></div>
+<div><a class="nav-btn home" href="index.html">📚 目录</a></div>
+<div><a class="nav-btn" href="postscript.html">后记 →</a></div>
+</div>
+</div>
+    <div class="verse-modal-overlay" id="verseModal">
+        <div class="verse-modal">
+            <h3 id="vmTitle"></h3>
+            <div class="vm-ref" id="vmRef"></div>
+            <div class="vm-text" id="vmText"></div>
+            <div class="vm-trans" id="vmTrans"></div>
+            <button class="btn-close" onclick="document.getElementById('verseModal').classList.remove('show')">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        // ====== 多译本支持 ======
+        const VERSE_DATA = {"e9419c8a": {"ref": "彼得前书 5:8-9", "has_data": true, "text": "务要谨守、警醒，因为你们的仇敌魔鬼如同吼叫的狮子，遍地游行，寻找可吞吃的人。……你们要用坚固的信心抵挡它，因为知道你们在世上的众弟兄也是经历这样的苦难。", "ccb": "你们务要谨慎、警醒，因为你们的仇敌魔鬼好像咆哮的狮子四处游走，寻找可以吞吃的人。……你们要以坚定的信心抵挡它，要知道世界各地的弟兄姊妹在遭受同样的苦难。", "csb": "你们要谨慎，要警醒。你们的仇敌魔鬼就像咆哮的狮子走来走去，寻找可吞吃的人。……你们要用坚固的信仰来抵挡它，因为你们知道，你们在世上的弟兄姐妹也都经历着同样的苦难。", "esv": "Be sober-minded; be watchful. Your adversary the devil prowls around like a roaring lion, seeking someone to devour.……Resist him, firm in your faith, knowing that the same kinds of suffering are being experienced by your brotherhood throughout the world.", "has_ccb": true, "has_csb": true, "has_esv": true}, "d0a2fd37": {"ref": "雅各书 4:7", "has_data": true, "text": "故此，你们要顺服神。务要抵挡魔鬼，魔鬼就必离开你们逃跑了。", "ccb": "因此，你们要服从上帝。要抵挡魔鬼，魔鬼必逃离你们。", "csb": "因此，你们要服从神，要抵挡魔鬼，魔鬼就会逃避你们。", "esv": "Submit yourselves therefore to God. Resist the devil, and he will flee from you.", "has_ccb": true, "has_csb": true, "has_esv": true}, "06a4c334": {"ref": "哥林多前书 10:13", "has_data": true, "text": "你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的，在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。", "ccb": "你们遇见的诱惑无非是人们常见的。上帝是信实的，祂绝不会让你们遇见无法抵挡的诱惑，祂必为你们开一条出路，使你们经得住诱惑。", "csb": "你们所遭受的试探 ，无非是人所遭受的。神是信实的，他不会让你们受试探过于你们所能受的；而且在你们受试探的时候，他会给你们开一条出路，使你们能忍受得住。", "esv": "No temptation has overtaken you that is not common to man. God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape, that you may be able to endure it.", "has_ccb": true, "has_csb": true, "has_esv": true}, "00713d24": {"ref": "雅各书 1:12-14", "has_data": true, "text": "忍受试探的人是有福的！因为他经过试验以后，必得生命的冠冕，这是主应许给那些爱他之人的。……人被试探，不可说“我是被神试探”，因为神不能被恶试探，他也不试探人。……但各人被试探，乃是被自己的私欲牵引、诱惑的。", "ccb": "在试炼中能够忍耐到底的人有福了，因为他若经得起考验，就必得到主应许赐给爱祂之人的生命冠冕。……当人受到诱惑时，不可说：“是上帝在诱惑我。”因为上帝不受邪恶的诱惑，也不诱惑人。……其实每个受到诱惑的人都是受自己的私欲怂恿和诱惑。", "csb": "忍受试炼的人是蒙福的；因为他经过考验以后，就要得到生命的冠冕，就是主 应许给那些爱他之人的。……人受诱惑的时候，不可说：“我被神诱惑”，因为神是不能被邪恶诱惑的，神也不诱惑任何人。……而每个人受诱惑，都是被自己的欲望所牵扯、所引诱的；", "esv": "Blessed is the man who remains steadfast under trial, for when he has stood the test he will receive the crown of life, which God has promised to those who love him.……Let no one say when he is tempted, “I am being tempted by God,” for God cannot be tempted with evil, and he himself tempts no one.……But each person is tempted when he is lured and enticed by his own desire.", "has_ccb": true, "has_csb": true, "has_esv": true}, "dda9ed67": {"ref": "哥林多后书 11:3", "has_data": true, "text": "我只怕你们的心或偏于邪，失去那向基督所存纯一清洁的心，就像蛇用诡诈诱惑了夏娃一样。", "ccb": "但我真怕你们会像被狡猾的蛇欺骗的夏娃一样，思想受迷惑，失去了对基督纯真专一的心。", "csb": "可是我担心，恐怕你们的思想受到败坏，离开对基督的忠实和贞洁 ，就像蛇用它的诡计欺骗了夏娃那样。", "esv": "But I am afraid that as the serpent deceived Eve by his cunning, your thoughts will be led astray from a sincere and pure devotion to Christ.", "has_ccb": true, "has_csb": true, "has_esv": true}, "5a519930": {"ref": "启示录 12:10", "has_data": true, "text": "我听见在天上有大声音说：“我神的救恩、能力、国度并他基督的权柄，现在都来到了！因为那在我们神面前昼夜控告我们弟兄的，已经被摔下去了。", "ccb": "我听见天上有响亮的声音说：“我们上帝的救赎、权能、国度和祂所立的基督的权柄现在来临了。因为那昼夜不停地在我们上帝面前控告我们弟兄的，已经被摔到地上了。", "csb": "随后，我听见天上有一个大声音说：“我们神的救恩、大能、国度，和他基督的权柄，现在都来到了！因为我们弟兄的控告者，就是那日夜在我们神面前控告他们的，已经被摔下去了。", "esv": "And I heard a loud voice in heaven, saying, “Now the salvation and the power and the kingdom of our God and the authority of his Christ have come, for the accuser of our brothers  has been thrown down, who accuses them day and night before our God.", "has_ccb": true, "has_csb": true, "has_esv": true}, "e619fbd5": {"ref": "以弗所书 6:10-18", "has_data": true, "text": "我还有末了的话，你们要靠着主，倚赖他的大能大力做刚强的人。……要穿戴神所赐的全副军装，就能抵挡魔鬼的诡计。……因我们并不是与属血气的争战，乃是与那些执政的、掌权的、管辖这幽暗世界的，以及天空属灵气的恶魔争战 。……所以，要拿起神所赐的全副军装，好在磨难的日子抵挡仇敌；并且成就了一切，还能站立得住。……所以要站稳了，用真理当做带子束腰，用公义当做护心镜遮胸，……又用平安的福音当做预备走路的鞋穿在脚上。……此外，又拿着信德当做藤牌，可以灭尽那恶者一切的火箭；……并戴上救恩的头盔，拿着圣灵的宝剑，就是神的道。……靠着圣灵，随时多方祷告祈求，并要在此警醒不倦，为众圣徒祈求；", "ccb": "最后，你们要靠着主和祂的大能大力做刚强的人，……要穿戴上帝所赐的全副军装，以便能够抵挡魔鬼的阴谋。……因为我们争战的对象不是这世上的血肉之躯，而是在这黑暗世界执政的、掌权的、管辖的和天上属灵的邪恶势力。……因此，你们要用上帝所赐的全副军装装备自己，好在邪恶的时代抵挡仇敌，到争战结束后仍然昂首挺立。……务要站稳，用真理当作带子束腰，以公义当作护心镜遮胸，……把和平的福音当鞋穿在脚上准备行动。……此外，还要拿起信心的盾牌，好灭尽恶者一切的火箭。……要戴上救恩的头盔，紧握圣灵的宝剑——上帝的话。……要靠着圣灵随时多方祷告和祈求，警醒不怠地为众圣徒祷告。", "csb": "最后， 你们要在主里藉着他力量的权能得以刚强。……你们要配上神的全副武装，使你们得以站立，对付魔鬼的骗局，……因为我们不是与血肉之体搏斗，而是与那些统治的、掌权的、管辖这黑暗世界的 ，以及天上邪恶的属灵势力搏斗。……为此，要拿起神的全副武装，好使你们在邪恶的日子能够抵挡，并且在完成一切以后，还站立得住。……所以，你们要站立得住：用真理束上腰，穿上公义的护胸甲；……把所预备好的和平福音，穿在脚上；……在任何情况下，要拿起信仰的盾牌；你们藉着它就能消灭那恶者一切燃烧的飞箭；……并且要接受救恩的头盔和圣灵的宝剑——就是神的话语。……你们要以各样的祷告和祈求，藉着圣灵时刻祈祷；而且为此警醒，以极大的忍耐，为所有圣徒祈求，", "esv": "Finally, be strong in the Lord and in the strength of his might.……Put on the whole armor of God, that you may be able to stand against the schemes of the devil.……For we do not wrestle against flesh and blood, but against the rulers, against the authorities, against the cosmic powers over this present darkness, against the spiritual forces of evil in the heavenly places.……Therefore take up the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand firm.……Stand therefore, having fastened on the belt of truth, and having put on the breastplate of righteousness,……and, as shoes for your feet, having put on the readiness given by the gospel of peace.……In all circumstances take up the shield of faith, with which you can extinguish all the flaming darts of the evil one;……and take the helmet of salvation, and the sword of the Spirit, which is the word of God,……praying at all times in the Spirit, with all prayer and supplication. To that end, keep alert with all perseverance, making supplication for all the saints,", "has_ccb": true, "has_csb": true, "has_esv": true}};
+        const REF_LOOKUP = {};
+        for (const [id, entry] of Object.entries(VERSE_DATA)) {
+            if (entry.ref && entry.has_data) REF_LOOKUP[entry.ref] = entry;
+        }
+        const TRANS_NAMES = { cuv: '和合本', ccb: '当代译本', csb: '标准译本', esv: 'ESV' };
+        let currentTranslation = localStorage.getItem('one2one_translation') || 'cuv';
+
+        function getVerseText(ref, trans) {
+            const entry = REF_LOOKUP[ref];
+            if (!entry) return null;
+            if (trans === 'cuv') return entry.text;
+            if (entry['has_' + trans] && entry[trans] && entry[trans].trim()) return entry[trans];
+            return entry.text || null;
+        }
+
+        function setTranslation(trans) {
+            currentTranslation = trans;
+            localStorage.setItem('one2one_translation', trans);
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === trans);
+            });
+            updateAllScriptures();
+        }
+
+        function showVerseDisplay(ref) {
+            const text = getVerseText(ref, currentTranslation);
+            if (!text) { showToast('暂无经文数据'); return; }
+            document.getElementById('vmTitle').textContent = '📖 ' + ref;
+            document.getElementById('vmRef').textContent = TRANS_NAMES[currentTranslation] || currentTranslation;
+            document.getElementById('vmText').innerHTML = text;
+            document.getElementById('vmTrans').textContent = '— ' + (TRANS_NAMES[currentTranslation] || currentTranslation);
+            document.getElementById('verseModal').classList.add('show');
+        }
+
+        function updateAllScriptures() {
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                const id = div.dataset.id;
+                const entry = VERSE_DATA[id];
+                if (!entry) return;
+                const trans = currentTranslation;
+                const hasTrans = entry['has_' + trans];
+                const text = (hasTrans && entry[trans]) ? entry[trans] : (entry.text || '暂无译文');
+                div.removeAttribute('onclick');
+                let textEl = div.querySelector('.scripture-text');
+                let refEl = div.querySelector('.scripture-ref');
+                if (!textEl) {
+                    div.innerHTML = '';
+                    const ctrl = document.createElement('div');
+                    ctrl.className = 'sc-controls';
+                    const btn1 = document.createElement('button');
+                    btn1.className = 'btn-sc';
+                    btn1.textContent = '📖 经文';
+                    btn1.onclick = function(e) { e.stopPropagation(); showVerseDisplay(entry.ref); };
+                    ctrl.appendChild(btn1);
+                    const btn2 = document.createElement('button');
+                    btn2.className = 'btn-sc btn-toggle';
+                    btn2.textContent = '🙈 隐藏';
+                    btn2.onclick = function(e) { e.stopPropagation(); toggleScripture(id); };
+                    ctrl.appendChild(btn2);
+                    div.appendChild(ctrl);
+                    textEl = document.createElement('div');
+                    textEl.className = 'scripture-text';
+                    div.appendChild(textEl);
+                    refEl = document.createElement('div');
+                    refEl.className = 'scripture-ref';
+                    div.appendChild(refEl);
+                }
+                if (textEl) textEl.innerHTML = text;
+                if (refEl) refEl.textContent = '(' + entry.ref + (trans !== 'cuv' ? ' ' + TRANS_NAMES[trans] : '') + ')';
+            });
+        }
+
+        function toggleScripture(uid) {
+            const div = document.querySelector('.scripture-container[data-id="' + uid + '"]');
+            if (!div) return;
+            const textEl = div.querySelector('.scripture-text');
+            const btn = div.querySelector('.btn-toggle');
+            if (!textEl) return;
+            if (div.classList.contains('hidden-state')) {
+                div.classList.remove('hidden-state');
+                const entry = VERSE_DATA[uid];
+                const trans = currentTranslation;
+                const hasTrans = entry && entry['has_' + trans];
+                textEl.innerHTML = (hasTrans && entry[trans]) ? entry[trans] : (entry ? entry.text : '');
+                if (btn) btn.textContent = '🙈 隐藏';
+                if (btn) btn.classList.remove('hidden-state');
+            } else {
+                div.classList.add('hidden-state');
+                textEl.textContent = '💡 思考这段经文...';
+                if (btn) btn.textContent = '👁️ 显示';
+                if (btn) btn.classList.add('hidden-state');
+            }
+        }
+
+        function showToast(msg) {
+            var existing = document.querySelector('.bible-toast');
+            if (existing) existing.remove();
+            var toast = document.createElement('div');
+            toast.className = 'bible-toast';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(function() { toast.classList.add('show'); }, 10);
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 2000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.tl-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.trans === currentTranslation);
+            });
+            const modal = document.getElementById('verseModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) this.classList.remove('show');
+                });
+            }
+            document.querySelectorAll('.scripture-container').forEach(div => {
+                div.removeAttribute('onclick');
+            });
+            updateAllScriptures();
+            document.querySelectorAll('.scripture-container.hidden-state').forEach(div => {
+                const textEl = div.querySelector('.scripture-text');
+                if (textEl) textEl.textContent = '💡 思考这段经文...';
+                const btn = div.querySelector('.btn-toggle');
+                if (btn) { btn.textContent = '👁️ 显示'; btn.classList.add('hidden-state'); }
+            });
+        });
+    </script>
+</body>
+</html>
