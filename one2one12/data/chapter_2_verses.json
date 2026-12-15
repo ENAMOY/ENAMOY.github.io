@@ -69,6 +69,16 @@
       "esv": "And he said to all, “If anyone would come after me, let him deny himself and take up his cross daily and follow me."
     }
   },
+  "5288bad0": {
+    "ref": "罗马书 8:13-14",
+    "versions": {
+      "cunps": "你们若顺从肉体活着，必要死；若靠着圣灵治死身体的恶行，必要活着。因为凡被神的灵引导的，都是神的儿子。",
+      "cuv": "你们若顺从肉体活着，必要死；若靠着圣灵治死身体的恶行，必要活着。因为凡被神的灵引导的，都是神的儿子。",
+      "ccb": "你们若随从本性活着，必定死亡；若靠着圣灵除去身体的恶行，就必活着。因为凡有上帝的灵引导的人都是上帝的儿女。",
+      "csb": "因为你们如果顺着肉体而活，就将死去；但如果顺着圣灵治死身体的所作所为，就将活着。原来，凡是蒙神的灵带领的人，他们才是神的儿女。",
+      "esv": "For if you live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will live. For all who are led by the Spirit of God are sons  of God."
+    }
+  },
   "e41c58d2": {
     "ref": "申命记 6:4-5",
     "versions": {
@@ -87,6 +97,16 @@
       "ccb": "“老师，律法中哪一条诫命最重要呢？”耶稣回答说：“‘你要全心、全情、全意爱主——你的上帝’，这是第一条也是最重要的诫命。”",
       "csb": "“老师，律法中最大的诫命是哪一条呢？”耶稣对他说：“‘你要以全心、全灵、全意爱主——你的神’，这是最大的，也是最重要的诫命。”",
       "esv": "“Teacher, which is the great commandment in the Law?” And he said to him, “You shall love the Lord your God with all your heart and with all your soul and with all your mind. This is the great and first commandment.”"
+    }
+  },
+  "d9ce298a": {
+    "ref": "哥林多后书 5:14-15",
+    "versions": {
+      "cunps": "原来基督的爱激励我们，因我们想：一人既替众人死，众人就都死了；并且他替众人死，是叫那些活着的人不再为自己活，乃为替他们死而复活的主活。",
+      "cuv": "原来基督的爱激励我们，因我们想：一人既替众人死，众人就都死了；并且他替众人死，是叫那些活着的人不再为自己活，乃为替他们死而复活的主活。",
+      "ccb": "因为基督的爱激励我们，因为我们确信：基督一人既代替众人死了，众人就都死了。祂为众人死，是要叫那些活着的人不再为自己活，而是要为替他们死而复活的基督活。",
+      "csb": "实际上，基督的爱催逼着我们，因为我们如此判定：既然一个人 替所有的人死了，所有的人就都死了；基督替所有的人死了，好让那些活着的人不再为自己活，却为替他们死而复活的基督而活。",
+      "esv": "For the love of Christ controls us, because we have concluded this: that one has died for all, therefore all have died; and he died for all, that those who live might no longer live for themselves but for him who for their sake died and was raised."
     }
   }
 }
