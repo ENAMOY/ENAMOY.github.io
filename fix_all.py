@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Batch fix for 圣经解经大全 chapter pages:
+Batch fix for 精读天书 chapter pages:
 1. Convert unconverted **bold** and *italic* markdown to HTML
 2. Fix CSS reference: ../style.css → ../../style.css (in chapter pages)
 3. Fix code fences: ``` -> removed (in chapter pages)
@@ -8,7 +8,7 @@ Batch fix for 圣经解经大全 chapter pages:
 import re, os
 from pathlib import Path
 
-BASE = Path("/Users/andyshengruilee/programming/web2Lord/圣经解经大全")
+BASE = Path("/Users/andyshengruilee/programming/web2Lord/精读天书")
 
 def fix_markdown_in_html(html):
     """Fix unconverted markdown tokens inside HTML content"""
@@ -29,7 +29,7 @@ count_bold = 0
 count_css = 0
 
 for book_dir in sorted(BASE.iterdir()):
-    if not book_dir.is_dir() or not book_dir.name.endswith("解经大全"):
+    if not book_dir.is_dir() or not book_dir.name.startswith("精读"):
         continue
 
     # Fix chapter HTML files
@@ -57,7 +57,7 @@ for book_dir in sorted(BASE.iterdir()):
 book_css_fixes = 0
 # Also fix book-level index.html CSS references
 for book_dir in sorted(BASE.iterdir()):
-    if not book_dir.is_dir() or not book_dir.name.endswith("解经大全"):
+    if not book_dir.is_dir() or not book_dir.name.startswith("精读"):
         continue
     index_file = book_dir / "index.html"
     if not index_file.exists():
